@@ -1,8 +1,8 @@
-VIDEO_ID: RSsCFy5I918
-URL: https://www.youtube.com/watch?v=RSsCFy5I918
-FETCHED_AT: 2026-11-18T09:56:55-03:00
+VIDEO_ID: lij-cGFMqYM
+URL: https://www.youtube.com/watch?v=lij-cGFMqYM
+FETCHED_AT: 2026-11-25T10:22:53-03:00
 SOURCE: TubeTranscript
-TRANSCRIPT_LENGTH: 109674
+TRANSCRIPT_LENGTH: 110447
 
 Tubetranscript.com
 
@@ -374,199 +374,203 @@ Tubetranscript.com
 
 
                         00:00
-                        Olá, pessoal. Tudo bem? Papo do vídeo de hoje vai atualizar os resultados do Banco Bradesco. BBDC 3, BBDC 4 vai ser papo do vídeo, tanto na parte de fundamentos, uma rápida atualização. O foco fica em dividendos, o foco fica em valuation. Tá barato, tá caro? Qual que é a margem de segurança? Eu vou tentar trazer para vocês uma estratégia para se olhar um preço de segurança.
+                        Olá, pessoal. Papo vídeo de hoje atualiza a análise da Vale. Comenta sobre Vale e minério de ferro, a sua anemia, principalmente do minério de ferro. Falo sobre a importância dos dividendos. a gente projeta dividendos para 2027, mas comento, sem eles, pessoal, seria ter seria melhor ter investido no minério de ferro direto lá de Singapura, por exemplo, nos contratos futuros, do que ter investido na Vale.
 
 
-                        00:23
-                         Até lá, os aportes estão liberados. Vai ser papo do vídeo de hoje e vai ser uma provocação para vocês nos comentários. O disclaimer tá na tela. Eu sou Bruno Mazzoni, seja muito bem-vindo. Aqui é o Clube dos Dividendos. A gente começa com a carteira de crédito expandida, resultado do terceiro trimestre 2026. Você tá pagando no Bradescão um banco que cresce em 11,1% ao ano a sua carteira de crédito.
+                        00:25
+                         E eu trago esse gráfico para comprovar para vocês nos últimos 10 anos o retorno de cada um com e sem ajuste de dividendos. Falo sobre valuation, falo sobre projeção de dividendos e entrego o destino das ações que sim, na minha opinião, vão cair ainda mais. O descramer tá na tela sobre Amazônia. Seja muito bem-vindo ao clube.
 
 
-                        00:46
-                        Vai crescer também a inadimplência? Eu comento no gráfico a seguir. Mas isso aqui é importante, pessoal. O setor bancário financeiro e aqui eu vou ter que fazer um paralelo com o Banco do Brasil, é um setor extremamente consolidado. Então é um rouba monte. É igual a Faria Lima, tá? Difícil expandir mercado, muito fácil trocar ali o cliente, trocar de casa ano sim, ano também.
+                        00:43
+                         E esse conteúdo de hoje da Vale, pessoal, você que tá cheio de dividendos da Vale, aí a gente vai mostrar a importância dos mesmos logo na sequência. É um oferecimento da Minimal. Vista-se bem, compre três camisetas, leve a quarta gratuitamente, mais a carteira e a cada R$ 800 investidos em roupas da Minimal, você vai receber um voucher para concorrer a uma Mercedes, Mercedes C200, que eu deixo sempre aqui a arte para vocês verem o carrão.
 
 
-                        01:09
-                         Por isso é importante saber. Quando um deles cai, tá? A chance de se recuperar é de certa maneira tranquila, porque os quatro principais bancos, os três principais bancos, os cinco principais bancos têm ali cartucho para queimar. Eles podem errar uma vez, duas vezes, três vezes que ainda tem dinheiro guardado suficiente para se recuperar.
+                        01:12
+                         Certo? Vamos lá, dando sequência no conteúdo de hoje, pessoal, começo com esse gráfico aqui que, de certa maneira, é polêmico, mas vocês que me acompanham já há algum tempo, talvez nem achem mais, né? Eu tenho utilizado e muito devido ao ano específico de 2025, ter sido um ano de muitos dividendos e daquela correria para pular o novo, a nova taxação de 2026.
 
 
-                        01:28
-                         É o que eu imagino que vai acontecer com o Banco do Brasil, é o que aconteceu com o Bradesco e talvez se você mudar de indústria, mas também colocar uma indústria muito consolidada, que é de bebidas, Ambev. Quando a Heineken chegou em 2016 17, se não me engano, 2017, errou ali por um, dois anos até se adaptar e aí sim voltar a crescer sua receita.
+                        01:37
+                         Eu tenho tirado o ajuste dividendos de diversas companhias para tentar descobrir uma das expertizes aqui do clube dos dividendos não é só fazer análise de empresas de dividendos. Falar que dividendos importam é uma ótima estratégia, mas também entregar os aportes via ordens limitadas e também os aportes pensando em dividendos sintéticos, utilizando opções.
 
 
-                        01:49
-                         E competitividade não falta para Ambev, assim como também não falta para o Bradescão. Então carteira de crédito subindo, bacana. Aqui a gente não tem nada para corneta. A corneta, como é de realidade quem acompanha dados de mercado financeiro, dados da economia, é endividamento das famílias. É um endividamento também das pessoas jurídicas.
+                        01:55
+                         Esse gráfico aqui contempla o seguinte: vale sem ajuste dividendos versus o minério de ferro negociado em dólar lá em Singapura. E eu utilizei aqui, apesar de tá o ticker vale 3, eu utilizei a, coloquei a vale. Só eu poderia ter colocado Vale 3 e deixado tudo em dólar, mas eu preferi colocar a Vale. Então, o correto seria Vale versus minério de ferro em Singapura.
 
 
-                        02:10
-                         É a pressão da política monetária. Por isso, quando a gente olha para PDD, que é a carteira de crédito em atraso acima de 90 dias, aquela que vai para leilão, aquela que o governo promete ali refinanciar e que de tempos em tempos há sim acordos gigantescos sendo feitos para pelo menos o principal mais um crédito ali mais um juros específicos ser pago para o banco, ele reaver algum tipo de grana que tá aqui alocada como PDD.
+                        02:21
+                         E essa esse foi o retorno, pessoal, de 2014 para cá. Quem por algum motivo aqui é uma crítica minha, tá? Aos analistas que que sou da classe, então posso criticar, mas também a quem tagarelou. em 2025, que por algum motivo X YZ, essa alta da Vale se deu devido a Vale estar produzindo muito cobre e ser uma prox então do mercado de cobre a alta.
 
 
-                        02:36
-                         Esse é o gráfico, pessoal. Acima de cinco a barata voa no total. As pessoas físicas estão indo para 6 %, 5,8 %. Então, sem dúvida nenhuma, é o desenrola um, dois, três, quatro, cinco, seis, sete, 10 se precisar para conter essa inadimplência. Aqui, pessoal, é o cerne da indústria bancária financeira. O que que eu tenho que dizer para vocês e acho que já é de bom senso.
+                        02:52
+                         Eu acho que essa essas pessoas estão pedavidas agora chateadas com a Vale. Por que não? A Vale de 2014 para cá, pessoal, minério de ferro em azul, vale em preto, aonde um foi, o outro foi atrás. E naturalmente durante alguns períodos, a Vale conseguiu ter um retorno, abrir uma boca de jacaré tanto para baixo quanto para cima, a depender da idiclicidade, idiidade matando o português aqui.
 
 
-                        03:03
-                         A indústria no Brasil é extremamente consolidada. Diferente da dos Estados Unidos, por exemplo, que tem lá os seus bancos regionais, a gente tem fintex regionais do setor financeiro que podem sim ah balançar e quebrar. Agora, Bradesco, Itaú, Santander, Banco do Brasil, Banrisul e afins, pessoal, esses difícil.
+                        03:21
+                         Brazuca, topiniquim, palavra difícil de falar para caramba, mas teve tem alguns momentos, algumas janelas onde o minério vai para um lado e a vale vai pro outro, mas são poucas. Talvez tenha sido essa uma janela em 2024 para baixo, em 2025 para cima, chegando aqui próximo da do retorno do minério. E agora 2026, pessoal, a gente abre uma boca de acaré de cerca aí de cerca não, né? Mais de 20% espelhado, vale caindo 24.6%.
 
 
-                        03:26
-                         Então, pela memória ser mais recente de hiperinflação, década de 90, quebradeira, o setor se consolidou e eles são muito fortes. Então, eles aguentam um ano, dois anos talvez de inadimplência explodindo e os seus balanços sendo deteriorados. As Basileias de 2008 para cá melhoraram devido à crise subprime. Então, o setor que já era consolidado e já era resiliente no Brasil pegou de carona a crise de 2008 e ficou ainda mais resiliente, tá? Ainda mais resiliente.
+                        03:53
+                        Quanto o minério de ferro de 2014 para cá, pessoal, o minério de ferro não saiu do lugar. Ou seja, você construtor civil, construtor chinês, né, incorporador, etc., tá muito feliz com o minério de ferro. Você teve a principal comorte utilizada aí, volátil, é bem verdade, mas ela não andou nos últimos 10 anos.
 
 
-                        03:57
-                         Então, é assim, é um é um risco inadimplência sem dúvida nenhuma, mas a chance é muito maior de estourar em bancos menores do que no Bradescão, do que no Itaú, do que Santander. Tá, até pode estourar neles, né, como PJ estourou uma Casas Bahia, PJ estourou Americanas, etc., mas eles demoram o quê? Dois, três anos para conseguir se recuperar.
+                        04:17
+                         Então, a bolha do setor imobiliário chinês, a falta de crescimento no setor de construção civil chinesa, deixar o minério anêmico, ótimo pra economia real, nem tanto pra economia para as aplicações financeiras, sendo que 2020 e 2021, pessoal, deixou todo mundo mimado, né? Quem era novo na bolsa e viu o minério de ferro ou não viu, né, o minério de ferro decolar, chegar aqui a poderosos 150% de retorno em dois em 2 anos, não, em 1 ano.
 
 
-                        04:19
-                         E aí eu dei um exemplo de de uma outra indústria que no Brasil também é mega consolidada no nome da Ambev. Beleza? Então é um risco, sem dúvida nenhuma é, pessoal, a gente tem que ficar de olho sim, porém o que se vier um soluço, esse soluço vocês já estão vacinados para quem investe na bolsa de 2020 para cá, principalmente no Bradescão, foi um principal protagonista, talvez ali o Santander também, esse soluço pode passar por dois, três anos e já se recuperar.
+                        04:55
+                         Minério de ferro subiu 150% 2020 a 2021. A Vale chegou aqui próximo dos 100%, eu acho que chegou até a 100%, tá? a dobrar a capital. E aí o minério desabou logo na sequência shutdown, pandemia. Grande motivo foi disrupimento da cadeia da oferta e não aceleração da demanda, coisa que nós vimos somente lá no início da década dos anos 2000, quando a China foi integrada à Associação de Comércio, né, ah, global.
 
 
-                        04:43
-                        Diferente de uma small cap ah, do setor de varejo que às vezes passa cinco, 10 anos muitas vezes e acaba nem se recuperando e perdendo o CDI cronicamente. O Bradescão não está nessa categoria, pelo menos é a minha opinião, tá bom, pessoal? Bom, aí eu trago a evolução dos resultados. Que que a gente vê aqui? O projetado para o final do ano uma receita com intermediação financeira passando dos seus 300, tá? Um valor que é muito significativo de 300 bilhões, pessoal, é muita coisa, tá? É muita coisa, tá? Não não não não tem como não dizer. Um lucro
+                        05:24
+                        Então, que que nós estamos vivendo no Mineério, pessoal? Uma lateralização eterna. Sem dividendos, a Vale tá caindo 24%. nos últimos 12 anos versus o minério que tá ali 0,95. A importância dos dividendos está nesse número, pessoal, -24.6 em dólar para mais. Aqui eu coloquei 27.60, pessoal, me perdoem, tá? Não é 27, não, é 57, tá? Tá errado aqui. Não é 27, não é 57.
 
 
-                        05:17
-                        projetado de 26 bi, tá? E uma previsão de perdas. Vamos vamos dar uma olhada aqui, ó. 2020, vamos pegar 2022, né? 2022 a 2026, os últimos quatro trimestres sendo 2026, tá faltando o quarto, uma um crescimento da receita com intermediação financeira, né, na segunda derivada de 18% ao ano. Um ótimo crescimento para um bancão, tá? 18% é um bom número.
+                        05:56
+                        Então, de -30 para mais 60. Essa é a importância dos dividendos. No mesmo no mesmo contexto, estamos falando aí de 2014 a 2026. Então aquela alta vertiginosa 2025, quem falou que foi pelo cobre ou por algum outro motivo, a não ser dividendos, pessoal assim, ou não sabia, tá? ou simplesmente eh quis dar uma migué na análise porque foi único, exclusivamente a corrida pelo magnífico que a Vale entregou ali pros acionistas em 2025 de 12%.
 
 
-                        05:42
-                        Provisão de perdas, mesmo período. Vamos dar uma olhadinha. O crescimento é de 5% Então essa é a derivada que a gente tem que acompanhar. A provisão tá subindo? Sim, porém a intermediação financeira tá tá subindo mais em termos relativos, tá? Em percentual, em crescimento, que é o que mais precifica ações, pessoal, não é um valor absoluto e sim a taxa de crescimento desse valor absoluto ou de desse valor absoluto.
+                        06:39
+                         R$ 7 e 6 por ação. Beleza? Eu fecho essa parte aqui da importância dos dividendos, tá? Nos números, tá? na dificuldade de nós, pessoas físicas, em coletar todo esse retorno e saber e saber não, porque a gente sabe e de fato utilizar da melhor maneira. Algumas corretoras agora estão com a ferramenta de reinvestimento de dividendos automático.
 
 
-                        06:09
-                         O lucro, tá? Ah, tá crescendo 6.3% considerando aí todo o segundo, né? O primeiro e o segundo aperto monetário, né? Tô pegando aqui de 2022 a 2026 que eu acho que é um bom período. Olhar para PDD é relevante. Esse PDD tá vermelho faz um bom tempo. Aqui no Fundamentei a gente tem a classificação de vermelho acima de 100 %, né? Então a gente percebe [roncando] que não tem jeito de baixar desse 100 %. Seria ótimo.
+                        07:02
+                         Isso é muito bom, tá? Principalmente para quem já tem um capital maior investido, já faz esse reinvestimento, porque esses dividendos foram espaçados. Ao receber, ao receber provento, a gente recebe de maneira passiva os dividendos de uma companhia. a gente tem que táar ligado na conta para já reinvestir no D mais1 para de fato você ter coletado ou estar coletando de certa maneira os 56 57.
 
 
-                        06:34
-                         Aqui é quanto que o banco fica provisionando ali do seu lucro, mais de 100 % do seu lucro hoje é provisionado, tá tá tá congelado para pagar, né? Ou para cobrir o rombo dos devedores duvidosos e aí vocês podem colocar aqui a inadimplência over 90, né? Depois de 90 dias. É um banco que aumentou o seu payout recentemente, foi para 69 %.
+                        07:27
+                        6% de retorno com o ajuste de dividendo. Então agora dou sequência pessoal só para dizer receita teve o pico em 2020 a 2022, pandemia, lockdown, todas as cíclicas aproveitaram e muito, os balanços ficaram estelares, só que vem a ressaca. Essa ressaca é pós Rússia e Ucrânia. E digo a ressaca da Vale tá at que OK.
 
 
-                        06:56
-                         Então quem apanha primeiro se as condições deteriorarem, pessoal, é o dividendo. O dividend yield hoje tá na sua máxima, tá? É o maior dividend yield dos últimos 12 meses desde 2012 com 9.31 %. Então saiba quem que pode apanhar é dividendos. Eu vou trazer, tá? No final do vídeo esse gráfico para a gente estudar um pouquinho de dividendos.
+                        07:50
+                         O lucro parou, a receita parou de ceder. Já em 2023, 2024, 25, 26, apresentou uma melhora, mas obviamente que não é uma melhora cavalar como foi de 2020 a 21. Então, receita se recupera estável. Vamos, vamos colocar estável, enquanto que os custos continuam. Então, o custo de mercadoria, o custo de de serviço vendido, no caso dela, o custo de comorte, pessoal, ah, é frete, é logística, tudo subiu.
 
 
-                        07:16
-                        Fique comigo aqui até o final. Agora a gente cai na parte de valuation. Eu começo com o BBDC3. Rapidinho, pessoal, nesse momento, de acordo com o preço lucro projetado, você tá pagando o menor lucro por cota, o menor lucro por ação, cerca de um uma projeção de cinco vezes, lá? 4.95. Eu tenho a mínima da mínima, isso foi em dezembro de 2020 em dezembro de 2024 4.50.
+                        08:14
+                         Custo de financiamento, se eu colocasse custo financeiro também, tanto no Brasil, CDI, quanto lá fora, os bonds emitidos, por mais que as empresas emitam bonds com pré pré-fixado, né, olha, não é brincadeira, subiu demais os juros praticados lá fora de 2021, 22 para cá. Então é um rebote, é um espelho do bom momento, entre aspas, porque paraa economia real estávamos vivendo ali numa pandemia, mas agora a gente tem um espelho macroeconômico negativo e o setor de minério de ferro, né, eh foi muito bom paraas construtoras chinesas,
 
 
-                        07:46
-                         Então assim, tá faltando muito pouco para você pagar um 2024 segundo semestre. Já estamos abaixo de 2021, 22, 23, já estamos abaixo de 2018, 19, já estamos abaixo de 2016, tá? Para para para não falar bobagem vamos dar uma olhadinha no múltiplo de 2016. Foi 5.48. Hoje você tá pagando 4.95. É lucro tira não recorrentes. Eu estou preferindo utilizar e só como projeção de preço teto ou de margem de segurança, pessoal, para você que gosta de múltiplo de valuation, lucro sendo ali o denominador, R$ 25,71 é simplesmente a BBDC3 voltando a negociar um preço lucro projetado,
-
-
-                        08:30
-                        certo? Futuro 12 meses de 9,47 vezes que no histórico de 2007 para cá é a média. A média é 9.47. Diversas vezes o investidor pagou 9,47 vezes lucro, tá? Ao longo de toda a alta de 2009 a 2020, tá? Depois a queda de 2020 para cá o investidor, esse é um gráfico sem ajuste, por isso que ele está caindo de 2020 para cá com certa consistência, tá bom, pessoal? Tirei os dividendos aí do preço, tá? Para tentar achar o múltiplo de valuation mais agradável e de fato descontado.
+                        08:46
+                        pras empresas chinesas, porque em 10 anos ele não se moveu, não se moveu em dólar. Então, pra economia real foi maravilhoso. Agora, pra economia financeira, tá, como os custos outros continuaram subindo, a comorte simplesmente não repôs nem de longe a inflação global. Beleza? Ponto. Agora a gente vai falar sobre dividendos.
 
 
                         09:07
-                         Ele de 2000 o múltiplo, né? De 2008 até 2024, pessoal, o múltiplo mais, assim, aguardado pelos investidores para alocar era um múltiplo de sete vezes, preço lucro projetado. Só que de 2023 para cá, 2024, perdão, para cá a gente tombou mais um pouco pela deterioração dos resultados, pode ser, tá? Pela estratégia equivocada de 2021 a 24, pode ser. E o mercado pagou 4,50.
+                         E para falar de dividendos, eu eu começo com o gráfico sem ajuste. E vamos manter vamos manter aqui o gráfico sem ajuste. Pessoal, dado importante, olhem pro indicador aqui embaixo. Divida New de 2006 a 2026. Saímos ali de 2008 de 1% para 2023, 23%. Uau, muito dividendo ali, né? Só que o principal número que se repetiu em diversos ciclos, pessoal, tá aqui, ó, o quadrante inferior de 25%, de 0 a 100, né? 6,61%.
 
 
-                        09:33
-                         Então eu cravo que entre sete e 4,5 e, pessoal, você está desde 2007 para cá você está pagando bem. E você pode levar, carregar esses aportes com essa intensidade até os 9,47. Passou dos 9,5 você de fato até poderia compartilhar com vocês os momentos onde ele negociou com preço lucro em torno de 12 ou mais, preço lucro projetado, a gente vai perceber que você pegou ali topos de mercado ou no mínimo lateralizações onde o CDI, o IAB provavelmente vão ter rendido mais, aquela coisa de investidor de valor que acha que tem coisa justa e coisa cara, a
+                        09:40
+                        Então você holder que investe na Vale pra vida inteira, talvez até com periodicidade, com frequência alta, né, mensal, trimestral, enfim, saiba, você tem uma grande chance de no compilado final, tá? Tá recebendo ali vale mais retorno do papel cru, mais 6.6% ao ano, 6.7% 7% ao ano é o dividend yeld que nesse estudo aqui eu chego aproximado.
 
 
-                        10:11
-                        coisa justa/cara no Bradescão está de 9,5 vezes lucro para cima, projetado. Hoje estamos a cinco vezes, vai 4,95. Então eu considero desconto, margem de segurança até os 25 e 71, pessoal. Hoje negociando a 13,44. Então acho que está descontado em um cenário moderado para otimista. Passando para o BBDC4 agora e não três, que é o mais líquido, com opções, etc, pessoal, é a mesma coisa.
+                        10:08
+                         E quando eu comparei com o estudo feito aí já automatizado, né, pela plataforma ETF1, olha, foi quase o dividend médio anualizado agora de 2011 a 2025, não de 2006, tá? De 2011 a 25, pessoal, tirando 2026 foi de 6.88%. Então tá muito próximo quem utiliza a regra de bazin para investir, a Vale passa com uma consistência de dados bem legal.
 
 
-                        10:41
-                         Qual a diferença? É que no BBDC4, por uma ironia aqui dos dividendos pagos e também pela volatilidade ser maior devido à liquidez ser maior e o mercado de opções também existir, a gente tem o nível atual de 2026, no mesmo nível de 2025 e no mesmo nível de 2016. Então BBDC4 somente três vezes, contando atualmente, chegou a ser negociado a um múltiplo de 5,3 a 4,9 vezes lucro.
+                        10:35
+                         E é óbvio, quem gosta de trade macroeconômico vai ter ali espasmos de 2 a 3 anos que o seu yeld que na média de 20 é 6,5 7, vai saltar para 15, para 20. Saiba disso. Beleza? Bom, o é de 10%, acho que vai ceder, vai na casa dos 6 e pouco, mesmo com os preços caindo, porque a gente já tá percebendo que a empresa vai valorizar mais o caixa do que distribuir pro vento.
 
 
-                        11:12
-                         Então não tem como eu dizer para vocês, pessoal, está caro. Não está. Aqui não é lucro do retrovisor, aqui é o lucro que o mercado projeta, tá? Já contando política monetária, eleições, patati, patatá, um monte de coisa aqui. Esse tem uma essa análise tem uma validade até o próximo resultado. Então eu coloco para vocês que dos 13,18 aos 11,96 é a mínima de 2024, provavelmente o múltiplo se os preços chegarem até lá estará nos mesmos patamares de 2024.
+                        11:00
+                         Se até as BigTech estão fazendo isso lá fora, porque nós também tupiniquins aqui. Beleza? Uma pena, volta a repetir, quem quis colar a vale, a cobre, pessoal, são teses diferentes, tá? Então eu nem vou comentar muito sobre preço teto, pessoal. Acho que não vai agregar muita coisa aqui a parte de dividendos nesse vídeo para vocês.
 
 
-                        11:41
-                        Você acha que 2024 foi uma oportunidade? Você acha que 2016 foi uma oportunidade? Bingo, tá? Tá tá é a oportunidade na frente do seu clique aí. Nunca é recomendação aqui no clube, mas como eu sempre trago estatística, pessoal, está aqui, tá? E os gráficos estão sem ajustes hoje, simplesmente para tirar o efeito do dividendo ah, vamos dizer assim, bombado com com esteroides aí de 2025, tá? Então estou tentando estou tentando tirar esse movimento de 2025 a 26, né? Esse movimento de avanço dos dividendos por causa da taxação nova, beleza? Feito
+                        11:24
+                         Agora vai agregar, e aqui vocês estão vendo à direita eu rolando para cima, a perguntinha que eu fiz pra inteligência artificial, pro analista snior que o Warren AI da minha Investing Pro. Mas antes de ver a resposta dele sobre qual a projeção de dividend y e dividendos por ação para vale, as ações vale 3 em 2027, janeiro e dezembro.
 
 
-                        12:16
-                        isso, no Bradesco 4, pessoal, para pular para análise de dividendos e preço alvo, me perdoe, se o Bradesco 4 negociar a 10,20 vezes lucro, 10,30 vezes lucro, ele chegou na sua média de 2008 para cá, tá? Então eu diria que você tem uma margem de segurança até os R$ 89 centavos hoje negociando a 14 e lá vai fumaça.
+                        11:45
+                         Antes da gente olhar para essa projeção que é de 3,81, vamos olhar para as expectativas de mercado. Em azul, preço da Vale, R$ 56, no momento que falas, falo com vocês. Em branco, forte, espesso, sem ser pontilhado, é a média do preço alvo dos analistas que a Investin tem proprietária, essas essas informações. R$ 91,46. tá subindo essa média enquanto os preços estão caindo.
 
 
-                        12:38
-                         Então temos uma bela margem, né? Falando em margem, utilizando aqui o gráfico da Investing Pro, pessoal, que agora tá alocada na investing.com, mas já já vai para a Investing Pro, que é o Live Charts, onde eu posso adicionar aqui indicadores de fundamentos ao price action. O que que nós temos aqui? Em azul, BBDC4 negociando a 14,44 nesse momento.
+                        12:10
+                         Já a modelagem de valuation, o preço médio da o preço médio da média, me perdoe, o preço justo da média dos modelos matemáticos, fluxo de caixa descontado da Investe em Pro, estão em queda ainda, que os fundamentos estão em queda. R$ 76,90 é a média. Então o upside pros analistas, paraas recomendações das casas, está subindo 62% e subindo, saindo aí do zero para 62%.
 
 
-                        12:57
-                         Em amarelo, acho que aqui bege, não sei, é a evolução da média do preço justo pelos modelos, não é analista preço alvo, é preço justo modelo. E olhando para o upside então do preço justo, nós temos aqui 23,81% em relação à média ah do preço justo, esse é o upside, 23,8 pessoal, tá? Dos 14,40 aos 17,88 preço justo da Invest.
+                        12:36
+                         Então a queda atual, muito bem-vinda, muito bem-vinda. A Vale esteve cara para os analistas no início de 2026, ó o branquinho aqui, que é a média dos preços alvos. Então saiu de zero de upside para queda atual, 62.75 de upside. E olha os analistas, pessoal, se a gente olhar para esse indicador especificamente, quando o upside chega a zero, é, é, não digo que é batata, tá? Mas a vale cai, tá? Lembrando que a Investin, ela sempre utilizou casas gringas, tá? Então, a média do preço alvo aqui é segundo a ótica gringa, não é casa, não é research
 
 
-                        13:21
-                        Os analistas, lembrando que a Investing só cobre analista gringo, o upside é de 38,5 por cento. Então para preço justo, 23, para analista, 38. Então há essa margem aí para você. Eu compartilho sempre o preço justo, eu acho mais fidedigno, 17,88 e a gente pode ver que no no passado recente o Bradesco em azul, né, esteve algumas vezes acima do preço justo da média, né? E depois caiu, né? Então é um é uma boa resistência aqui, é uma boa margem de segurança essa média do preço justo.
+                        13:13
+                        brasileira. Mas percebam, quando o upside ficou zero aqui em relação ao preço alvo, as ações estavam próximas ou de fato em topos, em topos de mercado. Engraçado, né? Enfim. Já o preço justo é muito menos volátil, né? Porque cuida de valuation conta matemática e não de subjetividade de analista.
 
 
-                        13:55
-                        Obrigado à Investing Pro por ter adicionado esse histórico, né, de de média de preço justo. Isso ajuda demais a dar credibilidade, ou não, né, para essa informação. Aqui à direita eu tô adicionando nos vídeos a pergunta clássica para 2027, né, para o nosso mundo aqui, que pergunta essa que eu fiz para o Warren AI.
+                        13:31
+                         Tá em 37% de margem positiva. A minha pergunta que eu fiz para Warren, pessoal, em relação às projeções de dividendos por ação pro ano de 2027, tá aqui, ó. Pegou a fonte da FINQL para DPA da Vale 3,81. Legal. Isso daria um wield aos preços de tela, né? 56 aproximadamente, entre 6,5 a 7%. Deixa nos comentários se vocês acreditam nesse y aqui para 2027.
 
 
-                        14:15
-                        Qual é o dividendo por ação projetado das ações do Bradesco para o ano 2027, janeiro a dezembro? A projeção do consenso é de 1,49 R$ 1,49 1,50 por ação para tanto BBDC3 como 4, o valor é idêntico nas duas classes. Esta é uma projeção da Finbox baseada no consenso da Capital IQ, que é da S&P, né? Não o consenso bruto dos analistas.
+                        13:57
+                         Tá bem na média, né, do estudo que eu trouxe aqui, tanto de 2006 quanto da ETF1, né? Acabou, né, sendo uma coincidência. Bom, agora eu mudo de plataforma pra gente também utilizar uma segunda informação sobre Divid Projetado. Qual plataforma é essa? É a COI FIN. A Invest Pro é o seu parceiro, tem link na descrição com descontaço de Black Friday.
 
 
-                        14:41
-                        E os dados foram consultados dia 16 de novembro. Pô, legal, né? Banco Bradesco 14,52 mais ou menos, dividendo por ação projetado para 2027 é de 1 e 49. O yield atual tá na casa aí dos 9,2. BBDC3 13,44 DPS também de 1,49 o yield é 1 9,1%. Deixem nos comentários se vocês concordam. A Warren AI faz uma tabelinha, né, das informações, crescimento modesto, yield implícito.
+                        14:20
+                         Mas a qual fim não, pessoal, então ah, não tenho descontinhos para colocar para vocês, mas é uma baita de uma plataforma, assim como a Finchat, que agora é fiscal Ai, eu uso muito, tá? Mas eu não consigo ter poder aqui para ser afiliado e trazer um desconto para vocês, tá bom? Qual que é o dividendo dividend y me perdoe, do next 12 months ntm, né, os próximos 12 meses pra Vale, tá em 7,64.
 
 
-                        15:13
-                         É muito legal essa informação da inteligência artificial acoplada nos preços. Lembrando que a Invest Pro tá na Black Friday. O link tá na descrição, super desconto de 55%. Utilize o cupom clube. Agora avançamos de plataforma parceira para outra, que também tá na Black, que é o scanner, pessoal. Todas as plataformas parceiras em desconto de Black estão na descrição e no primeiro comentário fixado.
+                        14:45
+                         Então aqui não necessariamente engloba 2027, mas os próximos 12 meses, tá? Até novembro de 2027 a gente tem 7.64 de consenso. 85 é um desvio padrão para cima, 57 é um desvio padrão para baixo. Então teria aqui cenário pessimista 5,80, moderado 7,60 e otimista 8,80. Diga se você tá assim, é atraente para você, vale mais 7, vale mais 8, vale mais se em provos ou você vai preferir uma NTNB? Eu vou trazer uma análise no final bem crítica sobre os aportes de holder, tá? A gente avança para essa tal análise, pessoal.
 
 
-                        15:36
-                        A gente vai para uma tabelinha de preço teto. Vamos consultar ela. Períodos de últimos 12 meses, últimos 3 anos e últimos 5 anos. Analisando ali os dividendos líquidos, nós temos de 7% a 9,17. Preço teto de 17 a 22. Margem de segurança então em relação ao preço de tela entre 19% até 52, né? Eu ficaria com os últimos 5 anos.
+                        15:23
+                         E aqui os dados são de dezembro de 2005 a outubro de 2026, vale 3 versus CDI, MAB e DIV. Bom, eu vou abrir rapidamente uma um papo aqui. Seguinte, quando a gente investe em empresas de comodes, empresas psíquicas, vocês viram a diferença que faz os proventos. Sem proventou. Aqui no Brasil as políticas de recompra não são tão famosas ainda, populares ou enérgicas como nos Estados Unidos.
 
 
-                        16:01
-                         É o mais vovô, é o mais pé no chão, menorzinho deles aqui, 17,30 preço teto BBDC4. Olhando para a evolução em janelas, que eu gosto muito, pessoal, de olhar a janela de dividendos de 12 em 12 meses, qual foi o dividendo médio distribuído, a gente chega a uma média de 1 2 centavos. Tira 6%, vamos para casa dos 17.
+                        15:48
+                        Tendem a ser, mas elas são pequenas, tá? Então as empresas não conseguem segurar muito os preços via recompra, consegue segurar, se subiu dividendo, p, todo mundo vai lá, como foi a Vale. Com isso em mente, você investir na Vale, como você investe no IDV, como no Divo 11, ou na Taa ou na SEMIG, ou na ou na CPFL, na BB Seguridade, empresas pagadores dividendos em setores acíclicos ou menos cíclicos à atividade econômica ou a câmbio ou a preço de comche, você vai estar cometendo um erro.
 
 
-                        16:25
-                         Então 17 me parece um bom preço teto para a estratégia de dividendos. Bom preço teto para a estratégia, lembrando que o Bradescão tem dividendo todo santo mês. O maior deles vem em junho e em dezembro, geralmente, tá? Fazendo a calculadora de dividendos, pessoal, na verdade calculadora de renda, né? Não calculadora necessariamente de dividendos.
+                        16:18
+                         Na minha opinião, a Vale você tem que comprar quando cai e cai muito. A SEMIG, as utilidades públicas e os bancos você tem que comprar. Dollar cost averaging para o setor best, para as best, ok? Dollar cost averaging para comortes, pessoal, não é brincadeira. E aqui eu vou tentar provar com evidências utilizando o o ETF1 em janelas de um ano versus CDI, IMAB e IDIV, ou seja, um aporte a cara 12 meses.
 
 
-                        16:41
-                         Se eu quiser uma renda mensal de cincão, né? Quanto que eu teria que investir numa janela estudada de 5 anos, anualizando esses dividendos, quanto que eu teria que investir em cada bancão aqui, ó? O Banco do Brasil em crise, mas se olharmos para os últimos 5 anos, é o que menos exigiu capital para chegar a um dividendo por ação de R$ 5.
+                        16:48
+                         Quem ganhou na maior parte das janelas? A Vale, pessoal, perdeu pro CDI, perdeu pro IMAB, perdeu pro ID. Ponto final em janelas de um ano. Ah, mas holder é legal. Vamos ver janela de 5 anos. Janela de 5 anos. A Vale empatou tecnicamente com o CDI, empatou tecnicamente com o IMAB, empatou tecnicamente com o IDV. Em janelas de 10 anos.
 
 
-                        17:03
-                        000 mês, tá? Por ação não, né? Na posição de R$ 5.000, você precisava de 575.000, cerca de 38.000 ações. Bradescão vem logo na sequência com 58.000 ações, R$ 840.000. Banrisul, R$ 850.000, 66.000 ações. ABC, 41.000 ações, quase 1 milhão. 1 milhão Santander, 36.500 ações. BBAS, 1 milhão, cerca de 112.000 ações. E terminamos com o Itaú, 31.
+                        17:14
+                         A, contando dividendos aqui, tá? A Vale, então você tem que contando com o reinvestimento dos proventos. Tem isso também. O CDI em 10 anos a Vale bateu o CDI 59%. Empate técnico com IMAB e bateu o IDV em 58%. Holders um aporte a cada 10 anos aqui tá rentabilidade dos últimos 10 anos em várias janelas foram 1500 e poucas janelas. Legal.
 
 
-                        17:36
-                        200 ações, cerca de 1.300. Pause o vídeo. Essa é a calculadora renda com essa média de janela, 5 anos. Se eu for para a janela dos últimos 3 anos, vai mudar a dança das cadeiras aqui e os valores também. Média dos últimos 12 meses, sem dúvida nenhuma, muda bastante. E veja que nos últimos 12 meses todo mundo distribuiu mais dividendos, tirando o Banco do Brasil, que é o patinho feio.
+                        17:34
+                         Então ela é melhor pro holder no longo prazo do que o CDI do que o IDIV. Mas vejam, versus o IMAB, pessoal, é pau a pau até em genera de 10 anos, já de 15 anos, de 20 anos. 20 anos é muito, né? Já de 15 anos, tá? Ela bate o CDI, perde pro IMAB, perde pro IDIV. Então não é fácil você fazer dollar costing, ou talvez não seja muito favorável, na verdade você fazer dolólar cost averging na Vale e sim comprar quando o negócio está derretendo, a não ser que você ache que não vamos usar mais minério na economia.
 
 
-                        17:58
-                         Então é muito legal olhar essas três janelas, pessoal. Tudo isso está à disposição no scanner da bolsa, link na descrição. Fecho o vídeo dizendo, tirando o ajuste do banco do do Bradescão, pessoal, olhando para a evolução 2020 para cá, que muita volatilidade, né? 2020 para cá, nós tivemos pré-pandemia o maior yield registrado nos últimos 6 anos.
+                        18:03
+                        Então o retorno de 2005 para cá da Vale foi menor do que o IMAB e foi menor do que o IDIV. Ela perdeu pro IMAB e pro IDV. não só perdeu pro IMAV, pro IDV, como ela apresentou uma volatilidade muito maior. O Idiv 20 a Vale 34 quase o ID 21 e a Vale 34 e o IMA B6 7 Vá. Melhor ano da Vale 98, porém o Max Drawdown 80, o pior ano 51, o do ID 27, o Max Drawdown 57, que é alto também, mas ainda assim muito menor.
 
 
-                        18:19
-                         Foi um yield de 10,99% isso ali em janeiro de 2020, tá? Com a queda para março de 2020 a gente conseguiu manter esse dividendo entre 8 e 10, só que aí 2021 o dividendo caiu para caramba e vocês sabem muito porque aperto monetário, patati patatá, tivemos ali uma dor de cabeça. Ele passou alguns anos entregando um dividendo mixuruca até que veio a o Casas Americanas, dificultou mais um pouquinho e foi ali em 2024 que as coisas começaram a a melhorar.
+                        18:35
+                         Então volatilidade importa, pessoal. Pelo menos essa seria a minha opinião. Ao investir na Vale e você quer investir todo santo mês, poxa, faça um estudo de janelas móveis. você vai ver que você vai ter uma vida muito mais tranquila, como um retorno muito parelho em renda fixa, em ntnbs ou em B5, P2, em NTNS 11 da vida, em uma B11 da vida, tá? Você vai ter uma vida mais simples.
 
 
-                        18:50
-                         A média de 2021 a 2024, pessoal, foi baixa, mas ainda assim esteve ali entre 3,5 e 6% tá? Atualmente nós tivemos descontos sendo protagonizados pelo estudo do indicador em julho de 24, em dezembro de 2024, janeiro até maio de 25, onde o dividend yield da da do preço que você pagou ali tava pagando no dia, né, no mês, no ano chegou estava remunerando entre 8,5 a 11. Atualmente, pessoal, 10,40.
+                        18:57
+                         Feito isso, eu termino com minha análise técnica da seguinte maneira, pessoal. Bom, vou falar de novo. Meu alvo para vale 4488. Por nós tradamos, não. Eu só acho que ela vai voltar à mínima de março, ponto final. E o minério de ferro está lá. Acho que ela vai voltar porque o caixa que usou para pagar dividendos em 2025 não vai vir, não veio em 2026 e não vai vir em 2027, não vai ter atratividade ali para bombar esses preços para cima como foi em 2025.
 
 
-                        19:22
-                         Ah, o payout aumentou. Sim, tá? Então esse 10,40 é um pouco inflado, eu acho que vai ceder para os seus 6,5 a 8,5? Provavelmente, mas é um bom yield, tá? Então o preço cair atualmente gera também esse tal desconto que na estratégia de dividendos acho que tá cravado ali R$17 como preço teto, tá? Acho que R$17 é um é um bom senso bacana para vocês que estão acreditando em um cenário mais 2014 a 16 principalmente em 2015 16, né, você pode baixar para os 15 e hoje negociando a 14,50 você ainda tem essa margem de segurança. Lembrem-se,
+                        19:23
+                         E o fluxo financeiro de 2025 também ajudou. Então foi um mundo perfeito para um o bare market rally aqui, se você gostar de literatura eh gringa, qual é o ciclo que nós estamos, pessoal, aqui é o ciclo de 2011 a 2014 16. Esse é o ciclo, é o mesmo ciclo de 2021 para cá mesmo, tá? Um pouco mais volátil, um pouco menos volátil, mas é a mesma coisa, tá? Dura 4 a 6 anos, dura 4 a 6 anos.
 
 
-                        19:54
-                        pessoal, de 2010 a 2016 a bolsa lateralizou e caiu. 2014 a 16 caiu, 2010 a 2014 lateralizou. Bancos lateralizaram com leve inclinação de alta, ou seja, eles disputaram bem com CDI e IMA-B, tá? Quem apanhou foi o resto, foram as cíclicas, as commodities e as small caps ali em 2015 16 com a recessão, mas bancos foram resilientes.
+                        19:50
+                         Estamos no quarto ano de ciclo de baixa e tá tudo normal, tá tudo não repetindo, né, mas rimando com a história. É um, é legal você ir aportando aos poucos aqui para quando inverter o ciclo, você tá carregado. Sim. E aí você pode pensar um indicador, não só os pontos esotéricos do Bruno aqui, 448 sendo o principal deles, mas também a capitalização de mercado.
 
 
-                        20:19
-                         Então não é porque a bolsa lateraliza que você vai deixar de ter ali um certo carinho com bancos. Quem quiser diversificar vai para o ETF, né? Tem vários ETFs de bancos hoje, tá? O Eu posso citar alguns aqui, se vocês quiserem, deixem nos comentários. Mas o Bradescão para mim tem essa atratividade de retorno anual em proventos e também atratividade pelo múltiplo projetado.
+                        20:14
+                         Então na mínima de 2016 ela chegou a valer, pessoal, 45 bi. Acho que não volta não, mas o quadrante de 25% eu miro. Então qual que vai ser o sinal do fim do ciclo para mim, pessoal? Hoje a vale tá valendo 222 bi e a média é 317, então já tá descontada. Legal. Mas eu acho que entre 150, 180 e 150 bi é o fundo da vale. Será o fundo da vale.
 
 
-                        20:41
-                         Não tô olhando para Não olhei para o retrovisor, olhei para o consenso dos próximos 12 meses. Vantagem? Tira não recorrentes. Desvantagens de lucro projetado? É que muitas vezes o consenso tá errado, tá? E tem surpresas na atividade econômica ou no resultado, de repente aí uma nova Americanas. Certo? Se você gostou, pessoal, confira o link dos parceiros que estão na descrição.
+                        20:39
+                        Certo? Tô esperando para isso acontecer. Regrinha de três, você pode fazer à vontade. A não ser que tenha algum tipo de recompra de ações, etc. Aí a gente tem que remodelar esse estudo. E teve recompras recentemente, então eu não vou fazer minha regrinha de três, não. Mas eu vou monitorar esse gráfico.
 
 
-                        21:03
-                         Vejo todos vocês no próximo conteúdo. Tchau, tchau.
+                        20:54
+                         Mês sim, mês também. Acho que a Vale vai valer entre 180 e 150 Bi. Estamos em 222. Contando R$ 44 ali é o destino. Veremos se eu acerto ou se ela decola, pessoal. Qual que é o alvo? Se ela decolar BR não tá errado. R$ 94,51 para ontem na Austrália. Certo? O ciclo, eu acho que nós estamos concretizando aí os 4 a 5 anos de queda de 2010, 11 a 2016. Estamos no meio do caminho.
+
+
+                        21:24
+                         Agora falta só definir um desconto via marketcap. Eu acho legal, tá? via marketcap, eu acho que é bem bom. A Vale tem o seu valor, acho que de 150, 180 B. Chega de queda. Minha opinião, deixe nos comentários a sua. Veja o descontão aí da minimal, a promoção, na verdade, de Black Friday. Eu que tô vestindo uma minimal nesse exato momento.
+
+
+                        21:45
+                         Um abraço, pessoal. Ciao ciao. und
 
 
                                             Resuma qualquer vídeo instantaneamente
@@ -589,6 +593,10 @@ Tubetranscript.com
                                             Para obter um resumo, primeiro gere uma Transcrição PRO usando reconhecimento de fala com IA.
 
                                                 Gerar Transcrição PRO
+
+
+                                                Copiar
+                                                Baixar
 
 
                                                 O resumo está pronto!
@@ -953,7 +961,8 @@ Tubetranscript.com
                     max-width: 100%;
                 }
 
-                #main-transcript:has(div.transcript-content > div.transcript-group-box) #transcript-action-panel{
+                #main-transcript:has(div.transcript-content > div.transcript-group-box) #transcript-action-panel,
+                #summary-action-panel {
                     display: flex;
                     flex-direction: column;
                     gap: 5px;
@@ -1387,7 +1396,7 @@ Tubetranscript.com
             }
 
             $(document).ready(function () {
-                const videoId = "RSsCFy5I918";
+                const videoId = "lij-cGFMqYM";
                 const fileVideoId = "";
                 const translateLang = "";
 
@@ -1491,6 +1500,21 @@ Tubetranscript.com
                 // Initialize Bootstrap tabs (handled by Bootstrap, no need for additional code)
             });
 
+            function downloadTextFile(content, filename) {
+                const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = filename;
+                document.body.appendChild(link);
+                try {
+                    link.click();
+                } finally {
+                    document.body.removeChild(link);
+                    URL.revokeObjectURL(url);
+                }
+            }
+
             function downloadSubtitles(format) {
                 if (!savedTranscription) {
                     return;
@@ -1529,17 +1553,7 @@ Tubetranscript.com
                     throw new Error('Unsupported format. Use "srt" or "vtt" or "txt"');
                 }
 
-                const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
-                const url = URL.createObjectURL(blob);
-
-                const link = document.createElement('a');
-                link.href = url;
-                link.download = `RSsCFy5I918.${ext}`;
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-
-                URL.revokeObjectURL(url);
+                downloadTextFile(content, `lij-cGFMqYM.${ext}`);
             }
 
             // Helper functions for formatting and grouping transcript
@@ -1553,7 +1567,7 @@ Tubetranscript.com
 
             function extractTranscriptFromHTML(withTimecodes){
                 let contentBody = "";
-                const videoId = "RSsCFy5I918"
+                const videoId = "lij-cGFMqYM"
                 const url = `https://www.youtube.com/watch?v=${videoId}`;
                 // contentBody += `${document.title}\n`;
                 contentBody += `${url}\n\n`;
@@ -1584,46 +1598,62 @@ Tubetranscript.com
                 }
                 const contentBody = extractTranscriptFromHTML(withTimecodes)
                 copyTextToClipboard(contentBody);
-                Swal.fire({
-                    icon: 'success',
-                    title: 'Copied!',
-                    text: 'Text copied to clipboard.',
-                    position: 'bottom-end',
-                    timer: 1500,
-                    showConfirmButton: false,
-                    toast: true
-                });
             }
 
-            function copyTextToClipboard(text) {
+            function extractSummaryFromHTML() {
+                const sections = document.querySelectorAll('#summary-result .summary-section');
+                return Array.from(sections)
+                    .filter(section => getComputedStyle(section).display !== 'none')
+                    .map(section => section.innerText.trim())
+                    .filter(Boolean)
+                    .join('\n\n');
+            }
 
-                if (!navigator.clipboard) {
-                    fallbackCopyTextToClipboard(text);
-                } else {
-                    navigator.clipboard.writeText(text).then(function () {
-                    }, function (err) {
-                    });
-                }
-                function fallbackCopyTextToClipboard(text) {
-                    var textArea = document.createElement("textarea");
-                    textArea.value = text;
+            function copySummary() {
+                copyTextToClipboard(extractSummaryFromHTML());
+            }
 
-                    // Avoid scrolling to bottom
-                    textArea.style.top = "0";
-                    textArea.style.left = "0";
-                    textArea.style.position = "fixed";
+            function downloadSummary() {
+                downloadTextFile(extractSummaryFromHTML(), 'lij-cGFMqYM_summary.txt');
+            }
 
-                    document.body.appendChild(textArea);
-                    textArea.focus();
-                    textArea.select();
-
-                    try {
-                        var successful = document.execCommand('copy');
-                        var msg = successful ? 'successful' : 'unsuccessful';
-                    } catch (err) {
+            async function copyTextToClipboard(text) {
+                try {
+                    if (navigator.clipboard) {
+                        await navigator.clipboard.writeText(text);
+                    } else {
+                        const textArea = document.createElement("textarea");
+                        textArea.value = text;
+                        textArea.style.top = "0";
+                        textArea.style.left = "0";
+                        textArea.style.position = "fixed";
+                        document.body.appendChild(textArea);
+                        try {
+                            textArea.focus();
+                            textArea.select();
+                            if (!document.execCommand('copy')) {
+                                throw new Error('Copy command failed');
+                            }
+                        } finally {
+                            document.body.removeChild(textArea);
+                        }
                     }
-
-                    document.body.removeChild(textArea);
+                    Swal.fire({
+                        icon: 'success',
+                        title: 'Copied!',
+                        text: 'Text copied to clipboard.',
+                        position: 'bottom-end',
+                        timer: 1500,
+                        showConfirmButton: false,
+                        toast: true
+                    });
+                } catch (err) {
+                    console.error('Failed to copy text to clipboard:', err);
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Copy failed',
+                        text: 'Could not copy text to clipboard.'
+                    });
                 }
             }
 
@@ -2109,6 +2139,8 @@ Tubetranscript.com
                     }
                 }
 
+                $('#summary-action-panel').toggle(Boolean(data.summary ||
+                    (!blockSummary && (data.keyPoints?.length || data.analogy || data.definitions?.length))));
                 $('#summary-result').show();
             }
 
@@ -2144,7 +2176,7 @@ Tubetranscript.com
 
             // Retry summary
             function retrySummary() {
-                const videoId = "RSsCFy5I918";
+                const videoId = "lij-cGFMqYM";
                 summaryLoaded = false;
                 fetchAndRenderSummary(videoId);
             }
@@ -2155,7 +2187,7 @@ Tubetranscript.com
                 summaryLoaded = true;
                 // Hide promo on desktop when loading starts
                 $('#summary-promo').hide();
-                const videoId = "RSsCFy5I918";
+                const videoId = "lij-cGFMqYM";
                 fetchAndRenderSummary(videoId);
             });
 
@@ -2200,7 +2232,7 @@ Tubetranscript.com
             function startProTranscription() {
                 if (proTranscriptionStarted) return;
                 proTranscriptionStarted = true;
-                const videoId = "RSsCFy5I918";
+                const videoId = "lij-cGFMqYM";
                 fetchProTranscription(videoId);
                 gtag('event', 'pro_transcription_start');
             }
@@ -2334,7 +2366,7 @@ Tubetranscript.com
 
             // Retry Pro Transcription
             function retryProTranscription() {
-                const videoId = "RSsCFy5I918";
+                const videoId = "lij-cGFMqYM";
                 proTranscriptionStarted = false;
                 startProTranscription();
             }
@@ -2348,7 +2380,7 @@ Tubetranscript.com
                 }
 
                 let contentBody = "";
-                const videoId = "RSsCFy5I918";
+                const videoId = "lij-cGFMqYM";
                 const url = `https://www.youtube.com/watch?v=${videoId}`;
                 contentBody += `${url}\n\n`;
                 contentBody += `Transcript:\n`;
@@ -2361,15 +2393,6 @@ Tubetranscript.com
                 });
 
                 copyTextToClipboard(contentBody);
-                Swal.fire({
-                    icon: 'success',
-                    title: 'Copied!',
-                    text: 'Text copied to clipboard.',
-                    position: 'bottom-end',
-                    timer: 1500,
-                    showConfirmButton: false,
-                    toast: true
-                });
             }
 
             // Download Pro Transcription subtitles
@@ -2404,7 +2427,7 @@ Tubetranscript.com
                         content += `${index + 1}\n${start} --> ${end}\n${sub.t}\n\n`;
                     });
                 } else if (ext === 'txt') {
-                    const videoId = "RSsCFy5I918";
+                    const videoId = "lij-cGFMqYM";
                     const url = `https://www.youtube.com/watch?v=${videoId}`;
                     content += `${url}\n\nTranscript:\n`;
                     savedProTranscription.forEach((sub) => {
@@ -2414,15 +2437,7 @@ Tubetranscript.com
                     return;
                 }
 
-                const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
-                const url = URL.createObjectURL(blob);
-                const link = document.createElement('a');
-                link.href = url;
-                link.download = `RSsCFy5I918_pro.${ext}`;
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-                URL.revokeObjectURL(url);
+                downloadTextFile(content, `lij-cGFMqYM_pro.${ext}`);
             }
 
             // Switch to Pro Transcription tab and start generation
