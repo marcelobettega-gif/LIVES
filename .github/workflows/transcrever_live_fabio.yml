@@ -3,10 +3,17 @@ name: Transcrever canais de mercado
 on:
   workflow_dispatch:
   schedule:
-    # Segunda a sexta, 09:07 em São Paulo = 12:07 UTC
-    - cron: "0 12 * * 1-5"
-    # Domingo, 09:11 em São Paulo = 12:11 UTC
-    - cron: "0 12 * * 0"
+    # Horários UTC; São Paulo = UTC-3. Tentativas redundantes fora da hora cheia.
+    - cron: "7 9 * * 1-5"
+    - cron: "37 10 * * 1-5"
+    - cron: "7 12 * * 1-5"
+    - cron: "17 14 * * 1-5"
+    # Domingo: três canais, 09:11 em São Paulo.
+    - cron: "11 12 * * 0"
+
+concurrency:
+  group: transcrever-canais-${{ github.repository }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -18,10 +25,10 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Instalar Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -87,7 +94,7 @@ jobs:
           # Run workflow manual = teste completo dos 3 canais.
           # Domingo agendado = rotina completa dos 3 canais.
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] || \
-             [ "${{ github.event.schedule }}" = "0 12 * * 0" ]; then
+             [ "${{ github.event.schedule }}" = "11 12 * * 0" ]; then
 
             echo "Modo completo: Fábio + BTG + Clube dos Dividendos."
 
@@ -131,6 +138,10 @@ jobs:
           echo ""
           echo "Total de canais que falharam: ${FAILURES}"
           echo "Mesmo com uma falha, os arquivos obtidos com sucesso serão commitados."
+          if [ "$FAILURES" -gt 0 ]; then
+            echo "::error::${FAILURES} canal(is) falharam; consulte os logs."
+            exit 1
+          fi
 
       - name: Formatar transcrições para leitura por linhas
         if: always()
