@@ -1,8 +1,8 @@
-VIDEO_ID: lij-cGFMqYM
-URL: https://www.youtube.com/watch?v=lij-cGFMqYM
-FETCHED_AT: 2026-11-25T10:22:53-03:00
+VIDEO_ID: wMR8kV2oFuQ
+URL: https://www.youtube.com/watch?v=wMR8kV2oFuQ
+FETCHED_AT: 2026-11-27T14:53:57-03:00
 SOURCE: TubeTranscript
-TRANSCRIPT_LENGTH: 110447
+TRANSCRIPT_LENGTH: 115913
 
 Tubetranscript.com
 
@@ -248,7 +248,8 @@ Tubetranscript.com
             }
         }
 
-        function openCWS(utm_content, audioToText) {
+        // ext = 'transcribe-audio-to-text' | 'summarize-youtube-video'
+        function openCWS(utm_content, ext = null) {
             switch(utm_content) {
                 case 'su_banner':
                     gtag('event', 'redirect_banner_click')
@@ -293,8 +294,19 @@ Tubetranscript.com
                 'cws_utm_content': utm_content
             });
 
-            const extID = audioToText ? "gfhhgpmndeebbmpojhjpgdpbbapffaka" : "apnedodbofogffiagpekmbeflilkcbgf"
-            window.open(`https://chromewebstore.google.com/detail/youtube-to-text/${extID}?utm_source=tubetranscript&utm_content=${utm_content}`, "_blank")
+            const extURL = getExtURL(ext)
+
+            window.open(`${extURL}?utm_source=tubetranscript&utm_content=${utm_content}`, "_blank")
+        }
+
+        function getExtURL(ext) {
+            const urlStart = 'https://chromewebstore.google.com/detail'
+            if (ext === 'transcribe-audio-to-text') {
+                return `${urlStart}/transcribe-audio-to-text/gfhhgpmndeebbmpojhjpgdpbbapffaka`;
+            } else if (ext === 'summarize-youtube-video') {
+                return `${urlStart}/summarize-youtube-video/pdkblhfjbafkmpkpkdfcccoddjgechom`;
+            }
+            return `${urlStart}/youtube-to-text/apnedodbofogffiagpekmbeflilkcbgf`;
         }
 
         // Event listener for language select change
@@ -374,203 +386,239 @@ Tubetranscript.com
 
 
                         00:00
-                        Olá, pessoal. Papo vídeo de hoje atualiza a análise da Vale. Comenta sobre Vale e minério de ferro, a sua anemia, principalmente do minério de ferro. Falo sobre a importância dos dividendos. a gente projeta dividendos para 2027, mas comento, sem eles, pessoal, seria ter seria melhor ter investido no minério de ferro direto lá de Singapura, por exemplo, nos contratos futuros, do que ter investido na Vale.
+                        Olá, pessoal. Papo do vídeo de hoje vai focar no setor de saneamento básico e distribuição de água. Então vamos falar sobre Sabesp, Copasa e Sanepar. As três ações disponíveis na B3 para nós, investidores pessoas físicas, investir. Pois bem, a dúvida será que eu vou tentar sanar para vocês, qual é a melhor empresa para ganho de capital? Investir a x reais e ganhar um retorno ali para vender no Qual a melhor empresa para dividendos? Vou vou segmentar em duas fases aqui e mostrar no gráfico para vocês qual é a média dos dividendos das
 
 
-                        00:25
-                         E eu trago esse gráfico para comprovar para vocês nos últimos 10 anos o retorno de cada um com e sem ajuste de dividendos. Falo sobre valuation, falo sobre projeção de dividendos e entrego o destino das ações que sim, na minha opinião, vão cair ainda mais. O descramer tá na tela sobre Amazônia. Seja muito bem-vindo ao clube.
+                        00:31
+                        duas melhor. No final do vídeo eu vou elencar uma delas, porque me chamou a atenção o retorno em janelas móveis, o que para mim acaba sendo mais simpático ao alocador de longo prazo ter escolhido essa frente às outras duas. E talvez, para surpresa de muitos, não seja a mais popular das três.
 
 
-                        00:43
-                         E esse conteúdo de hoje da Vale, pessoal, você que tá cheio de dividendos da Vale, aí a gente vai mostrar a importância dos mesmos logo na sequência. É um oferecimento da Minimal. Vista-se bem, compre três camisetas, leve a quarta gratuitamente, mais a carteira e a cada R$ 800 investidos em roupas da Minimal, você vai receber um voucher para concorrer a uma Mercedes, Mercedes C200, que eu deixo sempre aqui a arte para vocês verem o carrão.
+                        00:51
+                         Certo? Papo de hoje saneamento básico. Eu coloco o disclaimer sobre Bruno Mazzoni. Seja muito bem-vindo aqui ao clube. Lembrando que saneamento básico na B3, Copasa, Minas, Sabesp, São Paulo, e nós temos a Sanepar, Paraná. Quem sabe mais para frente a gente não tenha à disposição outras empresas. Nós temos a AEG via Itaúsa.
 
 
-                        01:12
-                         Certo? Vamos lá, dando sequência no conteúdo de hoje, pessoal, começo com esse gráfico aqui que, de certa maneira, é polêmico, mas vocês que me acompanham já há algum tempo, talvez nem achem mais, né? Eu tenho utilizado e muito devido ao ano específico de 2025, ter sido um ano de muitos dividendos e daquela correria para pular o novo, a nova taxação de 2026.
+                        01:13
+                         A Itaúsa é uma holding que investe na AEG, que é a maior empresa privada de saneamento básico, mas diretamente na AEG por hora não. Quem sabe 2027 ela não abra capital. Certo? Feito isso, vamos lá para o estudo, pessoal. Quem quer resposta pronta, qual foi a melhor companhia em ganho de capital? E eu peguei aqui 2006 a 2026, estamos falando aí de 20 anos.
 
 
-                        01:37
-                         Eu tenho tirado o ajuste dividendos de diversas companhias para tentar descobrir uma das expertizes aqui do clube dos dividendos não é só fazer análise de empresas de dividendos. Falar que dividendos importam é uma ótima estratégia, mas também entregar os aportes via ordens limitadas e também os aportes pensando em dividendos sintéticos, utilizando opções.
+                        01:36
+                         A melhor de longe foi a Sabesp, de longe, 1944%, principalmente pós boatos e confirmação da privatização. Este gráfico, pessoal, tira todos os proventos pagos. Aqui tá somente o preço, price action, se você for gourmetizado. Então tirou os dividendos, que é o próximo gráfico, eu vou incluir dividendos embaixo indicador, dividend yield, e aí nós podemos tirar outras conclusões.
 
 
-                        01:55
-                         Esse gráfico aqui contempla o seguinte: vale sem ajuste dividendos versus o minério de ferro negociado em dólar lá em Singapura. E eu utilizei aqui, apesar de tá o ticker vale 3, eu utilizei a, coloquei a vale. Só eu poderia ter colocado Vale 3 e deixado tudo em dólar, mas eu preferi colocar a Vale. Então, o correto seria Vale versus minério de ferro em Singapura.
+                        02:05
+                         Mas de ganho de capital, comprei a X e hoje estou com X vezes vários foi a Sabesp. Segundo colocado foi a Sanepar, e aqui eu utilizei Sanepar quatro, porque eu tenho um histórico mais longevo. Sanepar 11, se eu não me falha a memória, lá para meados de 2015, né? 14 15 ali que ela veio para a bolsa ou até mais para frente em 2016.
 
 
-                        02:21
-                         E essa esse foi o retorno, pessoal, de 2014 para cá. Quem por algum motivo aqui é uma crítica minha, tá? Aos analistas que que sou da classe, então posso criticar, mas também a quem tagarelou. em 2025, que por algum motivo X YZ, essa alta da Vale se deu devido a Vale estar produzindo muito cobre e ser uma prox então do mercado de cobre a alta.
+                        02:26
+                         Terminamos com a Copasa 685, patinho feio. Tirando os proventos, nós temos essa rentabilidade aqui, pessoal, que o primeiro ponto é ganho de capital. Tira os proventos, vamos supor que você gastou em outra coisa, investiu em outro ativo, os proventos recebidos por essas três, qual foi que retornou mais? Sabesp, segunda Sanepar, terceira Copasa. Avançamos, pessoal.
 
 
-                        02:52
-                         Eu acho que essa essas pessoas estão pedavidas agora chateadas com a Vale. Por que não? A Vale de 2014 para cá, pessoal, minério de ferro em azul, vale em preto, aonde um foi, o outro foi atrás. E naturalmente durante alguns períodos, a Vale conseguiu ter um retorno, abrir uma boca de jacaré tanto para baixo quanto para cima, a depender da idiclicidade, idiidade matando o português aqui.
+                        02:48
+                         Agora eu vou para este gráfico aqui. E esse é um pouco mais difícil, pelo menos na minha opinião, de explicar. Por quê? Porque esse gráfico tem o retorno que eu acabei de mostrar para vocês aqui em cima, legal, mas embaixo tem o dividend yield. E o dividend yield, pessoal, para as três companhias, tá? Teve dois ciclos.
 
 
-                        03:21
-                         Brazuca, topiniquim, palavra difícil de falar para caramba, mas teve tem alguns momentos, algumas janelas onde o minério vai para um lado e a vale vai pro outro, mas são poucas. Talvez tenha sido essa uma janela em 2024 para baixo, em 2025 para cima, chegando aqui próximo da do retorno do minério. E agora 2026, pessoal, a gente abre uma boca de acaré de cerca aí de cerca não, né? Mais de 20% espelhado, vale caindo 24.6%.
+                        03:06
+                         O primeiro ciclo de 2006 a 2016, 10 anos então, e o segundo ciclo, a segunda década, 2016 ao ano atual, 2020 No primeiro ciclo eu coloquei em amarelo, vocês vão perceber que quem está em amarelo é a Sanepar. Quem está em verde, Sabesp. Quem está em azul é Copasa. Então, no primeiro ciclo 2006 a 2016 eu elenquei aqui, visualmente falando, a Sanepar como o melhor, ou a melhor pagadora de dividendos.
 
 
-                        03:53
-                        Quanto o minério de ferro de 2014 para cá, pessoal, o minério de ferro não saiu do lugar. Ou seja, você construtor civil, construtor chinês, né, incorporador, etc., tá muito feliz com o minério de ferro. Você teve a principal comorte utilizada aí, volátil, é bem verdade, mas ela não andou nos últimos 10 anos.
+                        03:38
+                         Na média ela teve ali 9,93 por cento. A mínima chegou a 2 por cento, 2,05. Aqui é o dividend yield dos últimos quatro trimestres. Então, para essa linha se mover, pessoal, todo provento novo pago, bruto, aqui no TradingView não é líquido, é bruto, todo provento pago, todo novo provento pago, ele é somado aos últimos quatro trimestres.
 
 
-                        04:17
-                         Então, a bolha do setor imobiliário chinês, a falta de crescimento no setor de construção civil chinesa, deixar o minério anêmico, ótimo pra economia real, nem tanto pra economia para as aplicações financeiras, sendo que 2020 e 2021, pessoal, deixou todo mundo mimado, né? Quem era novo na bolsa e viu o minério de ferro ou não viu, né, o minério de ferro decolar, chegar aqui a poderosos 150% de retorno em dois em 2 anos, não, em 1 ano.
+                        04:03
+                         E aí vai se conforme cai ou aumenta os proventos com esse retrovisor dando uma comprimida na sazonalidade, né? Dando uma ajustada ali na sazonalidade. Eu gosto eh últimos 12 meses, TTM, né? Trailing 12 months, enfim, inglês ou em português, o básico que a gente tem para esses dados, geralmente, são os últimos quatro trimestres ou os últimos ah 12 meses, certo? Voltando então.
 
 
-                        04:55
-                         Minério de ferro subiu 150% 2020 a 2021. A Vale chegou aqui próximo dos 100%, eu acho que chegou até a 100%, tá? a dobrar a capital. E aí o minério desabou logo na sequência shutdown, pandemia. Grande motivo foi disrupimento da cadeia da oferta e não aceleração da demanda, coisa que nós vimos somente lá no início da década dos anos 2000, quando a China foi integrada à Associação de Comércio, né, ah, global.
+                        04:29
+                         Então a Sanepar foi o grande destaque. Vejam que de 2006 até 2013, pessoal, é bem importante as peculiaridades aqui do mercado, né? 2006 a 2013, olha, a disputa foi muito grande. A Copasa talvez aqui com mais destaque em um momento, depois Patinho Feio no outro. A Sanepar, Patinho Feio em determinado momento e a partir de 2013, nossa, Sanepar, não sei o que aconteceu com os governos ali paranaenses, podemos comentar sobre isso, tentar pesquisar, mas 2013 a 2016 a Sanepar não teve nos preços, tá? Uma queda tão expressiva frente Copasa,
 
 
-                        05:24
-                        Então, que que nós estamos vivendo no Mineério, pessoal? Uma lateralização eterna. Sem dividendos, a Vale tá caindo 24%. nos últimos 12 anos versus o minério que tá ali 0,95. A importância dos dividendos está nesse número, pessoal, -24.6 em dólar para mais. Aqui eu coloquei 27.60, pessoal, me perdoem, tá? Não é 27, não, é 57, tá? Tá errado aqui. Não é 27, não é 57.
+                        05:09
+                        frente a Sanepar. Na verdade, a queda nos preços aqui foi generalizada na bolsa, porém somente a Sanepar aumentou e muito os proventos ou manteve os proventos com a queda dos preços, chegou a pagar em 2016 algo em torno de 17,82% puxando a média para 9,93. Então Sanepar foi eleita 2006 a 2016 a melhor pagadora de proventos nesse determinado momento, nessa fotografia que passei para você.
 
 
-                        05:56
-                        Então, de -30 para mais 60. Essa é a importância dos dividendos. No mesmo no mesmo contexto, estamos falando aí de 2014 a 2026. Então aquela alta vertiginosa 2025, quem falou que foi pelo cobre ou por algum outro motivo, a não ser dividendos, pessoal assim, ou não sabia, tá? ou simplesmente eh quis dar uma migué na análise porque foi único, exclusivamente a corrida pelo magnífico que a Vale entregou ali pros acionistas em 2025 de 12%.
+                        05:38
+                         Agora, se a gente avançar no gráfico, eu vou ficar aqui na telinha para vocês e pegarmos aqui a última década, 2016 a 2026, o cenário muda, fica esquisito porque a Sanepar da bolha dos proventos passa para uma queda muito brusca dos proventos e acaba retornando aqui ao pelotão. A partir de 2016, pessoal, o pelotão começou a ter uma empresa volátil.
 
 
-                        06:39
-                         R$ 7 e 6 por ação. Beleza? Eu fecho essa parte aqui da importância dos dividendos, tá? Nos números, tá? na dificuldade de nós, pessoas físicas, em coletar todo esse retorno e saber e saber não, porque a gente sabe e de fato utilizar da melhor maneira. Algumas corretoras agora estão com a ferramenta de reinvestimento de dividendos automático.
+                        06:01
+                         Que empresa é essa? Azul aqui, ó, que é a a Copasa. A Copasa, pessoal, não é brincadeira. Os preços da Copasa retornaram menos do que Sanepar, do que Sabesp consistentemente de 2016 até o momento, tá? Porém, os proventos, pessoal, olha, vou dizer, Copasa mais pareceu uma small cap de varejo, sei lá. Olha só esses proventos, que maluco.
 
 
-                        07:02
-                         Isso é muito bom, tá? Principalmente para quem já tem um capital maior investido, já faz esse reinvestimento, porque esses dividendos foram espaçados. Ao receber, ao receber provento, a gente recebe de maneira passiva os dividendos de uma companhia. a gente tem que táar ligado na conta para já reinvestir no D mais1 para de fato você ter coletado ou estar coletando de certa maneira os 56 57.
+                        06:25
+                         Mas fazer o quê? O que eu estou utilizando no vídeo de hoje é uma média aritmética. Então a mínima da Copasa em 2016, a máxima da Copasa em dividendos em 200 e 22, 22,83% foi a máxima, a mínima foi 0,12 zero, tá? Ela é, ela foi, né, eleita nessa última década a empresa do setor de saneamento com o melhor pagamento de dividendo para quem segurou, foi holder, você teve uma média ali em 11,47% Voilà, pessoal.
 
 
-                        07:27
-                        6% de retorno com o ajuste de dividendo. Então agora dou sequência pessoal só para dizer receita teve o pico em 2020 a 2022, pandemia, lockdown, todas as cíclicas aproveitaram e muito, os balanços ficaram estelares, só que vem a ressaca. Essa ressaca é pós Rússia e Ucrânia. E digo a ressaca da Vale tá at que OK.
+                        06:58
+                         Aqui de novo, dividendo é traiçoeiro, dados de mercado são traiçoeiros, por quê? A boa parte de nós, médios afegãos, a gente vai investir uma vez por mês, uma vez a cada dois meses. Quanto mais a sociedade pejotiza, né, mais a gente vive de renda e não salário. Então a periodicidade muda, é dinâmica dentro do ano. Por isso que o melhor indicador é sempre aquele chamado de ou porque é do seu preço médio que você tem o seu dividendo.
 
 
-                        07:50
-                         O lucro parou, a receita parou de ceder. Já em 2023, 2024, 25, 26, apresentou uma melhora, mas obviamente que não é uma melhora cavalar como foi de 2020 a 21. Então, receita se recupera estável. Vamos, vamos colocar estável, enquanto que os custos continuam. Então, o custo de mercadoria, o custo de de serviço vendido, no caso dela, o custo de comorte, pessoal, ah, é frete, é logística, tudo subiu.
+                        07:28
+                         E aquela porcentagem em relação ao seu preço médio ou aquele valor do dividendo em relação ao seu preço médio, a porcentagem é o real ou o sobre o custo que você teve ali médio para adquirir as ações. Eu não tenho como chegar na sua pele, na sua carteira e dizer qual foi a melhor. Aqui é simplesmente pegando o vale e o pico em duas décadas diferentes e distintas que, olha, sinceramente, está bem nítido que foi bem diferente, né, os regimes de proventos.
 
 
-                        08:14
-                         Custo de financiamento, se eu colocasse custo financeiro também, tanto no Brasil, CDI, quanto lá fora, os bonds emitidos, por mais que as empresas emitam bonds com pré pré-fixado, né, olha, não é brincadeira, subiu demais os juros praticados lá fora de 2021, 22 para cá. Então é um rebote, é um espelho do bom momento, entre aspas, porque paraa economia real estávamos vivendo ali numa pandemia, mas agora a gente tem um espelho macroeconômico negativo e o setor de minério de ferro, né, eh foi muito bom paraas construtoras chinesas,
+                        07:58
+                         De 2016 para 2026 a Copasa mudou totalmente e 2006 a que >> Sanepar deu uma acelerada ali muito fora do padrão, muito fora do padrão. Eu diria que a Sabesp é a mais ordeira e, por incrível que pareça, atualmente a Sabesp é o maior dividend yield se olharmos para o retrovisor dos últimos 12. Então será que a Sabesp 2026 a 2036 vai ser a melhor pagadora, pessoal? O fato é que as três são boas empresas.
 
 
-                        08:46
-                        pras empresas chinesas, porque em 10 anos ele não se moveu, não se moveu em dólar. Então, pra economia real foi maravilhoso. Agora, pra economia financeira, tá, como os custos outros continuaram subindo, a comorte simplesmente não repôs nem de longe a inflação global. Beleza? Ponto. Agora a gente vai falar sobre dividendos.
+                        08:31
+                        Copasa e Sanepar tendem a pagar mais dividendos, seria a minha opinião. A Sabesp agora privatizada talvez vire uma dividendeira. A ver, tá? Ela é a campeã em retorno de capital. Pode ser que a próxima década ela deixe de ser a campeã em retorno de capital, até por ter subido bastante, né? Os preços se acomodem e ela passe a ser a melhor pagadora de dividendos, completando aí três décadas sendo dirigidas, né, polipositions uma década para cada empresa diferente.
 
 
-                        09:07
-                         E para falar de dividendos, eu eu começo com o gráfico sem ajuste. E vamos manter vamos manter aqui o gráfico sem ajuste. Pessoal, dado importante, olhem pro indicador aqui embaixo. Divida New de 2006 a 2026. Saímos ali de 2008 de 1% para 2023, 23%. Uau, muito dividendo ali, né? Só que o principal número que se repetiu em diversos ciclos, pessoal, tá aqui, ó, o quadrante inferior de 25%, de 0 a 100, né? 6,61%.
+                        09:03
+                         É um setor que eu gosto? Sem dúvida nenhuma. É um setor de cresidendos? É um setor de cresidendo, principalmente Copasa. Na minha opinião, Minas carece mais de infraestrutura, acho que tem mais potencial ali de crescimento com dividendo. Beleza. Agora eu ponho uma pimentinha, pessoal, que é colocar o índice de utilidade pública, que é o melhor índice hoje, que reflete também as ações de saneamento.
 
 
-                        09:40
-                        Então você holder que investe na Vale pra vida inteira, talvez até com periodicidade, com frequência alta, né, mensal, trimestral, enfim, saiba, você tem uma grande chance de no compilado final, tá? Tá recebendo ali vale mais retorno do papel cru, mais 6.6% ao ano, 6.7% 7% ao ano é o dividend yeld que nesse estudo aqui eu chego aproximado.
+                        09:24
+                         Aqui tem energia elétrica, saneamento e distribuição de gás. O IPO do util foi lá em 2011. Nós temos agora o TL L 11 como instrumento disponível para alocar. E aí de 2011 a 2026, pessoal, a Sabesp ganha do util, porém o util ganha das Copasa e ganha da Sanepar. Isso tudo tirando proventos, pessoal, tirando provento, tá? Você tem que somar a a o retorno das a da Copasa mais dividendos.
 
 
-                        10:08
-                         E quando eu comparei com o estudo feito aí já automatizado, né, pela plataforma ETF1, olha, foi quase o dividend médio anualizado agora de 2011 a 2025, não de 2006, tá? De 2011 a 25, pessoal, tirando 2026 foi de 6.88%. Então tá muito próximo quem utiliza a regra de bazin para investir, a Vale passa com uma consistência de dados bem legal.
+                        09:53
+                        Eu até aqui vou conferir para vocês. Pausei o vídeo, conferência feita, pessoal. Aqui é sem os dividendos adicionados ao retorno das ações. Quando eu adiciono o retorno de dividendos às ações, o mesmo gráfico agora muda bastante. O util vai lá para baixo, tá? É o que menos retorna. A campeã aqui com dividendos está em laranja, aqui em laranja é a Copasa.
 
 
-                        10:35
-                         E é óbvio, quem gosta de trade macroeconômico vai ter ali espasmos de 2 a 3 anos que o seu yeld que na média de 20 é 6,5 7, vai saltar para 15, para 20. Saiba disso. Beleza? Bom, o é de 10%, acho que vai ceder, vai na casa dos 6 e pouco, mesmo com os preços caindo, porque a gente já tá percebendo que a empresa vai valorizar mais o caixa do que distribuir pro vento.
+                        10:17
+                         Então a Copasa de 2011 para cá é a que mais retorna. Em verde, nesse momento, está a Sabesp. Sabesp é a segunda colocada, muito próxima ali da Copasa com a da da Copasa com 1.323 e a patinho feio por hora é a branca, que é a SAPR4, a Sanepar, com 1.258. O util ficou lá para baixo nessa fotografia aqui. Fica difícil eu pegar exatamente o mesmo ponto do gráfico anterior desde o IPO aqui.
 
 
-                        11:00
-                         Se até as BigTech estão fazendo isso lá fora, porque nós também tupiniquins aqui. Beleza? Uma pena, volta a repetir, quem quis colar a vale, a cobre, pessoal, são teses diferentes, tá? Então eu nem vou comentar muito sobre preço teto, pessoal. Acho que não vai agregar muita coisa aqui a parte de dividendos nesse vídeo para vocês.
+                        10:47
+                         É exatamente isso, pessoal. Então a importância dos dividendos em um gráfico está aqui. Qual que é o trabalho nosso como investidor de dividendos então, pessoal? Vale a pena? Vale muito a pena. Qual a dificuldade de ter esse retorno na nossa carteira? É simplesmente esse retorno é um aporte e segura. Um aporte segurou? Legal, esse é o retorno.
 
 
-                        11:24
-                         Agora vai agregar, e aqui vocês estão vendo à direita eu rolando para cima, a perguntinha que eu fiz pra inteligência artificial, pro analista snior que o Warren AI da minha Investing Pro. Mas antes de ver a resposta dele sobre qual a projeção de dividend y e dividendos por ação para vale, as ações vale 3 em 2027, janeiro e dezembro.
+                        11:05
+                         Quem faz dólar cost averaging, pessoal, é dividend yield on cost. E aí o influenciador não consegue estar na sua pele. Esse é um ponto importante. Além do fato de dividendos ser algo passivo, né, pessoal? A gente recebe na nossa conta e temos que ficar atentos. Agora cada vez mais as corretoras estão oferecendo o reinvestimento automático, show de bola.
 
 
-                        11:45
-                         Antes da gente olhar para essa projeção que é de 3,81, vamos olhar para as expectativas de mercado. Em azul, preço da Vale, R$ 56, no momento que falas, falo com vocês. Em branco, forte, espesso, sem ser pontilhado, é a média do preço alvo dos analistas que a Investin tem proprietária, essas essas informações. R$ 91,46. tá subindo essa média enquanto os preços estão caindo.
+                        11:23
+                        Que senão a gente tem que estar atento para o dinheiro não ficar parado ali. Então tem essas duas duas partes dos dividendos que muitas vezes a plataforma vai lá e indica para a gente um retorno e na nossa conta a gente percebe, ah, não é esse retorno que eu estou tendo. Certo? E é justamente falando nesse retorno, pessoal, que a gente pula agora para outra plataforma, que é a ETF1, para nós olharmos em retornos reais de 2005 2005 a 6 ali para cá.
 
 
-                        12:10
-                         Já a modelagem de valuation, o preço médio da o preço médio da média, me perdoe, o preço justo da média dos modelos matemáticos, fluxo de caixa descontado da Investe em Pro, estão em queda ainda, que os fundamentos estão em queda. R$ 76,90 é a média. Então o upside pros analistas, paraas recomendações das casas, está subindo 62% e subindo, saindo aí do zero para 62%.
+                        11:50
+                         Agora eu não pego o o ETF, né? Eu vou pegar o índice de referência utilidade pública, mas aqui na ETF1 eu consegui puxar ele desde 2006, tá? Então desde 2006 o retorno real da Sabesp, contando agora com dividendos, é a maior com 978 desde 2006. A segunda é a é a Sanepar com 770, a terceira é a Copasa com 556, A, o quarto é a pública, o quinto é o índice de dividendos, o sexto é o Imab, e o último é o CDI dados de 2005, pessoal, para cá, dá para falar exatamente dados de fevereiro, me perdoe, fevereiro de 2006 a 23 de novembro de 2026, tá? Que eu
 
 
-                        12:36
-                         Então a queda atual, muito bem-vinda, muito bem-vinda. A Vale esteve cara para os analistas no início de 2026, ó o branquinho aqui, que é a média dos preços alvos. Então saiu de zero de upside para queda atual, 62.75 de upside. E olha os analistas, pessoal, se a gente olhar para esse indicador especificamente, quando o upside chega a zero, é, é, não digo que é batata, tá? Mas a vale cai, tá? Lembrando que a Investin, ela sempre utilizou casas gringas, tá? Então, a média do preço alvo aqui é segundo a ótica gringa, não é casa, não é research
+                        12:32
+                        peguei esses dados aqui da ETF 1, cravo e finalizo agora. Num ambiente, num contexto de 20 anos, considerando dividendos e que foi reinvestido esses dividendos, a Sabesp foi a melhor opção. Está sendo. Logo na, com 978% real aqui, tá? Descontado a inflação, não é nominal. Seguido pela Sanepar, seguido pela Copasa e aí a gente vai para utilidade pública, índice de dividendos, Imab e CDI.
 
 
-                        13:13
-                        brasileira. Mas percebam, quando o upside ficou zero aqui em relação ao preço alvo, as ações estavam próximas ou de fato em topos, em topos de mercado. Engraçado, né? Enfim. Já o preço justo é muito menos volátil, né? Porque cuida de valuation conta matemática e não de subjetividade de analista.
+                        12:59
+                         Então vejam, os stock pickings aqui valeram a pena, pessoal. As três bateram o índice de utilidade pública, as três bateram o índice de dividendos, o CDI e a Imab. Então, conclusão, é um ótimo setor para alocar? Ponto final. Abraça uma, gosta da tese, estuda, tira o DNA para você ter o melhor, que é o principal conteúdo do vídeo de hoje, é qual escolher, aí, Sabesp, Copasa, Sanepar? Olha, Sabesp é o melhor retorno passado.
 
 
-                        13:31
-                         Tá em 37% de margem positiva. A minha pergunta que eu fiz para Warren, pessoal, em relação às projeções de dividendos por ação pro ano de 2027, tá aqui, ó. Pegou a fonte da FINQL para DPA da Vale 3,81. Legal. Isso daria um wield aos preços de tela, né? 56 aproximadamente, entre 6,5 a 7%. Deixa nos comentários se vocês acreditam nesse y aqui para 2027.
+                        13:25
+                         Copasa e Sanepar estão brigando por hora, empatadinho ali, década a década, em termos de dividendo, talvez a Copasa com leve vantagem por ter uma média maior na última década do que a década que a Sanepar venceu. Talvez a Copasa seja elencada aí, e até por ter somente ordinária, prefiro a Copasa para dividendos, então é ali elencada a melhor empresa para dividendos.
 
 
-                        13:57
-                         Tá bem na média, né, do estudo que eu trouxe aqui, tanto de 2006 quanto da ETF1, né? Acabou, né, sendo uma coincidência. Bom, agora eu mudo de plataforma pra gente também utilizar uma segunda informação sobre Divid Projetado. Qual plataforma é essa? É a COI FIN. A Invest Pro é o seu parceiro, tem link na descrição com descontaço de Black Friday.
+                        13:45
+                         Volátil, mas a melhor empresa para quem segurar as pontas ali. Mas o principal é você escolher uma e determinar, caso seja um stock picker, estudo específico, seja na área de fundamentos, na área de valuation, na área de preço, para que o seu dividend yield on cost seja muito melhor do que qualquer plataforma ofereça, mostre para você, certo? E aí você pode falar em ordens limitadas, você pode falar em venda de opções para melhorar esse dividend yield on cost ou estudar a frequência do aporte, para que você faça o aporte em determinada
 
 
-                        14:20
-                         Mas a qual fim não, pessoal, então ah, não tenho descontinhos para colocar para vocês, mas é uma baita de uma plataforma, assim como a Finchat, que agora é fiscal Ai, eu uso muito, tá? Mas eu não consigo ter poder aqui para ser afiliado e trazer um desconto para vocês, tá bom? Qual que é o dividendo dividend y me perdoe, do next 12 months ntm, né, os próximos 12 meses pra Vale, tá em 7,64.
+                        14:15
+                        frequência, que estatisticamente você viu ali no estudo passado, sendo interessante a sazonalidade, certo? Agora, eu vou mostrar para vocês, pessoal, que o retorno total Sabesp ganhou. Agora, no retorno em janelas móveis, retorno como os aportes, por exemplo, sendo rentabilidade sendo zerada a cada 10 anos.
 
 
-                        14:45
-                         Então aqui não necessariamente engloba 2027, mas os próximos 12 meses, tá? Até novembro de 2027 a gente tem 7.64 de consenso. 85 é um desvio padrão para cima, 57 é um desvio padrão para baixo. Então teria aqui cenário pessimista 5,80, moderado 7,60 e otimista 8,80. Diga se você tá assim, é atraente para você, vale mais 7, vale mais 8, vale mais se em provos ou você vai preferir uma NTNB? Eu vou trazer uma análise no final bem crítica sobre os aportes de holder, tá? A gente avança para essa tal análise, pessoal.
+                        14:36
+                         Aqui, pessoal, nós temos esse tipo de janela sendo estudada a Sanepar, SAPR4, dando um banho em janelas de 10 anos, tá? Vencendo 82% a Copasa em 2.200 janelas, vencendo em 85% a a Sabesp, vencendo o índice de utilidade pública em 92% 2.500 janelas aqui, 2.600 janelas venceu 98% do CDI, 99% o IDIV e 94 % IAB. Então esse dado aqui do ETF 1, pessoal, infelizmente eu não tenho uma segunda plataforma para bater com janelas de 10 anos.
 
 
-                        15:23
-                         E aqui os dados são de dezembro de 2005 a outubro de 2026, vale 3 versus CDI, MAB e DIV. Bom, eu vou abrir rapidamente uma um papo aqui. Seguinte, quando a gente investe em empresas de comodes, empresas psíquicas, vocês viram a diferença que faz os proventos. Sem proventou. Aqui no Brasil as políticas de recompra não são tão famosas ainda, populares ou enérgicas como nos Estados Unidos.
+                        15:14
+                         Eu vou tentar trazer para vocês ao longo de dezembro o mais retorno, porque a gente tem duas plataformas para ver ali qual os dados específicos, né? Mas chamou muito a atenção, mas muita atenção mesmo. A a Sanepar acaba sendo aqui para o alocador, você dividir as a os retornos em janelas de 10 anos, vencendo aqui com números, assim, cavalares.
 
 
-                        15:48
-                        Tendem a ser, mas elas são pequenas, tá? Então as empresas não conseguem segurar muito os preços via recompra, consegue segurar, se subiu dividendo, p, todo mundo vai lá, como foi a Vale. Com isso em mente, você investir na Vale, como você investe no IDV, como no Divo 11, ou na Taa ou na SEMIG, ou na ou na CPFL, na BB Seguridade, empresas pagadores dividendos em setores acíclicos ou menos cíclicos à atividade econômica ou a câmbio ou a preço de comche, você vai estar cometendo um erro.
+                        15:35
+                         Então foi ela que eu decidi estudar. Utilizando a plataforma da Investing Pro, o que que eu fiz aqui, pessoal? É uma nova funcionalidade, é o gráfico, super gráfico que tem tanto preço justo, fundamentos como Warren AI aqui na direita. E uma novidade, pessoal, vocês que entrarem na Investing, vocês vão ter acesso a esse gráfico por hora gratuitamente.
 
 
-                        16:18
-                         Na minha opinião, a Vale você tem que comprar quando cai e cai muito. A SEMIG, as utilidades públicas e os bancos você tem que comprar. Dollar cost averaging para o setor best, para as best, ok? Dollar cost averaging para comortes, pessoal, não é brincadeira. E aqui eu vou tentar provar com evidências utilizando o o ETF1 em janelas de um ano versus CDI, IMAB e IDIV, ou seja, um aporte a cara 12 meses.
+                        15:54
+                         Então aproveitem, é um desconto sem apelo financeiro da Investing. É muito bom esse gráfico. Eu vou usar algumas funcionalidades agora, você vai aprender mais ou menos como utilizar, mas tem acesso a muito mais indicadores do que esses que eu vou mostrar no vídeo de hoje, certo? Vamos voltar lá para o gráfico então. O que que vocês estão vendo em azul price action da da Sanepar, Sanepar 4, tá? Em amarelo as modelagens de preço justo da Investe em Pro, a média dessas modelagens, fluxo de caixa descontado principalmente aqui, tá? Então, a evolução da dos modelos
 
 
-                        16:48
-                         Quem ganhou na maior parte das janelas? A Vale, pessoal, perdeu pro CDI, perdeu pro IMAB, perdeu pro ID. Ponto final em janelas de um ano. Ah, mas holder é legal. Vamos ver janela de 5 anos. Janela de 5 anos. A Vale empatou tecnicamente com o CDI, empatou tecnicamente com o IMAB, empatou tecnicamente com o IDV. Em janelas de 10 anos.
+                        16:26
+                        matemáticos. A gente percebe que eles foram bons indicadores para dizer que, opa, tá caro a Sanepar, ficou caro a Sanepar, ficou caro a Sanepar, ou seja, o preço em azul das ações batendo aqui no preço justo, encontrando o preço justo, de repente, tá? A Sabesp, a Sanepar me perdoe, teve uma janela boa aqui de distância, de upside, e agora o upside atual é de 25%.
 
 
-                        17:14
-                         A, contando dividendos aqui, tá? A Vale, então você tem que contando com o reinvestimento dos proventos. Tem isso também. O CDI em 10 anos a Vale bateu o CDI 59%. Empate técnico com IMAB e bateu o IDV em 58%. Holders um aporte a cada 10 anos aqui tá rentabilidade dos últimos 10 anos em várias janelas foram 1500 e poucas janelas. Legal.
+                        16:51
+                        Nos momentos que o upside foi zero, pessoal, zero ou até negativo, a Sanepar mostrou sim respeito ao preço justo. Então, a modelagem não é utópica, vale a pena utilizar e os indicadores estão todos aqui em cima. Eu utilizei o Coloquei vários favoritos, né? Os dois que eu que eu coloquei aqui é o preço justo e o upside do preço justo.
 
 
-                        17:34
-                         Então ela é melhor pro holder no longo prazo do que o CDI do que o IDIV. Mas vejam, versus o IMAB, pessoal, é pau a pau até em genera de 10 anos, já de 15 anos, de 20 anos. 20 anos é muito, né? Já de 15 anos, tá? Ela bate o CDI, perde pro IMAB, perde pro IDIV. Então não é fácil você fazer dollar costing, ou talvez não seja muito favorável, na verdade você fazer dolólar cost averging na Vale e sim comprar quando o negócio está derretendo, a não ser que você ache que não vamos usar mais minério na economia.
+                        17:13
+                         É o que eu utilizei aqui. Muito legal essa plataforma que tem o assistente sênior aqui do lado, cuja pergunta eu fiz, qual a projeção de dividendo yield, dividendo por ação para as ações da SAPR4, Sanepar, visando o ano de 2027, janeiro a dezembro, tá? Janeiro a dezembro. E aí a projeção, ela foi buscar o Warren AI foi buscar na Fin QL, tem esta projeção de dividendo por ação com preço de 6,72 do dia que eu fiz a pesquisa.
 
 
-                        18:03
-                        Então o retorno de 2005 para cá da Vale foi menor do que o IMAB e foi menor do que o IDIV. Ela perdeu pro IMAB e pro IDV. não só perdeu pro IMAV, pro IDV, como ela apresentou uma volatilidade muito maior. O Idiv 20 a Vale 34 quase o ID 21 e a Vale 34 e o IMA B6 7 Vá. Melhor ano da Vale 98, porém o Max Drawdown 80, o pior ano 51, o do ID 27, o Max Drawdown 57, que é alto também, mas ainda assim muito menor.
+                        17:39
+                         A projeção é de R$ 1,86 centavos. Uau! Não sei se se corresponde aqui, não vai ser intuito do vídeo, mas seria aos preços de hoje, seria aos preços de hoje, 27,7% de dividendo yield projetado. A ver se você gostou da Warren AI, se você gostou desse gráfico, pessoal, grava para você dia 25, Black Friday estendida, mas potencializada para vocês.
 
 
-                        18:35
-                         Então volatilidade importa, pessoal. Pelo menos essa seria a minha opinião. Ao investir na Vale e você quer investir todo santo mês, poxa, faça um estudo de janelas móveis. você vai ver que você vai ter uma vida muito mais tranquila, como um retorno muito parelho em renda fixa, em ntnbs ou em B5, P2, em NTNS 11 da vida, em uma B11 da vida, tá? Você vai ter uma vida mais simples.
+                        18:04
+                         Estendida não porque é amanhã, me perdoe, é sexta-feira Black Friday. Tô falando com vocês na quarta. Pessoal, 60% mais 15% off utilizando meu cupom clube. Aproveite, tá? Isso aqui vai até sexta-feira da Black Friday. Eu já tô divulgando para vocês na quarta. Lembrando que a Sanepar, pessoal, paga semestralmente, o que é um saco.
 
 
-                        18:57
-                         Feito isso, eu termino com minha análise técnica da seguinte maneira, pessoal. Bom, vou falar de novo. Meu alvo para vale 4488. Por nós tradamos, não. Eu só acho que ela vai voltar à mínima de março, ponto final. E o minério de ferro está lá. Acho que ela vai voltar porque o caixa que usou para pagar dividendos em 2025 não vai vir, não veio em 2026 e não vai vir em 2027, não vai ter atratividade ali para bombar esses preços para cima como foi em 2025.
+                        18:24
+                         A Copasa e a Sabesp, se não me falha a memória, são trimestrais. A Copasa com certeza, a Sabesp eu preciso confirmar, confirmar, mas talvez a frequência aqui te chateie, tá? A Sanepar, ela paga semestralmente e no ano de 2026 o primeiro semestre não rolou dividendos, tá? Vamos ver agora em dezembro se esse provento vem forte.
 
 
-                        19:23
-                         E o fluxo financeiro de 2025 também ajudou. Então foi um mundo perfeito para um o bare market rally aqui, se você gostar de literatura eh gringa, qual é o ciclo que nós estamos, pessoal, aqui é o ciclo de 2011 a 2014 16. Esse é o ciclo, é o mesmo ciclo de 2021 para cá mesmo, tá? Um pouco mais volátil, um pouco menos volátil, mas é a mesma coisa, tá? Dura 4 a 6 anos, dura 4 a 6 anos.
+                        18:43
+                         É por isso, muito provavelmente por isso, que a projeção da Warren tá altíssima para o ano que vem, né? R 1,86. Lembrando que em 2026, 2025 pagou R 1,62. Voltando aqui, a Warren tá projetando 1,86. É bem factível, tá? 1,86 bem factível. Só que aqui, pessoal, muito provavelmente, tá? A Warren, ah, já entendi o que a Warren fez.
 
 
-                        19:50
-                         Estamos no quarto ano de ciclo de baixa e tá tudo normal, tá tudo não repetindo, né, mas rimando com a história. É um, é legal você ir aportando aos poucos aqui para quando inverter o ciclo, você tá carregado. Sim. E aí você pode pensar um indicador, não só os pontos esotéricos do Bruno aqui, 448 sendo o principal deles, mas também a capitalização de mercado.
+                        19:09
+                         Muito provavelmente até deve ter colocado SAPR11, tá? SAPR11 deve ter deve ter colocado para SAPR4 o mesmo provento da SAPR11. Isso que é a droga de CTI Unit. Ai, porque aqui é o histórico da 11 e não da quatro, certo? Para quem tem dúvida, a Sanepar, pessoal, ela é composta, SAPR11, né? Por uma ordinária e quatro preferenciais.
 
 
-                        20:14
-                         Então na mínima de 2016 ela chegou a valer, pessoal, 45 bi. Acho que não volta não, mas o quadrante de 25% eu miro. Então qual que vai ser o sinal do fim do ciclo para mim, pessoal? Hoje a vale tá valendo 222 bi e a média é 317, então já tá descontada. Legal. Mas eu acho que entre 150, 180 e 150 bi é o fundo da vale. Será o fundo da vale.
+                        19:34
+                         Então o correto, vamos vamos corrigir aqui, tá? Porque tá com carinha que é sobre a Unit, a SAPR11. 1,86 a gente divide por cinco, 37 centavos. Aí eu acho que fica mais fidedigno, tá? A mesma coisa vale para os proventos distribuídos em 2025 para as SAPR4, pessoal, não foi R 1,62, foram 32 centavos, certo? Líquido, 32 a 33 centavos.
 
 
-                        20:39
-                        Certo? Tô esperando para isso acontecer. Regrinha de três, você pode fazer à vontade. A não ser que tenha algum tipo de recompra de ações, etc. Aí a gente tem que remodelar esse estudo. E teve recompras recentemente, então eu não vou fazer minha regrinha de três, não. Mas eu vou monitorar esse gráfico.
+                        20:00
+                         Isso é importante para quem é novo aí tá me acompanhando. Unit, pessoal, é uma aberração brasileira que junta-se ali ordinárias e preferenciais, faz um bolinho, tira geralmente o controlador dessa turma e aí eu não gosto, mas não posso falar muita coisa porque eu tenho posição na KLBN11. Finalizando o vídeo para ele não ficar gigantesicamente longo sobre essa história de dividendos e saneamento, pessoal, eu vou finalizar para vocês mostrando aqui que a Sanepar ela teve ao longo dos anos de 2011 a 16 a sua glória dos proventos, como mostrado no gráfico
 
 
-                        20:54
-                         Mês sim, mês também. Acho que a Vale vai valer entre 180 e 150 Bi. Estamos em 222. Contando R$ 44 ali é o destino. Veremos se eu acerto ou se ela decola, pessoal. Qual que é o alvo? Se ela decolar BR não tá errado. R$ 94,51 para ontem na Austrália. Certo? O ciclo, eu acho que nós estamos concretizando aí os 4 a 5 anos de queda de 2010, 11 a 2016. Estamos no meio do caminho.
+                        20:33
+                        anterior, tá? E de 2023 a ao momento atual, pessoal, principalmente por causa do rali de 2023 até 2026, esse rali nos preços não foi acompanhado por dividendos aumentando e aí ela saiu de 9% para atuais 1,67. A Sabesp nos últimos 12 meses é a que mais paga. É a patinho feio no histórico que eu trouxe para vocês, mas nos últimos 12 meses para queimar a língua de todo mundo é a que mais paga.
 
 
-                        21:24
-                         Agora falta só definir um desconto via marketcap. Eu acho legal, tá? via marketcap, eu acho que é bem bom. A Vale tem o seu valor, acho que de 150, 180 B. Chega de queda. Minha opinião, deixe nos comentários a sua. Veja o descontão aí da minimal, a promoção, na verdade, de Black Friday. Eu que tô vestindo uma minimal nesse exato momento.
+                        20:59
+                         Tirado essa dúvida aí e realidade do quão difícil é metrificar o seu dividend yield, tá? Mas eu tentei elencar aqui a Copasa como melhor e a Sabesp como violentamente a que mais gerou retorno de capital para um único aporte, a Sanepar ela acabou ganhando a medalha, pessoal, para finalizar o vídeo, da empresa mais interessante em janelas de retorno de 10 anos, que talvez converse muito com o holder.
 
 
-                        21:45
-                         Um abraço, pessoal. Ciao ciao. und
+                        21:25
+                         Então cada empresa de saneamento tem ali um troféu. Para finalizar em relação à análise técnica da Sanepar, não poderia deixar vocês órfãos dela, ela teve drawdowns desde o seu IPO, pelo menos desde o momento que eu tenho aqui acesso aos seus dados, 2004 aproximadamente, dentre 45 até 75 %. Entre 2013 a 2016 foi o pior drawdown.
+
+
+                        21:48
+                         Na pandemia foi 44 ah, me perdoe, 54. 2017 Joesley Day foi 45 e atualmente estamos caindo 36.84. Tá barato? Olha, fazendo o estudo agora estatístico dos drawdowns, das quedas em relação às máximas históricas, pessoal, eu vou dizer para vocês que a Sanepar, a partir do momento que, em relação à máxima histórica recente, estiver distante em cerca de 37 %, estamos a 27, tá? Se distanciar a 37 %, a gente entra numa zona de desconto que eu tentei colocar para vocês no gráfico, as bolinhas vermelhas, que poucos momentos da história nós tivemos. E essa zona de
+
+
+                        22:26
+                        desconto foi sucedida por uma alta consistente, por um crescidendos ali logo na sequência. Esse gráfico que vocês estão vendo é sem ajuste, tá? Então realmente é o drawdown dos preços, pessoal. Eu acredito, se você quiser esperar o beijo ali, né, do do preço perfeito, a gente tá falando aí de uma queda ainda de 10% para os próximos meses, coisa que aconteceu de 2013 a 2017, 2008, 2013, 2018, 17 18 aqui Joesley Day, e também 2021 a 23.
+
+
+                        23:00
+                        São alguns períodos da Sanepar que mostraram estatisticamente ser um ótimo momento para você acumular enquanto cai, acumular enquanto caiu, acumular enquanto caiu. Mesma coisa aqui, mesma coisa acolá. A última grande janela foi 2021 a 23, né, sem dúvida nenhuma. Para você surfar crescidendos, ter um dividend yield e um custo baixo e um retorno de capital alto.
+
+
+                        23:26
+                         Esse é o segredo das análises técnicas que eu trago para vocês. É tentar ajudá-los nisso e ajudar a quem vos fala, pessoal. Aqui os conteúdos do Clube dos Dividendos são eh egocêntricos de certa maneira, tá? O altruísmo vem se por ventura você pescou alguma coisa nesses minutos aqui que no no seu operacional, basicamente, pessoal, o dedo no gatilho o que que é? Em vez de comprar tudo a mercado, a mercado você abre lá o home broker, pum, compra a mercado.
+
+
+                        23:54
+                         Se você fica nos meus vídeos na análise técnica, é simplesmente para você cadastrar 10%, 8%, 15% em algum dos pontos que eu falei, não, porque não é recomendação, mas tentar ancorar você que essa região talvez valha a pena você aumentar a intensidade de aporte. E aí cada um tem a sua salada ali na análise técnica, você pode provavelmente tem a sua também.
+
+
+                        24:15
+                         Você pode definir o seu ponto específico, certo? É isso. Saneamento básico, dividendos, ganho de capital. Todo mundo bateu Idiv, todo mundo bateu CDI e o IMA-B. Não dá para ficar de fora desse setor se você tem uma carteira de dividendos. Se se uma carteira previdenciária e é stock picker. Eu acho que isso foi de prima. Agora, qual das três, pessoal? Eu particularmente iria na Copasa, porque acho que a Copasa é mais crescida no estado de Minas, é maior, acredito que tenha o estado de Minas tem menor infraestrutura frente a São Paulo, frente ao Paraná. Acredito
+
+
+                        24:46
+                        que ela tenha ali mais eu tenho um horizonte mais azul para ampliar de tamanho. Essa é a a minha tese da Copasa. Já fui acionista da Copasa, mas essa volatilidade dos dividendos fez com que eu saísse dela e alocasse mais na Porto Seguro. Deu certo a Porto, mas teria dado tão certo quanto na Copasa. Não acho que vai mudar o seu patamar escolher uma frente à outra.
+
+
+                        25:08
+                         O que vai mudar é assim que você escolher, você mergulhar no horizonte dessa companhia. Não muito nos fundamentos, porque é reloginho, não tem muito o que fazer, tá? Mas é mais na parte operacional, eh comportamental, preço. É você enxergar que quando cai, quanto cai, para comprar mais. E aí você pode utilizar opções, pode utilizar ordens limitadas para trazer o seu yield on cost lá para baixo, sabendo, nesse estudo do vídeo de hoje, por exemplo, quanto mais ou menos tende a pagar essa empresa em décadas diferentes. Certo? É
+
+
+                        25:38
+                        isso, pessoal. Espero ter ajudado. O link da Investing Pro na descrição. Vejo todos vocês no próximo vídeo. Tchau, tchau.
 
 
                                             Resuma qualquer vídeo instantaneamente
@@ -599,11 +647,19 @@ Tubetranscript.com
                                                 Baixar
 
 
-                                                O resumo está pronto!
-                                                Obtenha a versão completa – instale nossa extensão do navegador e experimente gratuitamente.
+                                                    Compartilhar
 
 
-                                                    Adicionar ao Chrome
+                                                    var a2a_config = a2a_config || {};
+                                                    a2a_config.locale = "pt";
+                                                    a2a_config.prioritize = [ 'x', 'whatsapp', 'facebook', 'telegram', 'email', 'google_gmail', 'reddit' ];
+
+
+                                                    O resumo está pronto!
+                                                    Obtenha a versão completa – instale nossa extensão do navegador e experimente gratuitamente.
+
+
+                                                        Adicionar ao Chrome
 
 
                                             Transcrição com IA
@@ -763,18 +819,12 @@ Tubetranscript.com
                 background-color: #0056b3;
             }
 
-            .transcript-content,
-            .summary-content {
+            .transcript-content {
                 color: #333333;
                 max-height: calc(100vh - 300px);
             }
 
             .transcript-content:not(:has(.install-ext-promo)) {
-                overflow-y: auto;
-            }
-
-            .transcript-container {
-                max-height: calc(100vh - 300px);
                 overflow-y: auto;
             }
 
@@ -1162,9 +1212,9 @@ Tubetranscript.com
             }
 
             /* Summary result scrollable */
-            #summary-result {
-                max-height: calc(100vh - 300px);
+            #summary-result-scrollable {
                 overflow-y: auto;
+                max-height: calc(100vh - 300px);
             }
 
             /* Desktop promo container after partial summary */
@@ -1288,8 +1338,8 @@ Tubetranscript.com
 
             // Geo-limit config
             const GEO_LIMIT = {
-                isLimitedCountry: true,
-                country: "US",
+                isLimitedCountry: false,
+                country: "GB",
                 maxFreeViews: 1,
                 visibleGroups: 2
             };
@@ -1396,7 +1446,7 @@ Tubetranscript.com
             }
 
             $(document).ready(function () {
-                const videoId = "lij-cGFMqYM";
+                const videoId = "wMR8kV2oFuQ";
                 const fileVideoId = "";
                 const translateLang = "";
 
@@ -1553,7 +1603,7 @@ Tubetranscript.com
                     throw new Error('Unsupported format. Use "srt" or "vtt" or "txt"');
                 }
 
-                downloadTextFile(content, `lij-cGFMqYM.${ext}`);
+                downloadTextFile(content, `wMR8kV2oFuQ.${ext}`);
             }
 
             // Helper functions for formatting and grouping transcript
@@ -1567,7 +1617,7 @@ Tubetranscript.com
 
             function extractTranscriptFromHTML(withTimecodes){
                 let contentBody = "";
-                const videoId = "lij-cGFMqYM"
+                const videoId = "wMR8kV2oFuQ"
                 const url = `https://www.youtube.com/watch?v=${videoId}`;
                 // contentBody += `${document.title}\n`;
                 contentBody += `${url}\n\n`;
@@ -1614,7 +1664,7 @@ Tubetranscript.com
             }
 
             function downloadSummary() {
-                downloadTextFile(extractSummaryFromHTML(), 'lij-cGFMqYM_summary.txt');
+                downloadTextFile(extractSummaryFromHTML(), 'wMR8kV2oFuQ_summary.txt');
             }
 
             async function copyTextToClipboard(text) {
@@ -2091,6 +2141,7 @@ Tubetranscript.com
                     $('#key-points-section').hide();
                     $('#analogy-section').hide();
                     $('#definitions-section').hide();
+                    $('#summary-action-panel').hide();
                     $('#summary-desktop-promo').show();
                     gtag('event', 'summary_partial_desktop');
                 } else {
@@ -2176,7 +2227,7 @@ Tubetranscript.com
 
             // Retry summary
             function retrySummary() {
-                const videoId = "lij-cGFMqYM";
+                const videoId = "wMR8kV2oFuQ";
                 summaryLoaded = false;
                 fetchAndRenderSummary(videoId);
             }
@@ -2187,7 +2238,7 @@ Tubetranscript.com
                 summaryLoaded = true;
                 // Hide promo on desktop when loading starts
                 $('#summary-promo').hide();
-                const videoId = "lij-cGFMqYM";
+                const videoId = "wMR8kV2oFuQ";
                 fetchAndRenderSummary(videoId);
             });
 
@@ -2232,7 +2283,7 @@ Tubetranscript.com
             function startProTranscription() {
                 if (proTranscriptionStarted) return;
                 proTranscriptionStarted = true;
-                const videoId = "lij-cGFMqYM";
+                const videoId = "wMR8kV2oFuQ";
                 fetchProTranscription(videoId);
                 gtag('event', 'pro_transcription_start');
             }
@@ -2366,7 +2417,7 @@ Tubetranscript.com
 
             // Retry Pro Transcription
             function retryProTranscription() {
-                const videoId = "lij-cGFMqYM";
+                const videoId = "wMR8kV2oFuQ";
                 proTranscriptionStarted = false;
                 startProTranscription();
             }
@@ -2380,7 +2431,7 @@ Tubetranscript.com
                 }
 
                 let contentBody = "";
-                const videoId = "lij-cGFMqYM";
+                const videoId = "wMR8kV2oFuQ";
                 const url = `https://www.youtube.com/watch?v=${videoId}`;
                 contentBody += `${url}\n\n`;
                 contentBody += `Transcript:\n`;
@@ -2427,7 +2478,7 @@ Tubetranscript.com
                         content += `${index + 1}\n${start} --> ${end}\n${sub.t}\n\n`;
                     });
                 } else if (ext === 'txt') {
-                    const videoId = "lij-cGFMqYM";
+                    const videoId = "wMR8kV2oFuQ";
                     const url = `https://www.youtube.com/watch?v=${videoId}`;
                     content += `${url}\n\nTranscript:\n`;
                     savedProTranscription.forEach((sub) => {
@@ -2437,7 +2488,7 @@ Tubetranscript.com
                     return;
                 }
 
-                downloadTextFile(content, `lij-cGFMqYM_pro.${ext}`);
+                downloadTextFile(content, `wMR8kV2oFuQ_pro.${ext}`);
             }
 
             // Switch to Pro Transcription tab and start generation
@@ -2466,9 +2517,3 @@ Tubetranscript.com
 
 
         Tubetranscript.com | Free YouTube Video Transcription | © 2026. All rights reserved.
-
-
-            Privacy Preferences
-            We and our partners share information on your use of this website to help improve your experience. For more information, or to opt out click the Do Not Sell My Information button below.
-            Consent
-            Do Not Sell My Information
