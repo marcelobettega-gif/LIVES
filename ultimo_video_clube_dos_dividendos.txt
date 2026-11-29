@@ -1,8 +1,8 @@
-VIDEO_ID: wMR8kV2oFuQ
-URL: https://www.youtube.com/watch?v=wMR8kV2oFuQ
-FETCHED_AT: 2026-11-27T14:53:57-03:00
+VIDEO_ID: cyOT5eIacvE
+URL: https://www.youtube.com/watch?v=cyOT5eIacvE
+FETCHED_AT: 2026-11-29T17:10:55-03:00
 SOURCE: TubeTranscript
-TRANSCRIPT_LENGTH: 115913
+TRANSCRIPT_LENGTH: 159542
 
 Tubetranscript.com
 
@@ -386,239 +386,635 @@ Tubetranscript.com
 
 
                         00:00
-                        Olá, pessoal. Papo do vídeo de hoje vai focar no setor de saneamento básico e distribuição de água. Então vamos falar sobre Sabesp, Copasa e Sanepar. As três ações disponíveis na B3 para nós, investidores pessoas físicas, investir. Pois bem, a dúvida será que eu vou tentar sanar para vocês, qual é a melhor empresa para ganho de capital? Investir a x reais e ganhar um retorno ali para vender no Qual a melhor empresa para dividendos? Vou vou segmentar em duas fases aqui e mostrar no gráfico para vocês qual é a média dos dividendos das
+                        Olá, pessoal. Muito bom dia, bom início de domingão. Todo domingo às 6:11 da matina, eu estou aqui no Clube dos Dividendos para cornetar cenário macro. Hoje devidamente bem uniformizado. Saudações palestinas aos palestinos e palestinas que me acompanham. E aos secadores, quando vocês assistirem esse vídeo no domingão às 6:11 da matina, todo domingo tem aqui no Clube dos Dividendos.
 
 
-                        00:31
-                        duas melhor. No final do vídeo eu vou elencar uma delas, porque me chamou a atenção o retorno em janelas móveis, o que para mim acaba sendo mais simpático ao alocador de longo prazo ter escolhido essa frente às outras duas. E talvez, para surpresa de muitos, não seja a mais popular das três.
+                        00:23
+                         Você vai poder pausar nesse exato momento e cornetar. Brunão, não foi dessa vez. Ou parabéns, palestra é tetra na Libertadores. Pessoal, tirando o assunto de futebol, Palmeiras está mais ou menos igual à nossa Bolsa de Valores, em tendência de alta, mas bem volátil. No final dessa semana aqui, nós tivemos o efeito Eu fiz um vídeo na quinta-feira, já compartilhei.
 
 
-                        00:51
-                         Certo? Papo de hoje saneamento básico. Eu coloco o disclaimer sobre Bruno Mazzoni. Seja muito bem-vindo aqui ao clube. Lembrando que saneamento básico na B3, Copasa, Minas, Sabesp, São Paulo, e nós temos a Sanepar, Paraná. Quem sabe mais para frente a gente não tenha à disposição outras empresas. Nós temos a AEG via Itaúsa.
+                        00:46
+                         Hoje é uma continuação. Só que vou falar bastante de tema macro Brasil. A gente deixa os Estados Unidos, que passaram pelo Thanksgiving na quinta-feira, e a Black Friday ontem na sexta, com baixíssima movimentação, sexta-feira após almoço por lá. E aqui praticamente quinta-feira só Brasil, só Tupiniquim. E na sexta malemá.
 
 
-                        01:13
-                         A Itaúsa é uma holding que investe na AEG, que é a maior empresa privada de saneamento básico, mas diretamente na AEG por hora não. Quem sabe 2027 ela não abra capital. Certo? Feito isso, vamos lá para o estudo, pessoal. Quem quer resposta pronta, qual foi a melhor companhia em ganho de capital? E eu peguei aqui 2006 a 2026, estamos falando aí de 20 anos.
+                        01:09
+                         Então eu vou dar mais vazão aqui aos temas Brasil, principalmente para você que, assim como eu, tem posição de longo prazo, tem posição tática. Às vezes elas se convergem, às vezes não. E aí, semana que vem, o que que fazemos? Se a bolsa continuar subindo, o que que eu estou fazendo? Então eu vou comentar bastante sobre essas alocações, tanto na ótica de longo prazo quanto também na ótica tática para vocês com ênfase no Brasil, certo? O disclaimer está na tela.
 
 
                         01:36
-                         A melhor de longe foi a Sabesp, de longe, 1944%, principalmente pós boatos e confirmação da privatização. Este gráfico, pessoal, tira todos os proventos pagos. Aqui tá somente o preço, price action, se você for gourmetizado. Então tirou os dividendos, que é o próximo gráfico, eu vou incluir dividendos embaixo indicador, dividend yield, e aí nós podemos tirar outras conclusões.
+                         Eu sou Bruno Mazzoni, seja muito bem-vindo aqui ao Clube dos Dividendos. Eu começo, pessoal, com sempre comentando aqui o panorama, né? Deixa eu deixar a telinha mais bonitinha para vocês. O panorama semanal não assim, o que que me chama a atenção lá fora, tá? O VIX cedendo 33% é importante? Sem dúvida nenhuma. A curva de juros americanas fechando 2.
 
 
-                        02:05
-                         Mas de ganho de capital, comprei a X e hoje estou com X vezes vários foi a Sabesp. Segundo colocado foi a Sanepar, e aqui eu utilizei Sanepar quatro, porque eu tenho um histórico mais longevo. Sanepar 11, se eu não me falha a memória, lá para meados de 2015, né? 14 15 ali que ela veio para a bolsa ou até mais para frente em 2016.
+                        01:58
+                        3% maravilha. O vento foi poupa. Na semana passada, foi de poupa, pessoal, principalmente pelo custo de capital nos Estados Unidos e também quando a gente olha aqui para o VIX, arrefecendo cerca de 33% Então o S&P 500 subiu 1.7 o custo do capital cedeu 2.3 o VIX, volatilidade, pessimismo contra otimismo no mercado de opções derivativos.
 
 
-                        02:26
-                         Terminamos com a Copasa 685, patinho feio. Tirando os proventos, nós temos essa rentabilidade aqui, pessoal, que o primeiro ponto é ganho de capital. Tira os proventos, vamos supor que você gastou em outra coisa, investiu em outro ativo, os proventos recebidos por essas três, qual foi que retornou mais? Sabesp, segunda Sanepar, terceira Copasa. Avançamos, pessoal.
+                        02:22
+                         Opa, teve um arrefecimento de 33% mas ainda continua de certa maneira elevado. Então saiba, semana que vem tem bastante dado americano. Não estamos aqui livres e isentos de volatilidade lá na terra do tio Sam. Só que os emergentes responderam, pessoal, na mesma moeda. Curva de juros americana cedeu 2.3 os emergentes subiram 2.3 2.
 
 
-                        02:48
-                         Agora eu vou para este gráfico aqui. E esse é um pouco mais difícil, pelo menos na minha opinião, de explicar. Por quê? Porque esse gráfico tem o retorno que eu acabei de mostrar para vocês aqui em cima, legal, mas embaixo tem o dividend yield. E o dividend yield, pessoal, para as três companhias, tá? Teve dois ciclos.
+                        02:47
+                        4 o Brasil subiu 12 pelo efeito na fazenda, aqui é um papo nosso. O dólar index ficou de lado e a gente aqui, o nosso dólar, que foi papo do vídeo da semana passada, fechou um pouco essa simetria com o DXY. Os dois estavam subindo? Sim. Não era só motivos tupiniquim pelo nosso câmbio ter se eh ter se depreciado pós segundo turno das eleições? Não, era muito também e até muito mais internacional.
 
 
-                        03:06
-                         O primeiro ciclo de 2006 a 2016, 10 anos então, e o segundo ciclo, a segunda década, 2016 ao ano atual, 2020 No primeiro ciclo eu coloquei em amarelo, vocês vão perceber que quem está em amarelo é a Sanepar. Quem está em verde, Sabesp. Quem está em azul é Copasa. Então, no primeiro ciclo 2006 a 2016 eu elenquei aqui, visualmente falando, a Sanepar como o melhor, ou a melhor pagadora de dividendos.
+                        03:18
+                         Só que tá aqui, pessoal, 6% de valorização do real em dois dias, praticamente. Esse é o parquinho do mercado financeiro, esse é o rabo mexendo no cachorro que a gente tem aqui no Brasil e e nem o gringo nem chegou. Então a semana que vem, logo na segunda e na terça, vai ser de coleta de dado muito importante. Porque se bolsa subir na segunda e na terça-feira, pessoal, muito provavelmente ela subirá com o efeito e com o fluxo do investidor estrangeiro também.
 
 
-                        03:38
-                         Na média ela teve ali 9,93 por cento. A mínima chegou a 2 por cento, 2,05. Aqui é o dividend yield dos últimos quatro trimestres. Então, para essa linha se mover, pessoal, todo provento novo pago, bruto, aqui no TradingView não é líquido, é bruto, todo provento pago, todo novo provento pago, ele é somado aos últimos quatro trimestres.
+                        03:47
+                        Para os táticos, maravilha, a gente vai comentar sobre isso. Para investidor de longo prazo, pessoal, tanto faz, tanto fez, tá? Aqui a gente não teve grandes mudanças lá fora, aqui no Brasil foi o grande protagonista devido, né, ao efeito de o anúncio e o aceite, tá? De um ministro da Fazenda que é pró mercado, é visto pelo mercado como uma boa escolha.
 
 
-                        04:03
-                         E aí vai se conforme cai ou aumenta os proventos com esse retrovisor dando uma comprimida na sazonalidade, né? Dando uma ajustada ali na sazonalidade. Eu gosto eh últimos 12 meses, TTM, né? Trailing 12 months, enfim, inglês ou em português, o básico que a gente tem para esses dados, geralmente, são os últimos quatro trimestres ou os últimos ah 12 meses, certo? Voltando então.
+                        04:11
+                         Então o Brasil poli position de longe, 12% na semana, show. É estrutural os 12% pessoal, bem. Eu vou trazer para vocês se bolsa é juro, se bolsa é economia, macroeconomia, eu vou tentar nessa ótica compartilhar quais são os desafios do e também do alocador em renda variável olhando para 2027 e 28, né? Brasil poli position, Emirados Árabes, Canadá, Argentina, Indonésia, Peru, México, Israel.
 
 
-                        04:29
-                         Então a Sanepar foi o grande destaque. Vejam que de 2006 até 2013, pessoal, é bem importante as peculiaridades aqui do mercado, né? 2006 a 2013, olha, a disputa foi muito grande. A Copasa talvez aqui com mais destaque em um momento, depois Patinho Feio no outro. A Sanepar, Patinho Feio em determinado momento e a partir de 2013, nossa, Sanepar, não sei o que aconteceu com os governos ali paranaenses, podemos comentar sobre isso, tentar pesquisar, mas 2013 a 2016 a Sanepar não teve nos preços, tá? Uma queda tão expressiva frente Copasa,
+                        04:41
+                         Veja, o vento foi de poupa, pessoal, por quê? Argentina subiu, Peru subiu, México subiu, pares emergentes parelhos ao Brasil similares ao Brasil em termos de alocação subiram também. Quais foram os patinhos feios aqui? Turquia, China, Hong Kong, Japão, Grécia. Então a América Latina não teve ninguém na parte da rabeira aqui, indo muito mal na semana.
 
 
-                        05:09
-                        frente a Sanepar. Na verdade, a queda nos preços aqui foi generalizada na bolsa, porém somente a Sanepar aumentou e muito os proventos ou manteve os proventos com a queda dos preços, chegou a pagar em 2016 algo em torno de 17,82% puxando a média para 9,93. Então Sanepar foi eleita 2006 a 2016 a melhor pagadora de proventos nesse determinado momento, nessa fotografia que passei para você.
+                        05:03
+                        Foi um trade de novo, um timing muito bacana para o anúncio e para o aceite semana passada do né? Petróleo cedeu 1,24%, gás natural subiu 6,8, soja subiu 4,8, milho subiu 5,4, trigo subiu 2,2, açúcar subiu quase 10, gado vivo nos Estados Unidos subiu quase 2,4. Então aqui, pessoal, é curva de juros fechou na semana passada nos Estados Unidos, dois ponto e alguma coisinha, emergentes subiram dois, a gente subiu 12 por quê? Idiossincrático aqui, um motivo específico.
 
 
-                        05:38
-                         Agora, se a gente avançar no gráfico, eu vou ficar aqui na telinha para vocês e pegarmos aqui a última década, 2016 a 2026, o cenário muda, fica esquisito porque a Sanepar da bolha dos proventos passa para uma queda muito brusca dos proventos e acaba retornando aqui ao pelotão. A partir de 2016, pessoal, o pelotão começou a ter uma empresa volátil.
+                        05:41
+                         Mas se você olha para esse tipo de trade, é, perdão, esse tipo de tabela, você fala assim, putz, inflação. Inflação de alimento. É o que tá dizendo aqui. Se tivermos duas, três semanas onde eu traga aqui nos vídeos semanais de domingão macroeconômicos o milho subindo, o trigo subindo, a soja subindo, o açúcar subindo, o gado subindo, o arroba, o mercado de de frigorífico, de proteína animal, ela é complexo, não é só o preço do gado vivo que importa, são outros a, outros temas que também fazem, inclusive os grãos fazem preço de proteína animal subir ou descer. Mas
 
 
-                        06:01
-                         Que empresa é essa? Azul aqui, ó, que é a a Copasa. A Copasa, pessoal, não é brincadeira. Os preços da Copasa retornaram menos do que Sanepar, do que Sabesp consistentemente de 2016 até o momento, tá? Porém, os proventos, pessoal, olha, vou dizer, Copasa mais pareceu uma small cap de varejo, sei lá. Olha só esses proventos, que maluco.
+                        06:15
+                        pessoal, isto aqui para mim é inflação de alimentos, principalmente no hemisfério norte, principalmente no, para o G8. Então não vendo o Brasil porque commodities, se eu acho que gado, frango, peixe, alimentos, pessoal, são o novo minério, tá? E eu comentava com os porquinhos e tal, é o novo minério desse novo ciclo de otimismo ou pelo menos de valorização de commodities ou de países ligados a commodities.
 
 
-                        06:25
-                         Mas fazer o quê? O que eu estou utilizando no vídeo de hoje é uma média aritmética. Então a mínima da Copasa em 2016, a máxima da Copasa em dividendos em 200 e 22, 22,83% foi a máxima, a mínima foi 0,12 zero, tá? Ela é, ela foi, né, eleita nessa última década a empresa do setor de saneamento com o melhor pagamento de dividendo para quem segurou, foi holder, você teve uma média ali em 11,47% Voilà, pessoal.
+                        06:42
+                        Eu tenho que estar aqui. E ao olhar para essa tabela na mesma semana que a gente coletou esses dados para cima e é a minha alocação tática e eu comentei pós segundo turno SLC, SLC não participou da festa, pessoal. SLC caiu na sexta-feira 2 .79% subiu 8 6 não sei quanto pós resultado e ao longo do efeito trade  ela não conseguiu aproveitar.
 
 
-                        06:58
-                         Aqui de novo, dividendo é traiçoeiro, dados de mercado são traiçoeiros, por quê? A boa parte de nós, médios afegãos, a gente vai investir uma vez por mês, uma vez a cada dois meses. Quanto mais a sociedade pejotiza, né, mais a gente vive de renda e não salário. Então a periodicidade muda, é dinâmica dentro do ano. Por isso que o melhor indicador é sempre aquele chamado de ou porque é do seu preço médio que você tem o seu dividendo.
+                        07:13
+                        Então acho que tem assimetria com volatilidade para quem tem saco, para quem vai ter por ventura eh que engolir a Ferbasa, SLC, ah Embraer, vai ter que engolir o efeito Trump de tarifa, tira tarifa, tarifa, tira tarifa. Na minha opinião, aqui a SLC não participar da festa mesmo com commodities subindo e ela ainda com estoque razoável de, de fertilizantes e afins, eu creio que seja efeito Trump.
 
 
-                        07:28
-                         E aquela porcentagem em relação ao seu preço médio ou aquele valor do dividendo em relação ao seu preço médio, a porcentagem é o real ou o sobre o custo que você teve ali médio para adquirir as ações. Eu não tenho como chegar na sua pele, na sua carteira e dizer qual foi a melhor. Aqui é simplesmente pegando o vale e o pico em duas décadas diferentes e distintas que, olha, sinceramente, está bem nítido que foi bem diferente, né, os regimes de proventos.
+                        07:43
+                         É minha opinião. Tarifas ou não tarifas. E é o perigo de duas das posições minhas aqui, tanto da SLC quanto da Ferbasa, tá? Mas se você aguenta, tolera e tá moderado para otimista, não há, minha opinião, pessoal, minha opinião, não há, infelizmente a gente não tem tantos papéis na B3 para operacionalizar uma tese do agro, por exemplo.
 
 
-                        07:58
-                         De 2016 para 2026 a Copasa mudou totalmente e 2006 a que >> Sanepar deu uma acelerada ali muito fora do padrão, muito fora do padrão. Eu diria que a Sabesp é a mais ordeira e, por incrível que pareça, atualmente a Sabesp é o maior dividend yield se olharmos para o retrovisor dos últimos 12. Então será que a Sabesp 2026 a 2036 vai ser a melhor pagadora, pessoal? O fato é que as três são boas empresas.
+                        08:07
+                         Não temos, infelizmente não temos. Um grande produtor de milho, um grande produtor de soja, a não ser a SLC, a gente vai ter que ir para os contratos, etc. Mas não há assimetria para mim maior do que o agro na ótica do alocador. Para nós no mercado, o Brasil talvez sofra menos uma inflação de alimento como talvez a Europa e a América do Norte de certa maneira sofra.
 
 
-                        08:31
-                        Copasa e Sanepar tendem a pagar mais dividendos, seria a minha opinião. A Sabesp agora privatizada talvez vire uma dividendeira. A ver, tá? Ela é a campeã em retorno de capital. Pode ser que a próxima década ela deixe de ser a campeã em retorno de capital, até por ter subido bastante, né? Os preços se acomodem e ela passe a ser a melhor pagadora de dividendos, completando aí três décadas sendo dirigidas, né, polipositions uma década para cada empresa diferente.
+                        08:33
+                        Porque o estreito de Ormuz a gente pode estocar petróleo, pode ali tentar tirar petróleo de algum outro lugar, inclusive do Brasil. E a gente está vendo que o petróleo conseguiu se segurar 120, 110, 80, 90, 70 não chega, mas 90, 85 está lá. Então o petróleo conseguiu ah se virar, mesmo com toda a disrupção disrupção, me perdoe, do estreito de Ormuz e da guerra do Golfo.
 
 
-                        09:03
-                         É um setor que eu gosto? Sem dúvida nenhuma. É um setor de cresidendos? É um setor de cresidendo, principalmente Copasa. Na minha opinião, Minas carece mais de infraestrutura, acho que tem mais potencial ali de crescimento com dividendo. Beleza. Agora eu ponho uma pimentinha, pessoal, que é colocar o índice de utilidade pública, que é o melhor índice hoje, que reflete também as ações de saneamento.
+                        08:57
+                         Agora alimentos, pessoal, São Pedro, ele é imparável, tá? Então o que não se conseguiu plantar com fertilizantes suficientes nesse momento, e o trigo é o principal desse calendário do estreito de Ormuz parado, né? Mas a soja, quanto mais a gente continua o conflito e o estreito meio esquisito, a soja começa agora no final do ano, tá? Ah então a gente vai começar a ter outras culturas sendo impactadas ah pelo problema do estreito e também pelo El Niño, aquela coisa toda.
 
 
-                        09:24
-                         Aqui tem energia elétrica, saneamento e distribuição de gás. O IPO do util foi lá em 2011. Nós temos agora o TL L 11 como instrumento disponível para alocar. E aí de 2011 a 2026, pessoal, a Sabesp ganha do util, porém o util ganha das Copasa e ganha da Sanepar. Isso tudo tirando proventos, pessoal, tirando provento, tá? Você tem que somar a a o retorno das a da Copasa mais dividendos.
+                        09:26
+                         Então é uma tempestade perfeita. Dia a foto ser a pior para SLC, para para os produtores, muito difícil, margem pequena, intempérie climática, crise geopolítica, custo subindo, mas é justamente quando o negócio está muito ruim que o mercado tem aquele jargão de Nostradamus, né? A gente sempre precifica o próximo ciclo, que eu vou defender aqui, de novo, uma tese enviesada, estou dando um parênteses nesse vídeo macroeconômico para namorar uma tese minha, então não é uma verdade o que estou falando, é uma opinião e é onde eu coloquei um
 
 
-                        09:53
-                        Eu até aqui vou conferir para vocês. Pausei o vídeo, conferência feita, pessoal. Aqui é sem os dividendos adicionados ao retorno das ações. Quando eu adiciono o retorno de dividendos às ações, o mesmo gráfico agora muda bastante. O util vai lá para baixo, tá? É o que menos retorna. A campeã aqui com dividendos está em laranja, aqui em laranja é a Copasa.
+                        09:54
+                        pouquinho de cascalho ali. Bem, eu acho que tem uma grande assimetria ali, tá? O som dos canhões ali. No Brasil não temos tantas alocações e confesso, né? Os produtores agro não são chegados em abrir capital mesmo, então é difícil no mundo inteiro você conseguir alocar num cidadão que é um produtor exemplar e tudo mais, porém a SLC eu acho uma baita empresa, né? Eu acho a melhor do setor e é por ela que eu fiz uma primeira compra em 17,10 e eu não vejo a hora dela ceder para os 15,40 porque estarei lá. Não é recomendação.
 
 
-                        10:17
-                         Então a Copasa de 2011 para cá é a que mais retorna. Em verde, nesse momento, está a Sabesp. Sabesp é a segunda colocada, muito próxima ali da Copasa com a da da Copasa com 1.323 e a patinho feio por hora é a branca, que é a SAPR4, a Sanepar, com 1.258. O util ficou lá para baixo nessa fotografia aqui. Fica difícil eu pegar exatamente o mesmo ponto do gráfico anterior desde o IPO aqui.
+                        10:22
+                        Não vou utilizar opções também na SLC, muito provavelmente, se utilizar no máximo venda de com os strikes sendo 15,45 para baixo, mas é uma alocação que eu tenho para o quê? Três, nove meses, não consigo nem dizer 12 a 18 meses. A SLC para mim tem um potencial razoável ali em um período de acumulação turbulento, como estamos vivendo para o agronegócio, nem preciso dizer na parte do crédito, nem preciso dizer intempérie geopolítica, mas acredito ser ah um setor extremamente defensivo quando, por exemplo, começarmos a printar, né? A
 
 
-                        10:47
-                         É exatamente isso, pessoal. Então a importância dos dividendos em um gráfico está aqui. Qual que é o trabalho nosso como investidor de dividendos então, pessoal? Vale a pena? Vale muito a pena. Qual a dificuldade de ter esse retorno na nossa carteira? É simplesmente esse retorno é um aporte e segura. Um aporte segurou? Legal, esse é o retorno.
+                        10:54
+                        divulgar a inflação de alimento mais pegajosa na gringa, tá? Aqui no Brasil a gente é um monstro no agro e talvez não tenhamos o dólar se fortalecendo porque ano que vem vem um congresso novo, um legislativo novo nos Estados Unidos, não só aqui, e a gente tende a ter impressão para tudo que é lado ah e isso deve ser fraco para o dólar, né? Deve ser dovish para o dólar, minha opinião, mas a gente fica para um outro assunto.
 
 
-                        11:05
-                         Quem faz dólar cost averaging, pessoal, é dividend yield on cost. E aí o influenciador não consegue estar na sua pele. Esse é um ponto importante. Além do fato de dividendos ser algo passivo, né, pessoal? A gente recebe na nossa conta e temos que ficar atentos. Agora cada vez mais as corretoras estão oferecendo o reinvestimento automático, show de bola.
+                        11:21
+                         Só para quem tem curiosidade, eu já falei em algum em alguns vídeos, a carteira tática que eu montei pós segundo turno, pessoal, está na tela. Ah, ativos vovôs, HGLG, Engie, Fesa, SLC, IRFM, Itaúsa, Xvol, tá? Todos esses ativos com dois, três aportes ainda remanescentes com ótica tática, tirando HGLG, Engie e Itaúsa.
 
 
-                        11:23
-                        Que senão a gente tem que estar atento para o dinheiro não ficar parado ali. Então tem essas duas duas partes dos dividendos que muitas vezes a plataforma vai lá e indica para a gente um retorno e na nossa conta a gente percebe, ah, não é esse retorno que eu estou tendo. Certo? E é justamente falando nesse retorno, pessoal, que a gente pula agora para outra plataforma, que é a ETF1, para nós olharmos em retornos reais de 2005 2005 a 6 ali para cá.
+                        11:45
+                         Esses três, pessoal, óbvio que eu tenho uma ponta tática. Hoje à noite, no domingo, quando vocês receberem esse vídeo de manhã, no domingo à noite temos vídeo semanal da Itaúsa às 18:48. Eu vou falar das das puts, inclusive também da da Engie, né? Da call longa na Fesa, longa entre aspas, em Engie e em e call em Itaúsa, porque eu vendi call na sexta-feira porque startou lá uma call a 60 centavos na Itaúsa no strike de 14 uns quebrado ali, 14,40 algo nesse sentido.
 
 
-                        11:50
-                         Agora eu não pego o o ETF, né? Eu vou pegar o índice de referência utilidade pública, mas aqui na ETF1 eu consegui puxar ele desde 2006, tá? Então desde 2006 o retorno real da Sabesp, contando agora com dividendos, é a maior com 978 desde 2006. A segunda é a é a Sanepar com 770, a terceira é a Copasa com 556, A, o quarto é a pública, o quinto é o índice de dividendos, o sexto é o Imab, e o último é o CDI dados de 2005, pessoal, para cá, dá para falar exatamente dados de fevereiro, me perdoe, fevereiro de 2006 a 23 de novembro de 2026, tá? Que eu
+                        12:16
+                        Então tô eu aqui compartilhando, tentando compartilhar com vocês, membros primeiro, né, e depois públicos para vocês, o que que eu tô fazendo na ótica tática, mas que também conversa com a ótica de longo prazo. Bom, me estendi bastante, pessoal, para avançar agora no vídeo e compartilhar com vocês a parte macro.
 
 
-                        12:32
-                        peguei esses dados aqui da ETF 1, cravo e finalizo agora. Num ambiente, num contexto de 20 anos, considerando dividendos e que foi reinvestido esses dividendos, a Sabesp foi a melhor opção. Está sendo. Logo na, com 978% real aqui, tá? Descontado a inflação, não é nominal. Seguido pela Sanepar, seguido pela Copasa e aí a gente vai para utilidade pública, índice de dividendos, Imab e CDI.
+                        12:34
+                         Então o chegou, bacana, o mercado adorou, foi uma cartada da Faria Lima ali muito bacana. Então agora é Lula o pragmático. Eu continuo com a tese de que a classe política brasileira, ela é medíocre, mas ela não é insana. Então o erro do PT, o erro do FHC, o erro do Bolsonaro, o erro Dilma, o erro do Temer não vai se repetir. Vai ser diferente o erro, mas não é insana a classe política, ela não se repete.
 
 
-                        12:59
-                         Então vejam, os stock pickings aqui valeram a pena, pessoal. As três bateram o índice de utilidade pública, as três bateram o índice de dividendos, o CDI e a Imab. Então, conclusão, é um ótimo setor para alocar? Ponto final. Abraça uma, gosta da tese, estuda, tira o DNA para você ter o melhor, que é o principal conteúdo do vídeo de hoje, é qual escolher, aí, Sabesp, Copasa, Sanepar? Olha, Sabesp é o melhor retorno passado.
+                        13:04
+                        E eu tenho como marco 1989, mas principalmente 2000 para cá. A gente teve a gente pode cornetar para caramba a nossa classe política, até pelo desenvolvimento de nossa democracia ser muito jovem, etc, etc, etc. Mas a o repeteco ele meio que não existiu, um Tombini dois, uma pedalada dois, né? A gente vai mudando os pepinos e até os instrumentos, até podemos linkar como acertos e erros similares com instrumentos diferentes.
 
 
-                        13:25
-                         Copasa e Sanepar estão brigando por hora, empatadinho ali, década a década, em termos de dividendo, talvez a Copasa com leve vantagem por ter uma média maior na última década do que a década que a Sanepar venceu. Talvez a Copasa seja elencada aí, e até por ter somente ordinária, prefiro a Copasa para dividendos, então é ali elencada a melhor empresa para dividendos.
+                        13:34
+                        Mas eu por isso que eu nunca apostei que o negócio ia ser torto. E eu participei de um evento de opções mês passado do Rafa Nobre, sigam lá o investidor nobre, eh craque em opções, e o meu tema, porque eu não manjo muito de opções, era macro. Bolsa é juros, bolsa tá barata por quê? Três fatores, inclusive eu postei três conteúdos para vocês aqui no clube falando sobre parte do da da minha palestra lá.
 
 
-                        13:45
-                         Volátil, mas a melhor empresa para quem segurar as pontas ali. Mas o principal é você escolher uma e determinar, caso seja um stock picker, estudo específico, seja na área de fundamentos, na área de valuation, na área de preço, para que o seu dividend yield on cost seja muito melhor do que qualquer plataforma ofereça, mostre para você, certo? E aí você pode falar em ordens limitadas, você pode falar em venda de opções para melhorar esse dividend yield on cost ou estudar a frequência do aporte, para que você faça o aporte em determinada
+                        14:00
+                        E uma das premissas dessa palestra que eu comentei era o plano real e principalmente o amadurecimento do plano real no início dos anos 2000 e a pandemia, 2020, sendo extremos. Teto, pós plano real de juros, juros real, curva de juros, e a pandemia sendo piso. Por acreditar que a classe política ela é medíocre e não ela não é insana.
 
 
-                        14:15
-                        frequência, que estatisticamente você viu ali no estudo passado, sendo interessante a sazonalidade, certo? Agora, eu vou mostrar para vocês, pessoal, que o retorno total Sabesp ganhou. Agora, no retorno em janelas móveis, retorno como os aportes, por exemplo, sendo rentabilidade sendo zerada a cada 10 anos.
+                        14:25
+                         E aqui eu estou falando medíocre não eh eh sendo pejorativo, tá? Tô dizendo que é difícil mesmo. É, o país ainda a nossa democracia é muito recente, difícil e o Brasil desde a colonização é ainda mais difícil. Tem alguma representatividade, mas a democracia, na minha opinião, é a melhor maneira de se ter. Eh, então eu acho que não vamos escapar do teto do início dos anos 2000.
 
 
-                        14:36
-                         Aqui, pessoal, nós temos esse tipo de janela sendo estudada a Sanepar, SAPR4, dando um banho em janelas de 10 anos, tá? Vencendo 82% a Copasa em 2.200 janelas, vencendo em 85% a a Sabesp, vencendo o índice de utilidade pública em 92% 2.500 janelas aqui, 2.600 janelas venceu 98% do CDI, 99% o IDIV e 94 % IAB. Então esse dado aqui do ETF 1, pessoal, infelizmente eu não tenho uma segunda plataforma para bater com janelas de 10 anos.
+                        14:49
+                         Então eu olhei para o juro real ali, eu olhei para a curva de juros, eu olhei para um monte de coisa ali e falei, ó, pessoal, chegou próximo ali bombeiro. É o Lula o Lula aparece com o tucano, o Lula aparece com o o Lula poderia aparecer com, sei lá, o Armínio Fraga, mas vinha alguma coisa, assim como o Bolsonaro ia fazer isso, o Temer ia fazer isso, a Dilma tentou fazer isso com o Levi, por isso que não vai se repetir.
 
 
-                        15:14
-                         Eu vou tentar trazer para vocês ao longo de dezembro o mais retorno, porque a gente tem duas plataformas para ver ali qual os dados específicos, né? Mas chamou muito a atenção, mas muita atenção mesmo. A a Sanepar acaba sendo aqui para o alocador, você dividir as a os retornos em janelas de 10 anos, vencendo aqui com números, assim, cavalares.
+                        15:11
+                        É diferente. Então dessa maneira eu não acredito que a gente vai passar de 15% novamente nas curvas com facilidade. E o prefixado que você aproveitou de 15 alto talvez tenha sido o melhor prefixado nos últimos 10 anos. E é por isso que eu aloquei no IRFM, nos ETFs que mostrei para vocês no slide anterior. E aqui o que que o vai ter de de desafio, pessoal? Vocês estão vendo o IPCA.
 
 
-                        15:35
-                         Então foi ela que eu decidi estudar. Utilizando a plataforma da Investing Pro, o que que eu fiz aqui, pessoal? É uma nova funcionalidade, é o gráfico, super gráfico que tem tanto preço justo, fundamentos como Warren AI aqui na direita. E uma novidade, pessoal, vocês que entrarem na Investing, vocês vão ter acesso a esse gráfico por hora gratuitamente.
+                        15:36
+                        IPCA acumulado 12 meses de 2010 para cá. Créditos para a plataforma e ações. O IPCA acumulado de 12 meses hoje tá na banda inferior. E é por isso que eu critico e várias vezes critico, critico, critico esses juros gigantesco. No vídeo de domingo do efeito 1.0 eu voltei a compartilhar o gráfico de juro real para vocês.
 
 
-                        15:54
-                         Então aproveitem, é um desconto sem apelo financeiro da Investing. É muito bom esse gráfico. Eu vou usar algumas funcionalidades agora, você vai aprender mais ou menos como utilizar, mas tem acesso a muito mais indicadores do que esses que eu vou mostrar no vídeo de hoje, certo? Vamos voltar lá para o gráfico então. O que que vocês estão vendo em azul price action da da Sanepar, Sanepar 4, tá? Em amarelo as modelagens de preço justo da Investe em Pro, a média dessas modelagens, fluxo de caixa descontado principalmente aqui, tá? Então, a evolução da dos modelos
+                        16:00
+                         Mas aqui é inflação de 12 meses. Se nós atribuirmos aí uma média, o desvio padrão para cima, o desvio padrão para baixo, pessoal, a gente tá entre a média e o desvio padrão para baixo. Então, poxa, inflação pro pro Brasil tá tranquilo. Mas qual é o desafio do É a expectativa da inflação. E a Faria Lima é bem cética, certo? Então a Faria Lima tem a expectativa da inflação de 2000 e 13 a 16, tem expectativa da inflação de 2020 a 22.
 
 
-                        16:26
-                        matemáticos. A gente percebe que eles foram bons indicadores para dizer que, opa, tá caro a Sanepar, ficou caro a Sanepar, ficou caro a Sanepar, ou seja, o preço em azul das ações batendo aqui no preço justo, encontrando o preço justo, de repente, tá? A Sabesp, a Sanepar me perdoe, teve uma janela boa aqui de distância, de upside, e agora o upside atual é de 25%.
+                        16:29
+                        Faria Lima não tem a expectativa que a inflação vai continuar aqui. E está justamente na continuidade da inflação que entra no meu cenário, que é 6,5 é o teto, 4,5 3,5 é o piso e não sai daí. Bem, esse é o Bruno, uma era de juros neutro, uma era de inflação lateral. É isso que eu imagino. Agora, a Faria Lima pelas inflações implícitas, esse é o gráfico que você tem que olhar, que ajuda a precificar NTNBs, tá lá na casa do chapéu, 7,5 é a inflação implícita hoje, por isso que é IPCA mais 7,5, IPCA mais 8, IPCA mais 6,
 
 
-                        16:51
-                        Nos momentos que o upside foi zero, pessoal, zero ou até negativo, a Sanepar mostrou sim respeito ao preço justo. Então, a modelagem não é utópica, vale a pena utilizar e os indicadores estão todos aqui em cima. Eu utilizei o Coloquei vários favoritos, né? Os dois que eu que eu coloquei aqui é o preço justo e o upside do preço justo.
+                        17:05
+                        que é onde o mercado tá querendo financiar o governo com retorno real de 6, de 7 e por aí vai. Se você tem um cenário que a inflação ela decola estilo 2012 2016, você vai acreditar então que a a gente não é medíocre, nós vamos repetir o erro, vamos vamos assim colocar os políticos principalmente. Você tem que estar em pós fixado, você tem que estar em CDI, você não tem que estar nem perto de pré, porque o pré de hoje 15 vai virar 20.
 
 
-                        17:13
-                         É o que eu utilizei aqui. Muito legal essa plataforma que tem o assistente sênior aqui do lado, cuja pergunta eu fiz, qual a projeção de dividendo yield, dividendo por ação para as ações da SAPR4, Sanepar, visando o ano de 2027, janeiro a dezembro, tá? Janeiro a dezembro. E aí a projeção, ela foi buscar o Warren AI foi buscar na Fin QL, tem esta projeção de dividendo por ação com preço de 6,72 do dia que eu fiz a pesquisa.
+                        17:32
+                        E a gente vai quebrar, muito provavelmente, esse estigma e cenário base meu de que o plano real lá no início dos anos 2000 é teto. Não, esse teto vai vai explodir, vai implodir na verdade, implodir na verdade, certo? Então é muito importante, pessoal, nossa inflação tá dos sonhos se compararmos ao início do plano real nos anos 2000.
 
 
-                        17:39
-                         A projeção é de R$ 1,86 centavos. Uau! Não sei se se corresponde aqui, não vai ser intuito do vídeo, mas seria aos preços de hoje, seria aos preços de hoje, 27,7% de dividendo yield projetado. A ver se você gostou da Warren AI, se você gostou desse gráfico, pessoal, grava para você dia 25, Black Friday estendida, mas potencializada para vocês.
+                        17:54
+                         Tá uma desgraça se compararmos com eh Estados Unidos, né, países do G8, mas para nós a nossa inflação, de novo, tá abaixo da média de 2010 para cá, nem se eu trouxesse 2000 e 2000 para cá, com certeza tá abaixo da média. Tem vídeo no canal mostrando isso. E a gente tá com juros, com a memória e tá tudo bem. Ter essa memória mais pessimista, porque tivemos hiperinflação na década de 90, com juros cavalar.
 
 
-                        18:04
-                         Estendida não porque é amanhã, me perdoe, é sexta-feira Black Friday. Tô falando com vocês na quarta. Pessoal, 60% mais 15% off utilizando meu cupom clube. Aproveite, tá? Isso aqui vai até sexta-feira da Black Friday. Eu já tô divulgando para vocês na quarta. Lembrando que a Sanepar, pessoal, paga semestralmente, o que é um saco.
+                        18:23
+                        Então os juros de hoje, pessoal, e tá aqui a média de 10 anos, a Selic e a média do juros praticados de títulos de 1 ano, esse cara tá em níveis como se a inflação estivesse a 12. Inflação tá em vermelho aqui, ó. Então, e a inflação na verdade tá 4.6. Essa é a grande assimetria hoje do Brasil, sendo você pragmático, você fala assim, pô, acho que Turquia, pós fixado é o playbook, é o almanaque de de 20 anos de alocação aqui no Brasil.
 
 
-                        18:24
-                         A Copasa e a Sabesp, se não me falha a memória, são trimestrais. A Copasa com certeza, a Sabesp eu preciso confirmar, confirmar, mas talvez a frequência aqui te chateie, tá? A Sanepar, ela paga semestralmente e no ano de 2026 o primeiro semestre não rolou dividendos, tá? Vamos ver agora em dezembro se esse provento vem forte.
+                        19:00
+                         Pós fixado sempre, CDI zão maravilha, o canto da sereia eterno. Agora você quer assimetria, é pré. Você quer assimetria, é empresas que são sensíveis a juros para que, no meu caso, no meu cenário base, eu sempre comento para vocês, o juro real de 9 hoje, pô, para 6.5, 7 que seja, o juro real hoje tá de 9. Que venha para 7, que venha para 6.
 
 
-                        18:43
-                         É por isso, muito provavelmente por isso, que a projeção da Warren tá altíssima para o ano que vem, né? R 1,86. Lembrando que em 2026, 2025 pagou R 1,62. Voltando aqui, a Warren tá projetando 1,86. É bem factível, tá? 1,86 bem factível. Só que aqui, pessoal, muito provavelmente, tá? A Warren, ah, já entendi o que a Warren fez.
-
-
-                        19:09
-                         Muito provavelmente até deve ter colocado SAPR11, tá? SAPR11 deve ter deve ter colocado para SAPR4 o mesmo provento da SAPR11. Isso que é a droga de CTI Unit. Ai, porque aqui é o histórico da 11 e não da quatro, certo? Para quem tem dúvida, a Sanepar, pessoal, ela é composta, SAPR11, né? Por uma ordinária e quatro preferenciais.
-
-
-                        19:34
-                         Então o correto, vamos vamos corrigir aqui, tá? Porque tá com carinha que é sobre a Unit, a SAPR11. 1,86 a gente divide por cinco, 37 centavos. Aí eu acho que fica mais fidedigno, tá? A mesma coisa vale para os proventos distribuídos em 2025 para as SAPR4, pessoal, não foi R 1,62, foram 32 centavos, certo? Líquido, 32 a 33 centavos.
+                        19:24
+                        5, opa, juro real a 6.5, curva de juros a 12, não a 14, curva de juros de 10 anos a 11 e não a 14 e não a 15, opa. Acho que quando isso acontecer e se isso acontecer, eu paro de comprar bolsa ou eu diminuo o aporte, parar nunca, eu diminuo o aporte em renda variável, aumento o aporte em renda fixa. Nós estamos vivendo na Disneylândia de asset allocation, né, de alocação de ativos para visando diferentes classes e não necessariamente um ativo específico, porque hoje a gente tem renda fixa global muito boa. O CDI tem concorrente,
 
 
                         20:00
-                         Isso é importante para quem é novo aí tá me acompanhando. Unit, pessoal, é uma aberração brasileira que junta-se ali ordinárias e preferenciais, faz um bolinho, tira geralmente o controlador dessa turma e aí eu não gosto, mas não posso falar muita coisa porque eu tenho posição na KLBN11. Finalizando o vídeo para ele não ficar gigantesicamente longo sobre essa história de dividendos e saneamento, pessoal, eu vou finalizar para vocês mostrando aqui que a Sanepar ela teve ao longo dos anos de 2011 a 16 a sua glória dos proventos, como mostrado no gráfico
+                        foi papo do vídeo da semana passada. Então você, a gente, pessoal, que tem poupança, e vai ser papo de poupança aqui nos próximos slides, né, privilegiado no mundo financeiro. A economia a economia real sofre para caramba, mas enfim, a gente tá vivendo numa num ciclo, numa geração onde a economia financeira ela é muito maior do que a economia real e ela balança a economia real e o o oposto, né? Daqui a pouco o S&P 500 vai ditar se a economia americana está boa ou não, porque tem mais grana lá alocada do que na na
 
 
                         20:33
-                        anterior, tá? E de 2023 a ao momento atual, pessoal, principalmente por causa do rali de 2023 até 2026, esse rali nos preços não foi acompanhado por dividendos aumentando e aí ela saiu de 9% para atuais 1,67. A Sabesp nos últimos 12 meses é a que mais paga. É a patinho feio no histórico que eu trouxe para vocês, mas nos últimos 12 meses para queimar a língua de todo mundo é a que mais paga.
+                        economia real e os investimentos em data center é que deram uma equilibrada nisso, porque senão, se você colocar 2010 a 2020, poxa, o crescimento do mercado de capitais americanos foi muito maior do que o a economia real. Mas enfim, papo para outro vídeo. A simetria está aqui para quem está moderado ou otimista.
 
 
-                        20:59
-                         Tirado essa dúvida aí e realidade do quão difícil é metrificar o seu dividend yield, tá? Mas eu tentei elencar aqui a Copasa como melhor e a Sabesp como violentamente a que mais gerou retorno de capital para um único aporte, a Sanepar ela acabou ganhando a medalha, pessoal, para finalizar o vídeo, da empresa mais interessante em janelas de retorno de 10 anos, que talvez converse muito com o holder.
+                        20:50
+                         Para quem está pessimista, pessoal, vai ter o assunto aqui. A compra de longa, a venda de call coberta, moderada, etc., é o seu mundo. E essa alta que nós tivemos com o efeito bum, entregou prato de bandeja. E a gente vai comentar sobre estatística com vocês aqui. Avançando no papo macro, pessoal, desafios do aí.
 
 
-                        21:25
-                         Então cada empresa de saneamento tem ali um troféu. Para finalizar em relação à análise técnica da Sanepar, não poderia deixar vocês órfãos dela, ela teve drawdowns desde o seu IPO, pelo menos desde o momento que eu tenho aqui acesso aos seus dados, 2004 aproximadamente, dentre 45 até 75 %. Entre 2013 a 2016 foi o pior drawdown.
+                        21:12
+                         Bom, o desafio do tá basicamente em fazer de uma maneira harmônica a população brasileira voltar a aumentar o seu nível de poupança, que desde 2021 cai. É um nível muito maior do que Aqui nós temos 2003 a 2026 em azul, poupança, nível de poupança. Eu coloquei a média móvel aqui deflacionado já. Então é um um gráfico que provavelmente o na parte fácil política, que é principalmente organizar LCIs e LCAs em laranja.
 
 
-                        21:48
-                         Na pandemia foi 44 ah, me perdoe, 54. 2017 Joesley Day foi 45 e atualmente estamos caindo 36.84. Tá barato? Olha, fazendo o estudo agora estatístico dos drawdowns, das quedas em relação às máximas históricas, pessoal, eu vou dizer para vocês que a Sanepar, a partir do momento que, em relação à máxima histórica recente, estiver distante em cerca de 37 %, estamos a 27, tá? Se distanciar a 37 %, a gente entra numa zona de desconto que eu tentei colocar para vocês no gráfico, as bolinhas vermelhas, que poucos momentos da história nós tivemos. E essa zona de
+                        21:44
+                         Então a LCIs e LCAs tá sugando realmente grande fluxo, nível de poupança para baixo. Essa é uma das das partes onde o fiscal deve ser fácil de resolver, porque por que não você equilibrar ali impostos e afins onde há um desequilíbrio de produto. Então, bum, temos ali LCI, LCA, captação em níveis históricos, poupança regredindo.
 
 
-                        22:26
-                        desconto foi sucedida por uma alta consistente, por um crescidendos ali logo na sequência. Esse gráfico que vocês estão vendo é sem ajuste, tá? Então realmente é o drawdown dos preços, pessoal. Eu acredito, se você quiser esperar o beijo ali, né, do do preço perfeito, a gente tá falando aí de uma queda ainda de 10% para os próximos meses, coisa que aconteceu de 2013 a 2017, 2008, 2013, 2018, 17 18 aqui Joesley Day, e também 2021 a 23.
+                        22:05
+                         Como que a gente dá uma equilibrada ali pro dinheiro, de repente, para outros lugares que não a somente LCI e LCA? Será que todas as LCIs e LCAs merecem se manter isentas? Quais projetos? Será que um pente fino ali vai trazer um pouquinho mais de reorganização em termos de captação e o mercado de capitais ali, de certa maneira, hoje no Brasil tem essa disfuncionalidade.
 
 
-                        23:00
-                        São alguns períodos da Sanepar que mostraram estatisticamente ser um ótimo momento para você acumular enquanto cai, acumular enquanto caiu, acumular enquanto caiu. Mesma coisa aqui, mesma coisa acolá. A última grande janela foi 2021 a 23, né, sem dúvida nenhuma. Para você surfar crescidendos, ter um dividend yield e um custo baixo e um retorno de capital alto.
+                        22:27
+                         Como ele é banqueiro, eu creio que a gente deve ter uma novidade entre LCI e LCA nas regras de LCI e LCA logo logo, tá? Esse é um dos pontos, nível de poupança para baixo, captação de LCI, LCA para cima. Opa, me parece fácil aqui de organizar um desafio. Outro desafio, inadimplência das pessoas físicas, de novo utilizando média móvel de 12 meses.
 
 
-                        23:26
-                         Esse é o segredo das análises técnicas que eu trago para vocês. É tentar ajudá-los nisso e ajudar a quem vos fala, pessoal. Aqui os conteúdos do Clube dos Dividendos são eh egocêntricos de certa maneira, tá? O altruísmo vem se por ventura você pescou alguma coisa nesses minutos aqui que no no seu operacional, basicamente, pessoal, o dedo no gatilho o que que é? Em vez de comprar tudo a mercado, a mercado você abre lá o home broker, pum, compra a mercado.
+                        22:47
+                        Em 2012, pessoal, era, até então, o maior patamar de inadimplência. 2012, deixa eu dar um zoomzão para vocês. 2012 era o maior patamar com 7,07% pessoa física aqui. Chegamos à mínima ou melhor patamar em 2021, 4,18%. Então vejam como os juros, e a gente já vai falar do spread bancário, ajudam. O efeito 2020 ajudou.
 
 
-                        23:54
-                         Se você fica nos meus vídeos na análise técnica, é simplesmente para você cadastrar 10%, 8%, 15% em algum dos pontos que eu falei, não, porque não é recomendação, mas tentar ancorar você que essa região talvez valha a pena você aumentar a intensidade de aporte. E aí cada um tem a sua salada ali na análise técnica, você pode provavelmente tem a sua também.
+                        23:13
+                         O efeito recessão 2016, pessoal, também. Mas desde 2012 a inadimplência vinha numa consistente baixa. Parou em 2021. O que aconteceu em 2021? Tem que se analisar. A inadimplência pessoa física desde 2021 qual foi o evento? Qual foi a política? Qual foi a situação macro que impactou o micro? Então o desafio do desafio do Ministério da Fazenda, de certa maneira, assim como do Banco Central aqui também.
 
 
-                        24:15
-                         Você pode definir o seu ponto específico, certo? É isso. Saneamento básico, dividendos, ganho de capital. Todo mundo bateu Idiv, todo mundo bateu CDI e o IMA-B. Não dá para ficar de fora desse setor se você tem uma carteira de dividendos. Se se uma carteira previdenciária e é stock picker. Eu acho que isso foi de prima. Agora, qual das três, pessoal? Eu particularmente iria na Copasa, porque acho que a Copasa é mais crescida no estado de Minas, é maior, acredito que tenha o estado de Minas tem menor infraestrutura frente a São Paulo, frente ao Paraná. Acredito
+                        23:39
+                        Inadimplência, por que que tá subindo localmente? Tem várias razões. Beleza, vamos tentar equalizar o que é politicamente viável fazer sem cometer estelionato eleitoral, pum, para pelo menos parar essa tendência. Essa média móvel estabilizar. De 10 anos em queda, 2012 a 2022, agora nós estamos vivendo 4 anos de consistente e crônico aumento da inadimplência pessoa física.
 
 
-                        24:46
-                        que ela tenha ali mais eu tenho um horizonte mais azul para ampliar de tamanho. Essa é a a minha tese da Copasa. Já fui acionista da Copasa, mas essa volatilidade dos dividendos fez com que eu saísse dela e alocasse mais na Porto Seguro. Deu certo a Porto, mas teria dado tão certo quanto na Copasa. Não acho que vai mudar o seu patamar escolher uma frente à outra.
+                        24:08
+                         Certo? Tentou desenrolar 1 2 3? Será que é mais um desenrola? Será que não é desenrola? É outro tipo de programa? É outro tipo de medida? Desafio do tá? E aqui eu acho que mídia esse ano aqui choveu para caramba, né? Tá chovendo para caramba. Ninguém tá ouvindo falar da cantareira, do nível da cantareira. Tá uma maravilha, né? Mas você pode ter certeza que em algum momento o São Pedro vai dar uma secada na irrigação e teremos lá um nível da Cantareira eh no nível morto, né? Então a gente gosta como pessoa, e é comprovado isso em IBOPE de programas e
 
 
-                        25:08
-                         O que vai mudar é assim que você escolher, você mergulhar no horizonte dessa companhia. Não muito nos fundamentos, porque é reloginho, não tem muito o que fazer, tá? Mas é mais na parte operacional, eh comportamental, preço. É você enxergar que quando cai, quanto cai, para comprar mais. E aí você pode utilizar opções, pode utilizar ordens limitadas para trazer o seu yield on cost lá para baixo, sabendo, nesse estudo do vídeo de hoje, por exemplo, quanto mais ou menos tende a pagar essa empresa em décadas diferentes. Certo? É
+                        24:44
+                        afins, do caos, né? E o próprio Daniel Kahneman no mundo já dos investimentos e e de finanças pessoais explicou que a dor é multiplicada por duas vezes e quando ganhamos é ali satisfatório e talvez a gente sempre queira mais, nunca estamos satisfeitos com a vitória. Então é bom olhar abertura e fechamento de empresa.
 
 
-                        25:38
-                        isso, pessoal. Espero ter ajudado. O link da Investing Pro na descrição. Vejo todos vocês no próximo vídeo. Tchau, tchau.
+                        25:04
+                         A gente ainda tem aberturas eh sendo o saldo entre abertura e fechamento de PJ no Brasil no acumulado de 2026 ainda é positivo, tá? Mas tá com toda uma carinha, vou deixar só o gráfico dele aqui, o saldo no ano. Tá com uma carinha feia, tá? Uma carinha bem feia. Aqui a o saldo entre aberturas e fechamentos de empresa.
+
+
+                        25:27
+                         E é a mídia, obviamente, e tá correta a mídia, tá? Corneta fechamento em massa, eh eh recuperação judicial em massa, tá certo? É um pepino a velocidade com que isso aqui veio para baixo. Já aconteceu eh eh essa queda já? Já aconteceu, tá? Não é um um gráfico que de 2000 e deixa eu colocar aqui para vocês, 2014, exatamente, ó. 2014 aqui é 2008, né? Essa quebra geral, generalizada.
+
+
+                        25:55
+                         2020 também teve uma quebra, aqui foi 2020. Aqui foi 2008, tá? Mas a gente percebe que aqui foi 2016, né? A gente percebe que 2026 tá muito mais parelho com 2008, com 2016 e com 2020 em termos de abertura e fechamento de PJ em geral, tá? Aqui eu tô utilizando o site Oceans 14 créditos, né? Os últimos dois slides aqui foi do site Oceans 14, um site bem bacana na parte de macroeconomia.
+
+
+                        26:22
+                        Essa esse cenário aqui, pessoal, não é um cenário de bonança, não é um cenário como de 1900, de 2000 a 2008 ou até na década de 90, dos pesares, a gente teve ali um saldo positivo de abertura. Algo aconteceu de 2014 para cá que o negócio começou a ficar muito volátil. Tivemos o nosso 2016, tivemos 2020 e agora 2026, pessoal, uma queda muito grande no saldo.
+
+
+                        26:47
+                        O a o o saldo estava extremamente positivo em 2025, 2023 a 25 e de repente 2026 essa queda. O que que é o o que que confunde e que está sendo uma dor de cabeça para vários economistas? É que a gente não entrou em recessão. Com o juro real na casa do chapéu, juros elevado por por muito tempo, alto por muito tempo, e o Brasil está segurando as pontas.
+
+
+                        27:11
+                         Ah, o efeito do 5G, é a reforma trabalhista, é, pô, assim, várias causas, né? Mas a gente está segurando o rojão. Agora, os dados, alguns deles, em boa parte, estão indicando um um período muito mais parelho e similar a 2016, a 2020, a 2008, esse aqui é um deles, tá? Para baixo em relação ao ano passado. O saldo do ano passado foi 806.
+
+
+                        27:35
+                        000, né? 806.000, né? Milhões não, 806.000 ah ah saldo positivo entre aberturas e fechamentos PJs. E esse ano aqui o saldo está em 101.000, 102.000. Será que vai ficar negativo? Quando que o saldo foi negativo? Que sinal foi esse? 2007 e 2008, 2015 e 16, 2018. 2018 também teve uma queda. Me perdoe aqui, eu achei que era 2020.
+
+
+                        27:59
+                         2018 teve uma queda de 850.000 para baixo, fechamento. 2020, 326. Então vejam, algo aconteceu 2008 para cá que a nossa economia, principalmente PJ, está volátil para caramba. Certo? O cenário 2026, ele é muito mais parelho a uma crise. Então nós que estamos colocando dinheiro novo na bolsa, temos que ser pragmáticos, tem que olhar para tudo.
+
+
+                        28:27
+                         E esse tudo vai apagar o nosso aporte, vai eliminar o aporte? Não. Macro, pessoal, ele só serve, assim como análise técnica e valuation, minha opinião, não é a verdade, ele só serve para aumentar a intensidade ou diminuir a intensidade de uma classe de ativo específica. Renda variável, renda variável, renda fixa, e aí você pode segmentar ali FII, ações, títulos públicos, patati, ETS, patati, patatá.
+
+
+                        28:51
+                         Mas é só a intensidade que a gente tá falando aqui. Com essa queda forte, esse saldo chegando próximo do zero, talvez ficando negativo até o final do ano, tá? Opa, a gente pode tá comprando em um 2015. Temos aí mais 20 30% de queda para coletar. Dado importante, traz pragmatismo. Depois de uma semana de alta, o Bruno tá fazendo o contrário, tá falando para vocês, pessoal, aonde tem os desafios do aqui que fazer uma roupagem.
+
+
+                        29:18
+                         por que que tá por que houve essa destruição gigantesca do saldo positivo? Estávamos aqui em em cenários utópicos, né? 2025 foi um cenário utópico, né? Porque apenas 2020 com juros a 2% e o fiscal na casa do chapéu e tudo certo, que a gente teve um saldo positivo de 910.000. Aberturas frente a fechamento. 2025, pessoal, foi 806.
+
+
+                        29:45
+                         Foi quase um 2020, só que sem pandemia e com juros na casa do chapéu. Então a qualidade desse crédito, quão sustentável é? Estamos no caminho certo, errado? É volatilidade mesmo que esperamos? Mas é um dado com essa alta gigantesca da bolsa e podemos ter semana que vem mais uma mais uma semana de alta para nós, pessoal, que demanda atenção, pragmatismo.
+
+
+                        30:07
+                         Beleza? A gente a a gente avança e eu finalizo aqui o papo macro Brasil. Pessoal, e perdoe se tô sendo mais eh pessimista, mas eh que a bolsa subiu bastante e a gente tem que olhar agora para os dois para os dois lados da moeda para também não ficar um um um um negócio só de um lado, né? Bem, crédito total subindo, spread bancário.
+
+
+                        30:28
+                        Aqui é onde eu quero chegar. Esse gráfico de spread bancário, pessoal, hoje estamos em 36,39. Então é ali uma região onde se assemelha e uma tendência de abertura do spread bancário muito parelha a 2013 a 2017. Estamos desde 2021 abrindo consistentemente, só com 2023 fechando o spread bancário. Se você tem a tese que eu comentei, que é a minha, de que por classe políticas e as instituições estão mais, eh, não são insanas, só podem ser medíocres, mas não insanas, a gente tende a combater esse alguns desses indicadores aqui,
+
+
+                        31:08
+                        inadimplência, spread bancário, juros, juros, juros, juros, sendo o principal tema econômico do Lula 4 por ventura. Se eu errar, Argentina ou Turquia, acho que Turquia mais próxima ali em termos de de desvalorização do real, inflação indo para a casa do chapéu e a gente tendo ali o CDI consistentemente sendo um dos maiores, ah, um dos maiores ativos para você ter para se proteger aqui no Brasil.
+
+
+                        31:37
+                         Eu fecho o macro, pessoal, desse vídeo aqui especificamente com o intuito. Existem dados que nos colocam, nos remetem a 2014-16, o spread bancário é um deles. E existem dados que nos que mostram para a gente que mesmo em um cenário desafiador de juro real gigante, a assimetria é para cima, porque a gente tá aguentando.
+
+
+                        31:59
+                         Quando o BC cortar juros, ah, vai vir uma recessão. Beleza, o BC tem muito muita gordura para cortar juros. Então vai você vender bolsa com o BC cortando juros? Esse é o esse é o cara mais otimista. Você fala assim, pô, deu algum pepino no mercado de trabalho, etc, etc, o BC tem pelo menos 3% aí para cortar e ainda manter um juro real relativamente interessante, como eu falei, sair dos 9 para os 6, bacana.
+
+
+                        32:24
+                        Ele consegue cortar esse juros. Certo, pessoal? Agora vamos para a semana que vem. Semana que vem a gente tem aqui o payroll como sendo um dos principais pontos de de atenção. Então sexta-feira da semana que vem, mercado americano a todo vapor, taxa de desemprego e o payroll, tá? Já estamos em dezembro.
+
+
+                        32:44
+                         Poxa vida, o ano passou. Então, semana que vem, eu diria que sexta-feira é um grande dia. Qualquer entrevista do qualquer eh situação envolvendo o novo ministro da Fazenda, pessoal, é muito mais importante do que qualquer coisa que esteja aqui, inclusive do que mais importante do que dados americanos. Certo? O papo do vídeo de hoje macro não contempla muito Estados Unidos, então eu tô focando no Brasil e o  quem ele vai nomear, patati, patatá, se sair algum tipo de medida que ele tá pensando, né? Uma reforma crônica da previdência com ajustes sempre que a
+
+
+                        33:18
+                        expectativa de vida subir, tá? Já sendo vinculada a algumas das medidas. Isso sendo confirmado, vinculado, checado, deve ter assimetria positiva até a virada do ano. Então essa lua de mel com o ela tem data marcada para janeiro de 2027, quando o mercado vai começar a cobrar não só o gogó, mas também de fato ali PECs e afins e tramitações e patati, patatá.
+
+
+                        33:49
+                         Então esse essa lua de mel deve continuar, pessoal, na narrativa até janeiro, tá? Vocês tão vendo aqui a Investin, pessoal, com 60% de desconto e é o merchan do vídeo de hoje porque é o melhor momento, não só Investin, mas todas as plataformas que eu deixo na descrição, pessoal, quem quer assinar ou reajustar o timing, né? Da data de reassinatura, né? De de re renovação, aproveita, é novembro.
+
+
+                        34:13
+                         O Brasil importou a Black Friday, então TradingView, Investin Pro, Scanner, ah e ações, todas as plataformas que vocês tão vendo aqui, carteira, fundos, aproveitem a Black Friday. No caso da Investin Pro, como eu sou ali embaixador, etc, pessoal, é um desconto assim colossal, 60% mais 15% off utilizado em cima do descontado de 60% utilizando meu cupom Clube.
+
+
+                        34:38
+                         Aproveitem a Investin Pro que tá com gráfico novo, tá bem bacana, tem muita coisa nova aqui para vocês. O link vai ser o primeiro da descrição e no primeiro comentário fixado. Legal, avançamos agora para a parte de renda variável Brasil, pessoal. Bolsa ficou cara com efeito Não, 44,5%. Então vou trazer para vocês que existe mais rali, existe mais alta para acontecer.
+
+
+                        35:04
+                         Com narrativa, com assim, nada com teoria, nada de prática. Então Zé Vendinhas aí, vai ter papo para vocês aqui, mas eu não acredito que quinta e sexta foi o suficiente de alta para apagar a semana que vem o viés altista. Ainda temos um viés altista. Brunão tá só comprando? Não, já vendi call de Itaúsa, já vendi call de Fleury, sem dúvida nenhuma, tá? É assim, é para a parte pragmática minha porque eu comprei bolsa depois do segundo turno, tá? Mas o fôlego, o breath tem amplitude, tem fôlego para subir.
+
+
+                        35:39
+                         Estamos a 44,5%, ainda estamos verdinho, nem amarelo, laranja, mal e mal vermelho. Então saibam que semana que vem ainda o vento é favorável para cima. Agora, uma das médias, que é a média mais rápida, de 20, já chegou no vermelho, do nada, né? De um, dois dias, praticamente. Esperem volatilidade. É um dos melhores períodos para se vender volatilidade.
+
+
+                        36:01
+                         O que menos você vai querer agora é comprar call. O que você pode querer a partir da semana que vem é analisar as compras de  mas com certeza já na semana passada e se continuarmos a alta intensa na semana que vem, você vender call, se está cético para moderado, é o seu dividendo sintético de ouro. Eu consegui, entre aspas, consegui 4% na Itaúsa.
+
+
+                        36:27
+                         Se a Itaúsa tá dando 4% em venda de call, você muito provavelmente em ações mais voláteis tá indo para a casa dos dois dígitos depois desses dois dias de forte alta, quinta-feira principalmente, sexta uma alta de manhã e depois arrefecendo um pouquinho. Market breath agora, pessoal, essa semana eu Eu muito mais na ótica do, do da extrema, do extremo otimismo, né? Do sobrecomprado.
+
+
+                        36:50
+                        O ah me perdoe, o Bova 11 versus o Só que só utilizando a média de 200. A média de 200 saiu lá do nosso melhor momento, que é abaixo de 20%, apenas 20% ou menos ações da carteira teórica do Ibovespa no gráfico diário negociando acima da média de 200, a gente beliscou aqui e decolou. Legal.
+
+
+                        37:13
+                         50% é um perigo? Não é um perigo. Quando é um perigo e o Zé Vendinha tem que realmente ficar entusiasmado? Quando estivermos de 80 ou mais. E aqui eu coloquei para vocês várias ocasiões onde estivermos com 80% ou mais das ações negociando acima da média de 200. É infalível? Não, pessoal, não é infalível, tá? Mas é um indicador. Se chegarmos a 80 por cento, pode ser semana que vem, pode ser daqui a duas semanas.
+
+
+                        37:40
+                         A lua de mel tende a se estender esse final de ano, pessoal. Não acho que o vai falar bobagem. Acho que ele é um cara experiente até no no mundo político para tal. Então essa narrativa de, olha, beleza, Lula pragmático, aquela coisa toda, pode perdurar e levar a média de 200, a carteira teórica do Ibovespa até 80%, por exemplo, dos seus componentes negociando acima da média de 200.
+
+
+                        38:02
+                         Se isso acontecer de maneira pragmática, pessoal, é um bom momento para se comprar Ela vai estar barata. É um bom momento para se vender call, a depender do dia de alta de 2%, de 3%, seja lá quantos por cento da sua ação ou do próprio Bova, você vender volatilidade alta é interessante. Você comprar o oposto da volatilidade atual, se tá subindo você comprar call, se tá caindo você eh se tá subindo você comprar se tá caindo você comprar call faz todo o sentido.
+
+
+                        38:29
+                         E aqui eu mostro alguns exemplos onde o market breath esteve com 80% da carteira acima da média de 200, mas ainda assim subiu 2.000 pontos aqui o 2.000 pontos, me perdoe, R$ 21 ou 22% Bova, R$ 22 22% Bova. Mais recentemente, 12% R$ 14 subiu o Bova. Ah, antes das eleições, R$20, 11% de novo subiu o Bova. Então não é infalível, tá? O market breath.
+
+
+                        38:58
+                         O que que você pode utilizar junto com o market breath? Você pode utilizar a sazonalidade. Então o Bova de janeiro a dezembro, tô estudando aqui de 2010 até 2026, 2026 sendo esse esse azulzinho mais forte, o Bova, pessoal, tá muito longe dos melhores anos, principalmente nessa sazonalidade aqui de final do rush natalino.
+
+
+                        39:19
+                        O Bova em reais tá subindo 10.58% depois dessa alta de quinta e sexta. A gente tá falando dos melhores anos, pessoal, sendo 2016 42, 2025 35, 2017 28, 2023 27, 2019 26. Então a gente tem uma boa gordura aí, 16% de alta em relação ao preço de fechamento de sexta, para a gente começar a falar, hum, tá tão interessante.
+
+
+                        39:42
+                         Se eu tô cético para 2027 é até dezembro, acabou a lua de mel, o mercado vai cobrar eh medidas e essas medidas você acha que não vai vir ou que o o o congresso vai travar, vai ter etc etc. Bingo, você tem ali uma métrica específica para a gente olhar, beleza? É muito mais fácil você vender volatilidade e utilizar sazonalidade no início do primeiro trimestre, que a vol é menor, né? Mas o rush de Natal e última último quadrante do ano eu também acho interessante se você tem uma tese para o ano seguinte.
+
+
+                        40:13
+                         E as cartas estão sendo colocadas na mesa, a gente já tem o que a Faria Lima mais se interessa, que é o ministro da Fazenda, tá? Então olhar para esses 10% de alta em 2026, sendo por ventura indo para 28 para 26 e aí sim você comprar um seguro junto com a análise do market breath pode ser um grande companheiro, tá? Para o mês específico, pessoal, quinta e sexta já levou os preços do Bova a um gama positivo para o próximo vencimento, 19 de dezembro ali, né, aproximadamente.
+
+
+                        40:42
+                        174 é o gama positivo, fechamos a 174 49. Então aqui é um dado de que segunda-feira, por exemplo, eh podemos ter uma uma realização rápida, porque estamos ah em um ponto de opções ali extremamente prejudicado para quem acredita na continuação da tendência, tá? O market maker tá vendendo, o Bova não tá comprando nesse momento.
+
+
+                        41:06
+                         É óbvio que o fluxo estrangeiro passa por cima ah desses dois pontos. Pessoal, eu tô curioso para saber como que o fluxo estrangeiro será na segunda, a gente já vai chegar a falar dele, sem antes eu comentar Zé Vendinhas, quem tá ah moderado para pessimista em relação a essa alta e tá corretíssimo em tá moderado pessimista, você vai tá imaginando um ciclo econômico parecido, rimando com o quê? 2010 a 2016.
+
+
+                        41:29
+                         Não tem problema nenhum você ter esse ciclo econômico, pessoal. Tem dados, eu mostrei alguns aqui que nos remetem a 2014 16 pelo menos, 2013 16 pelo menos. E aí o que que foi o qual foi a estratégia vencedora aqui durante 2011 a 2016, 2010 a 2016? É você nos mercados, nos rallies de alta e e e anote, pessoal, no mercado de baixa tem aqui é um gráfico mensal.
+
+
+                        41:54
+                         São seis, oito meses de alta forte e rápida. Nesses rallies de alta você aproveita para o quê? Comprar a sua longa, né, de meses, às vezes até de ano, legal? Essa é a estratégia. E aí você vai esperar um rally de alta e aí eu coloco aqui para vocês o mesmo strike, né, 184 é o mínimo de strike que eu teria para uma compra de longa, acreditando no retorno ao suporte de 161 não, já tocou, pessoal.
+
+
+                        42:18
+                        Agora o retorno do Bova é lá para os 146 142. Então você vai namorar, ficar observando essa alta para escolher um strike legal acreditando no retorno do Bova. Tá tudo certo, tá? Não não você tá sendo taticamente pragmático segundo pragmática, né, segundo ao seu cenário para 2027, tá? Eu, se você perguntar Brunão, qual que é o seu cenário? Alta.
+
+
+                        42:40
+                         Eu acho que nós estamos ali em 2005 6, tem mais um ou dois anos para se para se ter alta, coletar altas em um cenário que para ciclo de emergente em mercado de capitais se assemelha aos anos 2000 a 2008 e não 2010 a 2016. Então eu tenho alta, mas uma alta volátil, certo? Uma alta volátil volátil que agora, né, eu vou poder implementar derivativos, né, que na época eu nem tava na bolsa nos anos 2000, aí 2010, 2011 que eu entrei, eu não manjava bulhufas, né, de de derivativos.
+
+
+                        43:12
+                         Então meu cenário é alta, mas uma alta difícil, com um trimestre de baixa, uma guerra, uma tarifa, um alguma coisa dificultando um pouquinho a nossa alta, mas pelo menos até 2027 e meio, 2028 eu ainda tô mais é construtivo. Se ou quando o juro real vier para seis, cinco e meio, as curvas futuras, principalmente 10 anos, cinco anos e 10 anos estiver mais próximo dos 10 do que dos 15, o diferencial de juros entre nós e o Fed Funds baixar ali para, sei lá, três, 4 %, né, um pouquinho mais, três, três e meio a cinco e meio %, opa, são
+
+
+                        43:49
+                        três condições que eu elenquei naquele nos vídeos, ah, a bolsa tá barata, a bolsa é juros, etc. São três condições que eu vou falar, putz, pessoal, não, a bolsa tá bem precificada aqui, certo? Não é o que tá acontecendo hoje e como um chute macro mais amplo, né, eu acho que o mundo, a economia global vai favorecer produtores de commodities, seja alimentos por crises geopolíticas e intempéries climáticas, seja base, não digo muito minério de ferro, mas também minério de ferro, mas eu acho que aço, ah, os o G8 se reindustrializando,
+
+
+                        44:22
+                        onshoring, nearshoring, friendshoring, essas palavras bonitas da Faria Lima, elas não não vão indicar um boom nas commodities como de 2000 a 2008, mas não vão deixar o mercado dampar, né, vender, esculhambar commodities como foi de 2010 a 2016. Ah, eu não acho que vai acontecer, principalmente 2014 a 16 que minério e petróleo caíram, tá no vídeo que eu postei quinta-feira do um, né, o efeito day, né? Acho que hoje eu vou colocar efeito  2.
+
+
+                        44:51
+                        0 que pode ser o que a gente vai viver até o final do ano. Bom, o market breath do do Bova 11, foi compartilhado. Agora vamos compartilhar do Small Caps, 41% só média 200 aqui, né? Financeiro, 53% na semana passada o financeiro, pessoal, estava com 17 20%. Então foi um dos setores que mais se beneficiaram. Materiais básicos, opa, tá neutro, tá? Setor financeiro e materiais básicos já ficaram neutros.
+
+
+                        45:14
+                         Energia elétrica, opa, já ficou neutro. Utilidade pública já tá otimista. Acabou o desconto aqui. Consumo tá ainda tá barato. Index tá barato e imobiliário tá barato também. Imobiliário estava com zero empresas na semana passada negociando acima da média 200. Avançando, pessoal, fluxo estrangeiro.
+
+
+                        45:34
+                         Fluxo estrangeiro a gente é quase que o não evento. A semana mais importante, o dia mais importante vai ser a partir de quinta-feira da semana que vem, que a gente vai coletar a segunda feira, talvez até terça-feira, depender do horário ali, de fluxo estrangeiro. Então por enquanto o Ibovespa sobe 5.3 e o fluxo estrangeiro é negativo de 8.
+
+
+                        45:52
+                        8 bi. Tá é mentira, tá? Alguém tá tá mentindo e a gente tem a simetria para a semana que vem que esses -9 bi dos estrangeiros venha para -7 e até o final do ano fique zerado. Esse é o principal indicador assimétrico hoje. Quem acha que o investidor estrangeiro vai aproveitar a indicação do também com delay, porque estavam eles em feriadão, segunda e terça, pessoal, é o dia da raspada de uma Petro 3 subir, de um de um de um Itub 3 subir, que são as ações aí queridas pelos estrangeiros, tá? Eu vou destacar que no ano estrangeiro ainda é a maior
+
+
+                        46:28
+                        compra com saldo positivo de 26% e depois a gente vai para a venda do institucional brasileiro 49% eh 26% me perdoe, pessoal. Estrangeiro tá com 27 bi de de acúmulo positivo esse ano de 2026 e o institucional tá numa venda de 50 bi. Pessoa física cresceu muito, já tá quase do tamanho do estrangeiro.
+
+
+                        46:49
+                         Então sim, pessoal, pessoa física nós compramos o segundo turno, tá? E eu não acho que o investidor pessoa física é petista, lulista, não, não. Caiu, comprou. Então tem muita gente, é manada, não sei, mas se a gente, eu vou mostrar o próximo gráfico na próxima tela aqui, o investidor pessoa física após segundo turno raspou, comprou e já se torna aqui, está a seis bi atrás do investidor estrangeiro.
+
+
+                        47:11
+                        Será? Deixe nos comentários aí que a sardinhada nós, pessoas físicas, investidor de varejo vai ter o vai terminar o ano com como sendo o maior fluxo comprador da bolsa. Batemos 6 milhões CPFs, aquela coisa toda. Investidor pessoa física está com 20 bi de acúmulo no ano, certo? E aí eu vou trazer para vocês o pessimista, que é o institucional, que está com 40 negativo, 40 bi negativo.
+
+
+                        47:38
+                         Pessoal, comprou o efeito não comprou muito, 928 milhões, uma entrada boa. Já está positivo no ano e é uma ajuda. A o sardinha, pessoal, se eu colocar para vocês a pessoa física aqui, ó, a pessoa física comprou o segundo turno. Vejam esse gráfico aqui, ó. O saldo da pessoa física saiu de oito, 12 bi para 24 bi contando, tá? Entrou 9 milhões e está com saldo bem positivo pós segundo turno.
+
+
+                        48:04
+                         Aliás, eu acho que somente dois dias pós eleições que a pessoa física não esteve positivo, com saldo positivo. Então assim, é a sardinha que está segurando a peteca. Isso é um prato cheio para você pessimista, ah, para você, ah, pessimista eu não digo, né, mas para você cético com o movimento. É você olhar com muito carinho se já entrou num preço bacana para você vender, para você comprar etc.
+
+
+                        48:29
+                        , porque o fluxo estrangeiro não veio, o institucional comprou né, nem um bi. Sardinha já está acumulando aí 24 bi no ano. Então o institucional quase chegou a bi entre quinta e sexta. Eu acho que ele vai chegar a bi na semana que vem. Será que o estrangeiro vai vir junto? E a sardinha vai diminuir ou vai continuar comprando? Nós temos aí fluxos importantes acontecendo, além do fato, né, de você ter de maneira quietinha, né, a as próprias empresas na categoria outros, as próprias empresas pós segundo turno, pessoal, começou, começaram as
+
+
+                        49:06
+                        recompras, né? Então os outros que estavam negativos, né? Em bons bons bilhões, quase aqui 3 bilhões, ou melhor, mais do que 3 bilhões aqui, já tá indo pro zero a zero, 539 milhões. Então a gente tem fluxo chegando, estabilizando essa queda legal, não foi uma queda só de trader, não, tá tendo fluxo mesmo, pessoa física, recompra, institucional quinta e sexta.
+
+
+                        49:32
+                         Será será que o gringo vai vir semana que vem para completar essa tríade? Por isso que eu fecho aqui a parte tática, né, de de amplitude, o do da da renda variável no Brasil, pessoal, tem chão para ficar mais caro, tem chão para subir mais um pouquinho. Então mesmo você mais pessimista moderado, pô, eu teria ali parsimônia, talvez se segunda cair ainda é oportunidade de compra, se terça cair ainda é oportunidade de compra.
+
+
+                        49:54
+                         Aí de repente essa compra vem em algum momento da semana que vem ou na outra, você vai ter uma oportunidade de ouro na venda. Seria esse meu fechamento. Nós estamos negociando com 8,8 vezes preço lucro, 6,8% acima da média de 5 anos. Isso falando do Ibovespa, pessoal. Então em termos macro, agora não mais o tático, o investidor de longo prazo, você tá comprando ali, OK, tá? Se a gente olhar para o histórico desde o Plano Real, a média é de 11.
+
+
+                        50:24
+                         Então se ainda tá comprando a 9 vezes lucro, você tá comprando bem. Agora a média dos últimos 5 anos, aí é de 8,31 vezes, você tá comprando a 8,9. Você já não tem aquele desconto em relação à média do preço lucro dos últimos 5 anos. A gente evolui para os setores da bolsa. Na semana, pessoal, todo mundo subiu na quinta-feira e na sexta.
+
+
+                        50:44
+                         Então o que que eu diria para vocês aqui? O maior assimetria para mim é o agronegócio, ponto final. E depois, obviamente, consumo e varejo e small caps. Imobiliário tenho dúvidas porque não sei se o Banco Central com só por causa do efeito  vai cortar mais do que o mercado do que o mercado acha ou do que a gente eh tá Então, eu ainda acho que o setor imobiliário, esse cara aqui, 2027 vai ser um ano pífio, tá? Agora, small caps de saúde, small caps de outros setores que não imobiliário e consumo, beleza, estão ali interessantíssimos e o
+
+
+                        51:17
+                        agronegócio para mim é o som dos canhões, né? Péssimo momento para o agronegócio desde 2024 mais ou menos tem sido um cenário bem difícil, né? Entrando na parte de rotação de papel, pessoal, eu diria para vocês que se nós pentearmos aqui, né, filtrarmos, me perdoe, nos últimos 12 meses os setores da bolsa, a gente tem o melhor setor extremamente geopolítico, petróleo e gás. São os melhores setores.
+
+
+                        51:41
+                         Bens industriais muito provavelmente está conectado também. Agora, o pior setor é o consumo cíclico, pior setor. Cai 20% ao longo dos últimos 12 meses, 13% de janeiro para cá, 8% em 6 meses. Só que vejam, o setor de consumo e varejo, consumo cíclico, já vou clicar aqui para vocês entregar, para eu entregar essas 43 empresas.
+
+
+                        52:01
+                         Olha a rotação aqui, ó. Cai 20% em 12 meses, 13% em 2026, 8% em 6 meses. Aí depois três, 14% de alta em 1 mês, 16% de alta em 7 dias e 4% na sexta-feira. Então é uma rotação acontecendo de venda para valorização, para compra. Vamos dar uma olhadinha aqui nas empresas, pessoal. Só tem small cap, só tem small cap.
+
+
+                        52:25
+                         Então, quem quiser ali um retorno assimétrico vai ter que correr esse risco do Icom, muito provavelmente, do agronegócio, com certeza, do Index, o índice de de de industriais, olhar ali para empresas como o Ferbasa, aí eu vou namorar a minha locação, mas você pode ter escolhido São Martinho, você pode ter escolhido a Schulz, você pode ter escolhido a Fras-le, você pode ter escolhido a Randon e a Pomo que caíram bastante, embora não sei, não é não são as minhas duas preferidas, você pode ter escolhido uma Vamo, é ali que você vai ter uma
+
+
+                        52:53
+                        rentabilidade de trade, de opções, né, próximo de 100% ou às vezes até de 100%, tá? Não é em utilidade pública, não é no setor financeiro que são os que respondem mais rápido. Há uma assimetria, há uma notícia tá? Só que eles caíram menos também. Então se você quiser realmente montar a posição em algo com a expectativa naqueles 10 a 20% do seu portfólio de renda variável que você destina para tático, trade, etc.
+
+
+                        53:18
+                        , você necessariamente, se você for primeiro filtrar por setores, é Icom, Small Index e o o agronegócio, né? Eu não fugiria muito daí e os meus dois preferidos são o industrial e agronegócio por acreditar no industrial que a reforma tributária vai ser muito positiva de uma maneira ampla para eles, tá? Para o setor.
+
+
+                        53:40
+                         E no caso de agronegócio simplesmente porque tá numa desgraceira danada, né? Bom, na semana passada, vamos lá, pessoal, destaques. Então quem subiu mais é esse pessoal que comentei. Simpar, Vamos, Movida, eh alavancadas, setor de consumo e varejo, etc., é o que conseguiu respirar mais. Ó a Portobello, finalmente a Portobello está aqui, né? 27.7.
+
+
+                        54:00
+                        Aí o Trump vai lá e me põe tarifa de novo. vida, a minha Ferbasa não aproveitou nada, a minha SLC não aproveitou nada, mas a Porto chegou a aproveitar porque a Porto tem indústria lá, abriu fábrica nos Estados Unidos. Então oh, bacana aqui a Porto a Portobello, finalmente, né? Bem, maiores altas e baixas do ano, né? Raízen não sei o que aconteceu, não sei se rolou aqui um grupamento, né? Mas tirando a Raízen, pessoal, a Tupy voltando a subir.
+
+
+                        54:25
+                         Fleury, Grupo Ultrapar, Sebave, Açaí, JHSF, Prios, CSMG, Petro. Tá com muita cara de 2015 16 isso daqui, né? Uma virada aí de algumas empresas eh de Small Caps. Maiores quedas do ano, vamos lá. CVC, Ambipar, Elbor. Aqui de maiores quedas, pessoal, não tem nenhum interesse em nenhuma. Nenhuma me interessa aqui, tá? Nenhuma me me interessa.
+
+
+                        54:47
+                         Eu acho que de quedas na semana tá bem interessante. Açúcar subiu nove, a São Martinho caiu sete. Tarifas, etanol, Trump, efeito Trump. Acha que o Trump o efeito Trump vai ser maior do que a eleição dele, do que o ciclo político dele? Então se vier um novo republicano ou se vier um democrata, vão continuar com essas tarifas para lá e para cá? Ferrou, pessoal.
+
+
+                        55:07
+                         A gente vai ter travado aí Ferbasa, quem gosta da Taurus também vai ter Taurus quebrar, ah, travada, São Martinho, muita, muitas vezes também vai ficar travado, mas eu considero que isso vai é passageiro. Então, Ferbasa, São Martinho, própria Portobello, são excelentes ali, ah, alocações. Empresas mais distantes da média de de 200 períodos.
+
+
+                        55:29
+                         A Magalu com a alta da semana é A Fleury também. Então aqui talvez estejam empresas para vocês na ponta vendida ou para vocês que tem posição, por ventura não se sentirem mão de alface ao vender call coberta. Agora empresas que estão na lastima. Opa, Natura, gosto bastante. Vou estudá-la inclusive, eu tô anotando aqui, anotei para estudar, mas não tive tempo.
+
+
+                        55:52
+                         Natura me interessa call longa. Vou ver se tem call longa disponível. Natura é a empresa mais distante da média de 200 períodos para baixo. Olha que sequência legal. Tenda não gosto, mas ó, CSN, Usiminas, Brava Pula, Marcopolo, Viva, Pula Pivida, Vale e Cogna. Empresas distantes da média de 200. Deixa eu ver se eu consigo pegar mais aqui.
+
+
+                        56:14
+                         Banco do Brasil, Lojas Renner, Bradespar, Asas, Direcional, Localiza, Engie. Engie eu vendi para caramba. Raia Drogasil, Porto, Porto eu zerei. Porto estou zerado, não sou mais acionista da Porto. Poxa vida, não vejo a hora de voltar. Veremos se vai cair. Ciladas e oportunidades, eu utilizei a plataforma do Scanner no vídeo de hoje.
+
+
+                        56:35
+                         Estou utilizando a plataforma do Scanner, pessoal, para filtrar utilizando o Descontex, que é um indicador proprietário do Edu, lá do Scanner da Bolsa. Vamos lá, o Descontex e também na no âmbito de 36 meses. Quem temos aqui no Descontex? Temos HBRE3, Vitia, Elbor, Soja 3, Plano e Plano, Ferbasa, São Martinho, Grupo SBF, Centauro, né, Home, Local Web, Vivara e Schuls.
+
+
+                        57:03
+                         Essa é a carteira aqui das small caps que estão descontadas segundo o Descontex em um contexto, pessoal, amplo, tá? 36 meses. Então aqui para traders é position trade, é para segurar um a três anos. E para os traders aí, de repente, pular para análise técnica e ver se tem algum gatilho aqui. Eu estou na Fesa. pessoal todo aí, a Fesa foi a minha escolhida.
+
+
+                        57:26
+                         Da minha lista, pessoal, a minha lista agora eu vou ter o o filtro sendo o filtro Pouco mais de curto prazo. E aí quem são aqui a três, quatro, cinco, seis, sete, oito, nove, 10? Vou pegar aqui até o até o Mercado Livre, vai. Pronto. Então vamos lá. Descontados aqui Vulca, BR Partners, Soja, Cogna, Marcopolo, M.
+
+
+                        57:49
+                         Dias Branco, Bife, Wiz, Três Tentos, Direcional, Kepler, Fesa, Banco do Brasil, Lojas Renner e Mercado Livre Fashion os maiores descontos segundo a minha lista, né? O meu fator lucro por ação e dividendos Brasil. Não tem nenhuma gringa, apesar de BDRs, que é o caso da MELI34. Sigo pro pro dólar, pessoal. E realmente o dólar eu não sou um trader, nunca fui um trader, mas eu diria, o dólar respeitou muito bem com o efeito bem verdade, as resistências e o alvo.
+
+
+                        58:19
+                         Então o dólar para mim já atingiu o alvo. Não acho que ele vai romper R$ mais para esse ano. Ano que vem é outra história. Ah, enfim, o dólar ele perdeu o protagonismo. Todo o protagonismo que ele tinha pós segundo turno e eu falei pré e pós segundo turno, eu falei, pessoal, o cara que mais está perigoso se Flávio ganhar e bolsa subir, não aposte contra o dólar.
+
+
+                        58:39
+                         O dólar pode subir junto. Se Lula ganhar, bolsa para baixo e dólar para cima. Eu não tenho Eu não aposto a favor, mas eu ficaria de fora. Por quê? Tinha, na minha opinião, o DXY subindo e a gente com a expectativa do Flávio ser eleito, o mercado, né, com a expectativa do Flávio ser eleito, bingo, o dólar estava caindo mais do que estava em movimento contrário ao DXY.
+
+
+                        58:58
+                        O efeito Lula 4 fez com que o dólar não só recuperasse, tá, a simetria frente ao DXY, como fosse para cima, né, subisse muito mais do que o DXY, muito mais do que o dólar Chile, o dólar Colômbia e o dólar Emergentes. Fechou essa simetria agora, pessoal. Cutucou os R$6. E esse 5,50 aos 5,40, 5,50 aos 5,20, 5,50 aos 5, 30, pessoal. Acabou aí.
+
+
+                        59:21
+                        Então se eu fosse operador de dólar, a minha aposta seria morreu a direção, a tendência. Eu vendo resistência e vendo suporte. Suporte primeiro turno, resistência Aí você deve ter um range ali e você vende resistência, compra suporte. Eu acho que não vai ter tendência o o dólar mais, certo? Então eu acho que ele perde protagonismo.
+
+
+                        59:41
+                         Quem ganha protagonismo será domésticas e juros, pré-fixado e doméstico. Se você acha que já em dezembro, não é meu cenário base, vai perder essa lua de mel  pessoal, ou o externo vai ser caótico o suficiente para fazer a gente voltar aos 140 no no Bova 11, ah, não vai ser o dólar que vai decolar na sua cara.
+
+
+                        1:00:02
+                         Eu acho que talvez também não os juros, tá? Talvez o único risco do externo seja bolsa. Tanto câmbio quanto expectativas de juros e inflação, elas fiquem intáticas. Eh, eh, elas ficam intactas. E aí quem quer o risco? Então bolsa, equities. Porque o mundo, por ventura, com o Fed subindo os juros em dezembro, pode falar ah, eu vou querer comprar renda fixa aqui.
+
+
+                        1:00:24
+                         Então vou vender um pouco dos emergentes que tá subindo no ano, etc, etc, etc. Então qual que é a simetria de risco na minha opinião pro dezembro, pessoal? Não é câmbio, não é juros, não é inflação, é bolsa, só, tá? Então se bolsa pela narrativa na semana que vem decolar muito, eu acho que a gente para o fim do ano vai ter na bolsa a maior volatilidade.
+
+
+                        1:00:46
+                         Não vai ser no seu pré-fixado, na sua marcação, tão pouco no seu híbrido NTNB e tão pouco também o dólar que você já ganhou muito dinheiro com o Dol X11 foi papo, né? De duas, três semanas do pós Lula eleito, acabou. Eu acho que ali não tá mais, tá? Eu acho que você não tem a simetria ali, beleza? Bom, com a falta de protagonismo do dólar, o que é terrível falar isso porque ele é péssimo, né? Os analistas se ferram bastante ao falar de dólar e economistas e qualquer pessoa viva, né? Pois bem, não sei se vai envelhecer mal essa essa minha
+
+
+                        1:01:16
+                        aqui, né? Para a agenda de dividendos, o que que nós temos para semana que vem, pessoal? Opa, temos sim. Cemig, Copel, belo dividendo da Copel, mais de 1% e a Cemig 3.5%. Deixa eu ver. Pessoal, tem bastante, hein? Vamos lá. Maior yield da semana que vem é a Smart Fit, data corte dia 1 de dezembro, pagamento dia 14 de janeiro, 73 centavos, hein? Não sei se eu vou ter tempo para gravar, mas pô, eu não tava sabendo desse dividendo da Smart Fit.
+
+
+                        1:01:42
+                         Então Smart Fit, belo dividendo. Cemig logo na sequência, empate técnico, 3.5 de yield, 19 centavos, data corte dia 30, pagamento dia 1. A Copel, data corte 30, pagamento dia 1 de janeiro e o yield só em dezembro, dando que Não, o outro é dezembro desse ano. Então a Copel vai pagar esse ano aqui 13 em janeiro. Nossa, aqui acho que tá a definir, tá bom, pessoal? Tá.
+
+
+                        1:02:02
+                         Então esse ano vai ser 13 e aí 10 centavos da Copel vai ser só quando o presidida decidir. Se somados aí, a gente tem 1.5 de yield aproximadamente, tá legal. Itaúsa tem um dividendinho e aí depois só dividendinho, pessoal. Nada de empolgante para nós, certo? Então a agenda de dividendos legal. Fazendo um um fechamento para vocês aqui, pessoal.
+
+
+                        1:02:23
+                        Eu tentei ser no vídeo de hoje, devido a bolsa subido e e achar, tá enviesado, né? Porque estou comprado em bolsa. Tá enviesado não só por estar não só por estar comprado em bolsa, mas também porque eu achava que ia acontecer, né? No evento de opções, eu falei sobre esse esse lance de mediocre e e insano.
+
+
+                        1:02:43
+                         E eu comentei, ó, o Lula vai aparecer abraçado com algum tucano se o dólar se mantiver eh próximo ou ou passar R$ 6, etc. Não foi um tucano, pelo menos não sei se o Tarcísio é um é um ex tucano, mas foi um presentaço aí para a Faria Lima, principalmente para a parte bancária a da da da Faria Lima ali, a Febraban dá a vida, né? Então isso aconteceu.
+
+
+                        1:03:05
+                         Eu acho que essa essa essa narrativa tende a se estender por mais uma semana. E aí se acontecer isso, pessoal, lá para terça, quarta ou quinta, não sei, começa a monitorar o fluxo estrangeiro a partir de quinta com o market breath. Eu dei para vocês hoje o a sazonalidade. Então temos mais 16 % para subir na sazonalidade.
+
+
+                        1:03:23
+                         O Tem uma boa porcentagem de empresas para subir em cima da da média 200 e o fluxo estrangeiro precisa vir. Se só do Piniquim ah aportar a semana que vem, pessoal, prepare-se a sua compra de Prepare a sua venda de call. Só para call já está acontecendo, né? Mas a compra de eu acho que ainda não, mas ela pode acontecer semana que vem.
+
+
+                        1:03:40
+                         E você não precisa estar pessimista para fazer isso. Você pode simplesmente taticamente fazer uma parte do seu da sua do seu capital, tá? Porque quando está sol subindo é que você quer comprar  quer comprar o seu guarda-chuva. Bacana, pessoal? Então eu acho que a simetria do dólar, o risco do dólar, ele passa para a bolsa.
+
+
+                        1:03:59
+                         Eu não vejo um super uma super volatilidade nas curvas, eu não preço eu não vejo uma super volatilidade no câmbio e na inflação para esse fim de ano. Ano que vem sim. Alimentos, segura a tocha aí, tá? Eh, mas eu vejo uma volatilidade para a bolsa, tá? A bolsa pode ser ali os últimos comprador os últimos compradores podem ser agora, um retorno aos 200 pontos, aos 180, aos 190.
+
+
+                        1:04:20
+                         E aí se você põe dinheiro novo com um peso muito grande, lá em março, que é um mês chato, é um mês sazonalmente bacana para você vender volatilidade vender resistência, vender call, né? talvez seja o pico do mercado. Talvez seja o 2015 ou 2014 ali, você tenha um ano inteiro de queda. Então como a visibilidade para o mercado de renda variável, pessoal, ela está bem tísica, como diz minha mãe, está muito bom renda fixa do Piniquim e renda fixa global.
+
+
+                        1:04:48
+                        Peso importa muito mais do que o que qual classe você está comprando, qual é o peso. Nada melhor do que uma narrativa ajudando uma das classes que estava apanhando, ajudar essa classe para a gente, de maneira pragmática, falar, pô, é 20 % de renda fixa agora, é 30 ou é 10? Renda variável Brasil, quanto? Renda variável gringa, quanto? Está bacana.
+
+
+                        1:05:10
+                        Eh, dezembro está dando já essa oportunidade de melhorar os pesos, enquadrar os pesos para 2027. Pessoa física não é tubarão. Então a gente essa essa essa vantagem de conseguir com dinheiro novo, ou se você é trader, não é muito recomendável, né, se acertar os pesos com vendas, mas sim com o dinheiro novo é mais recomendável.
+
+
+                        1:05:32
+                        Você falar, pô, vai mais para cá, vai mais vai menos para cá, devido a um cenário que você tem para 2027. Tanto na gringa quanto domesticamente, quem tem poupança, pessoal, é Disneylândia. Tá tudo bom, tem muita coisa boa. Tem eu vi um um bônus da Ford semana passada pagando 10% pré-fixado pelos próximos 10 anos.
+
+
+                        1:05:55
+                         Meu Deus, a não ser que a Ford quebre, você vai ganhar dólar mais 10% num bônus da Ford. Meu Deus, quando que aconteceu isso? Não, pelo menos eu tenho pouca experiência na bolsa, né, mas eu não vi, não acompanhava também tanto, mas nunca vi pingar aqui no Trading View mesmo um bônus da Ford pagando 10 pré, dólar mais 10.
+
+
+                        1:06:15
+                         Tá bacana, né? Enfim, pessoal, fecho aqui. Dale Palmeiras, dale palestra. Tomara que nos comentários vocês não me zoem, mas se zoar também tá tudo certo. Não deu certo, né, o Palmeiras não levou dessa vez, mas vou estar eu. Tá chovendo hoje, eu ia para São Paulo, provavelmente vou ficar em Jundiaí mesmo. Aí, meu velho, vamos tomar uma para assistir o Verdão.
+
+
+                        1:06:34
+                         Um abraço, pessoal, até o próximo conteúdo. Tchau, tchau.
 
 
                                             Resuma qualquer vídeo instantaneamente
@@ -1338,8 +1734,8 @@ Tubetranscript.com
 
             // Geo-limit config
             const GEO_LIMIT = {
-                isLimitedCountry: false,
-                country: "GB",
+                isLimitedCountry: true,
+                country: "US",
                 maxFreeViews: 1,
                 visibleGroups: 2
             };
@@ -1446,7 +1842,7 @@ Tubetranscript.com
             }
 
             $(document).ready(function () {
-                const videoId = "wMR8kV2oFuQ";
+                const videoId = "cyOT5eIacvE";
                 const fileVideoId = "";
                 const translateLang = "";
 
@@ -1603,7 +1999,7 @@ Tubetranscript.com
                     throw new Error('Unsupported format. Use "srt" or "vtt" or "txt"');
                 }
 
-                downloadTextFile(content, `wMR8kV2oFuQ.${ext}`);
+                downloadTextFile(content, `cyOT5eIacvE.${ext}`);
             }
 
             // Helper functions for formatting and grouping transcript
@@ -1617,7 +2013,7 @@ Tubetranscript.com
 
             function extractTranscriptFromHTML(withTimecodes){
                 let contentBody = "";
-                const videoId = "wMR8kV2oFuQ"
+                const videoId = "cyOT5eIacvE"
                 const url = `https://www.youtube.com/watch?v=${videoId}`;
                 // contentBody += `${document.title}\n`;
                 contentBody += `${url}\n\n`;
@@ -1664,7 +2060,7 @@ Tubetranscript.com
             }
 
             function downloadSummary() {
-                downloadTextFile(extractSummaryFromHTML(), 'wMR8kV2oFuQ_summary.txt');
+                downloadTextFile(extractSummaryFromHTML(), 'cyOT5eIacvE_summary.txt');
             }
 
             async function copyTextToClipboard(text) {
@@ -2227,7 +2623,7 @@ Tubetranscript.com
 
             // Retry summary
             function retrySummary() {
-                const videoId = "wMR8kV2oFuQ";
+                const videoId = "cyOT5eIacvE";
                 summaryLoaded = false;
                 fetchAndRenderSummary(videoId);
             }
@@ -2238,7 +2634,7 @@ Tubetranscript.com
                 summaryLoaded = true;
                 // Hide promo on desktop when loading starts
                 $('#summary-promo').hide();
-                const videoId = "wMR8kV2oFuQ";
+                const videoId = "cyOT5eIacvE";
                 fetchAndRenderSummary(videoId);
             });
 
@@ -2283,7 +2679,7 @@ Tubetranscript.com
             function startProTranscription() {
                 if (proTranscriptionStarted) return;
                 proTranscriptionStarted = true;
-                const videoId = "wMR8kV2oFuQ";
+                const videoId = "cyOT5eIacvE";
                 fetchProTranscription(videoId);
                 gtag('event', 'pro_transcription_start');
             }
@@ -2417,7 +2813,7 @@ Tubetranscript.com
 
             // Retry Pro Transcription
             function retryProTranscription() {
-                const videoId = "wMR8kV2oFuQ";
+                const videoId = "cyOT5eIacvE";
                 proTranscriptionStarted = false;
                 startProTranscription();
             }
@@ -2431,7 +2827,7 @@ Tubetranscript.com
                 }
 
                 let contentBody = "";
-                const videoId = "wMR8kV2oFuQ";
+                const videoId = "cyOT5eIacvE";
                 const url = `https://www.youtube.com/watch?v=${videoId}`;
                 contentBody += `${url}\n\n`;
                 contentBody += `Transcript:\n`;
@@ -2478,7 +2874,7 @@ Tubetranscript.com
                         content += `${index + 1}\n${start} --> ${end}\n${sub.t}\n\n`;
                     });
                 } else if (ext === 'txt') {
-                    const videoId = "wMR8kV2oFuQ";
+                    const videoId = "cyOT5eIacvE";
                     const url = `https://www.youtube.com/watch?v=${videoId}`;
                     content += `${url}\n\nTranscript:\n`;
                     savedProTranscription.forEach((sub) => {
@@ -2488,7 +2884,7 @@ Tubetranscript.com
                     return;
                 }
 
-                downloadTextFile(content, `wMR8kV2oFuQ_pro.${ext}`);
+                downloadTextFile(content, `cyOT5eIacvE_pro.${ext}`);
             }
 
             // Switch to Pro Transcription tab and start generation

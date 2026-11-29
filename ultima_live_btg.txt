@@ -1,8 +1,8 @@
-VIDEO_ID: AU8GmLgFWVE
-URL: https://www.youtube.com/watch?v=AU8GmLgFWVE
-FETCHED_AT: 2026-11-27T14:49:43-03:00
+VIDEO_ID: 6yQVCRrzUj8
+URL: https://www.youtube.com/watch?v=6yQVCRrzUj8
+FETCHED_AT: 2026-11-29T17:06:43-03:00
 SOURCE: TubeTranscript
-TRANSCRIPT_LENGTH: 177095
+TRANSCRIPT_LENGTH: 161314
 
 Tubetranscript.com
 
@@ -385,948 +385,776 @@ Tubetranscript.com
                                         a2a_config.prioritize = [ 'x', 'whatsapp', 'facebook', 'telegram', 'email', 'google_gmail', 'reddit' ];
 
 
-                        00:04
-                        Fala pessoal, muito bom dia a todos vocês. Espero que todos vocês estejam bem. Hoje é dia 25 de novembro de 2026, o ano basicamente já está acabando, tá, senhoras e senhores? e e que tenhamos uma excelente sessão no dia de hoje. Ã, deixa eu puxar aqui para vocês, principalmente os mercados, como estão os mercados rapidamente.
-
-
-                        00:28
-                         Então, a gente tem aqui o nosso querido DXY trabalhando com 0,18 de alta. Tivemos aqui os futuros de Nova York trabalhando bem no negativo, né, depois do otim, isso aqui é gráfico diário, depois do otimismo do dia de ontem, né? Eh, ontem, um pedacinho de ontem e mais especificamente anteontem, a gente viu a recuperação inclusive de NASAC, ã, de SNP e hoje a gente não tá vendo nada muito bonito, tá, pessoal? Para mim, tá, põe casaco, tira casaco em relação à inteligência artificial.
-
-
-                        01:02
-                         Por um momento todo mundo eufórico, com toda a parte do guer envolvendo inteligência artificial e de repente povo, os investidores, né, os bancos, asetes ficam literalmente com um pé atrás. Então isso tá me chamando bastante atenção, porque cada notícia que envolve a de fato, né, tá mexendo muito, principalmente com o índice NASG, tá pessoal, nesse momento tá caindo quase 3%, 2.8%.
-
-
-                        01:31
-                        Isso contaminou também um pedaço da Europa. Por mais que a Europa não tenha eh e há na verdade não tenha muitas empresas ligadas à inteligência artificial, tá ligado mais a consumo e também a luxo, ela também puxa, tá? Só França que tá subindo, o restante de toda a matriz está negativa. Assia Pacífico, o índice COSP que subiu ontem 6.
-
-
-                        01:55
-                        3% hoje tá nessa sessão passada tá caindo aqui. Caiu, fechou, né? na verdade, com 6% também de baixa, tá, galera? Então, eh, os rumores envolvendo ya, eles ainda um pairam sobre o mercado, tá bom? Então, dito isso para vocês, meus queridos e queridas, né, são 8:59, dx trabalha aqui a 0,17 de alta, 104 pontos.
-
-
-                        02:21
-                         A gente tá puxando aqui o régociado na C65982, tá? E minério de ferro, senhoras e senhores, caiu pouco. Ponto 15. A única notícia que me chamou mais atenção foi essa, tá? Em relação ali às forças lideradas pela Arábia Saudita estão combatendo os rti ali no IM. Tá bom? Nada de muito relevante. Hoje teremos calendário, tá? Hoje teremos calendário.
-
-
-                        02:45
-                        Hoje teremos ali eh pedindo CS pro seguro desemprego. Deixa eu só puxar aqui aqui pedindo C seguro desemprego. Núcleo de preços via PCE, que era a preferida do PO, tá? esse indicador. Então, vamos ver como que o mercado se porta ao longo do dia de hoje, tá? Espero que todos vocês estejam bem. O muito bom dia pro Danilo, pro Nerd Cripto, pro Carlos, pra Salete, pro Aruan Aruan.
-
-
-                        03:12
-                         Muito bom dia aqui também pro Bruno Daciano, Leila Garcia, Luan, Juan, Thiago Kevin. Bom dia para vocês. Vamos que vamos que a gente tem muita coisa aqui pra gente trocar ideia, tá? Então, basicamente o dólar, senhoras e senhores, que fechou, né? O dólar fechou aqui basicamente acima ainda, né, de R$,90. Hoje ele está abrindo aqui próximo de 5952.
-
-
-                        03:37
-                         Um ponto bem importante, o índice tá abrindo para baixo. Quero ver como é que vai abrir aqui a matriz no dos nossos queridos juros, tá? Nossos juros DI, tá bom? Então, quero ver como que isso vai se portar. Eh, mercado soltou esses lotes aqui da abertura. Pelo jeito alguém vai querer brigar com esses rapazes, tá? Nessa região.
-
-
-                        04:00
-                        Então, vamos que vamos. Ó, mercado abre, já dá uma pancada para cima. 68 o negócio de uma maneira rápida, tá? XP fornecendo. Mercado já vai no 70. Mercado já vai 57 com 70, meu amigo. 75 negócio. Olha isso. Mercado sem liquidez, tá? Mercadinho sem liquidez. Genial. Fazendo um lot logo na abertura. Mercado com 1% de alta, tá, pessoal? Com 1% de alta, entrando um pouco mais de venda.
-
-
-                        04:32
-                         Vamos ver como que esse mercado vai respeitar, se vai respeitar a abertura. Juros explodindo, tá? Juros explodindo. Se esse mercado não perder abertura com força, né, eu quero trabalhar aqui, né, trabalhando na ponta compradora, tá bom? Então, vamos ver, ó. Não perdeu a abertura. Comprando aqui a 59, stop a 54, 53. Vai, vê se ele não vai perder essa abertura.
-
-
-                        04:55
-                         Pequenininho, tá? Lembrando, tudo que eu faço aqui não remete como call, tá? É estritamente educacional, tá pessoal? Vamos ver muita venda entrando. Absorção próximo à região da abertura, juros. Acelerando bem, tá? Juros acelerando bem. Vamos fazer uma parcialzinha aqui, né? Parcialzinha. Já tiramos aqui o risco da operação. O stop aqui basicamente no 55.
-
-
-                        05:18
-                        [roncando] E a gente tem que ver se ele não vai perder essa abertura, tá pessoal? Essa aberturinha aqui, ele não pode perder ela não. Tá bom? Dito isso para vocês meus queridos e queridas, o nosso índice não abriu ainda, 0,5% de baixa. Os juros estão explodindo, tá? Recuou um pouquinho, por entretanto, já explodiram aqui no movimento curto da abertura.
-
-
-                        05:41
-                         Ah, explodiu não, só movimento. 0,26 ou faca 37, 0,28 faca 35. Para mim, o mercado não pode perder essa abertura, tá, pessoal? Essa abertura aqui para mim é onde de fato, né, ele tem que respeitar. Por quê? Abriu e o mercado já foi lá em cima no 79 e os caras trouxeram ele de novo próximo da abertura. Então, abertura região de suporte, tá? Perdeu aqui, acabou, não dá para tocar nada na compra e aí esperar a próxima oportunidade.
-
-
-                        06:10
-                         Bom dia, meu parceiro Mauro Gomes. Como tá? Tudo tranquilo? Fala comigo. Tudo certo? Índice, pessoal, no leilão ainda, pelo jeito vai ter um leilão grande no índice, tá? Eu não tô com super dom aqui do índice. Abriu o índice a 10, nesse momento, 164 750. Vamos ver aqui. Curva de juros vindo para baixo, fechando aqui um pouco a curva.
-
-
-                        06:35
-                         Mercado perder abertura, para mim não tem compra de dólar, tá? Mercado perder essa abertura do do 58 aqui, essa regiãozinha aqui de mínima, é stop game e procurar fazer outra coisa. Os juros viraram para baixo, viraram bem agora nesse momento. Virou bem, tá? Virou muito bem aqui os juros, então eu não ficaria comprado abaixo dessa abertura, tá bom? Ó lá, ó.
-
-
-                        06:59
-                        vai me tirar por um tick não me tirou, não me tirou aqui na operação. O stop gain agora sim tirou, tá pessoal? Então abaixo da abertura, esse ponto aqui, ó, 57 aqui, ó, eu quero colocar para vocês o seguinte, quero colocar uma bipolaridade nessa região, tá? Aqui e aqui. Então, tem uma bipolaridade aqui nessa região da abertura.
-
-
-                        07:23
-                         Só fico animado em trabalhar na compra do dólar se os juros virarem para cima, tá, pessoal? Porque ontem falamos sobre isso, né? A gente falou sobre isso no dia de ontem, que essa essa correlação está muito mais forte, inclusive nesses últimos dias. E basicamente é isso, tá? Só se os juros reagirem para mim tá montando aqui uma pequena posição de compra.
-
-
-                        07:54
-                         E vocês, como é que vocês estão? Que que vocês estão fazendo? Fala comigo, Mauro. 63 negócio. Juros ainda quietinho, calmos pra curva. Hum. Deixa eu ver como é que tá o nosso querido índice. Tranquilo, tranquilo. Bem tranquilo o nosso querido índice. Tá juros virando de novo para cima. Aqui fica ruim se levar aqui a 65 o mercado. Isso que eu ia falar.
-
-
-                        08:33
-                         Mercado é 65 pode voltar 61, 62. Vamos lá, meus amigos. Deixa ele trabalhar, tá? Btg vem forçando. Mercado pode de fato querer consumir esses lotes do BTG. Ó lá, ó. 6560 rápido. BTG calça lote. Vou levar aqui um A60, outro a 57 e o stop curto aqui próximo da abertura levar 13, tá? Então aqui é mais um, tá? E aqui a gente tenta fazer pelo menos uma parcial nessa casa do 65.
-
-
-                        09:11
-                        Perdeu aqui a região de abertura, não tem como. BTG e XP forçando bem, tá pessoal? Aqui nessa região de fundo de uma parcial curta, a gente vai novamente pegar, tá? Os juros não estão ajudando, os juros estão um pouquinho para baixo nesse momento, tá? 57. Vou tentar levar mais um. Vamos ver se ele vai pelo menos no 64, 65 para dar uma pequena parcial.
-
-
-                        10:06
-                        Vamos ver. Só tem um lote do BTG 700 minis aqui no 62,6. Ninguém tá beliscando por enquanto. Vamos ver a compra um escondido no 60. Quem é? Itaú, Itaú levou escondido aqui no 60, ó. 55 eu tô fora, tá, pessoal? 55 aqui, ó. Me tirou, pessoal. Então, comprei três contratos. Top curto. Abaixo da abertura, eu tenho que sair, tá? Vamos ver se não vai pegar ficar nessa gangorra.
-
-
-                        10:57
-                        Beleza, índice tranquilo, nada de muita coisa relevante. O juros que tá pesando mais agora, tá? Mas ainda assim eu quero ver como que o mercado vai se portar perante a abertura, tá, pessoal? Para mim o divisor de águas nesse primeiro momento de mercado vai ser de fato eh o a nossa abertura.
-
-
-                        11:19
-                         Agora eu estava comprado essa última operação, nerd, comprei e stopei. Tá, ainda tô olhando para esse mercado no 57 com bons olhos, tá pessoal? Mercado tá defendendo bem, por mais que esteja, né? O Mauro fala pré-feriado, com certeza. Inclusive amanhã, meu amigo, não quero fazer nada nessa região. VTG Goldm XP vendendo. Deixa eu só zerar esse sujeito pra gente entender como que o mercado vai se portar nessas regiões.
-
-
-                        12:05
-                        Beleza? ainda juros para mim mais pesados, mais negativos nesse momento de mercado. Mas tudo que eu vou fazer aqui, eu tenho que usar como base o 57, pessoal. Beleza. Nada por enquanto. Deixa eu ver isso daqui. Pronto. Nada, time. Por enquanto nada.
-
-
-                        13:11
-                        Por enquanto o Juca tá olhando só pros nossos queridos juros. Teremos notícias daqui a pouquinho. 9:47. Eh, 947, ele trabalha agora nesse momento. Beleza. Aqui nesse tipo de mercado, pessoal, mais uma vez eu tô olhando muito juros e o fluxo, tá? Só que nesse momento os juros estão caindo a conta gota bem devagarinho, não tá aquele movimento forte, entendeu? O vídeo es variado fala: "Estou a fim de comprar o índice, mas como ele já perdeu a mínima de ontem, vou ficar de olho por enquanto. Pela estrutura está sendo
+                        13:14
+                        Fala pessoal, bom dia. Bom dia. Bom dia. Tudo certo? Tudo em ordem? Galerinha, me confirmem aqui se vocês estão conseguindo me ouvir, se vocês estão conseguindo me ver, por favor. Boa. Fala Bruninho, fala Éber, fala Aruan, fala Danilão, fala vídeos variados, como que vocês estão? Bom dia, bom dia, bom dia, galerinha.
 
 
                         14:08
-                        negociado em região de demanda. Compra boa por enquanto. Tranquilo aqui também. Beleza. Nada aqui pro nosso querido faca 357. Deixa eu puxar isso para cá. Perfeito. Tá o XP forçando. Deixa eu ver o nosso querido índice. Um XP recolhe um pouco.
+                         Vai entrando, vai pegando seu lugar. Fala, Ramildo Fonseca, como que você tá, meu amigo? Pessoal vai se ajeitando. Juros aqui derretendo, hein? Pô, galera, vou falar um negócio. Enquanto esse dólar aqui, ó, estiver abaixo da nossa, dessa máxima aqui, eu particularmente vou ser um cara mais vendedor, tá? Ô galera, meu meu áudio aqui não tava
 
 
-                        15:35
-                        Santander Força. forçou 44, 43 e não conseguiu. Sim, tem PCE, tem seguro desemprego. Acho que vai ser os dados que vão movimentar de fato o mercado hoje, tá? Santander Force aqui no fundo. Vamos ver o que que o meu amigo do Santander está fazendo. Nada por enquanto. A Vera pergunta: "Qual que é o número do WhatsApp do suporte do BTG?" Rapaz, agora não tenho em mãos, tá? Mas por favor entra no atendimento, é
+                        15:23
+                        bom não. E vocês estavam falando que tava bom, pô. Cadê aí, galera? Vocês tava, eu tava com o áudio todo oco. Agora sim. Tá bom, pô. Que isso, hein? Não pode, não pode rolar isso não, hein, galera. Tá bom, mas agora melhorou o outro. Parecia que eu tava dentro do banheiro, cara.
 
 
-                        16:40
-                        bem rápido, tá? No atendimento do BTG. Depois eu vou deixar esse número aqui e salvo, tá, Vera? A partir de amanhã eu já coloco ele aqui no na minha no Streamyard. Beleza, muita gente boa vendendo. Para mim isso aqui pode dar um pequeno trade de exaustão, tá? Vamos ver se esses caras vão trazer esse mercado com mais força daqui para baixo.
+                        15:56
+                         Que isso, galera? Seguinte, vamos esperar esse mercado aqui tomar tomar tomar tomar suas direções, porque não é por nada não. Mercado abrindo super positivo aqui, ó. Mas eu não sei não, tá? Acredito que ele possa até dar um retorno aqui antes da gente ver uma continuidade do movimento, tá bom? De qualquer forma, eu vou esperar um pouco aqui o mercado mostrar suas caras para depois a gente tradar, tá? A gente sabe muito bem que essa euforia logo da abertura ela tende a ser um pouco mais conturbada, né? Então, então é bom a gente tomar um pouco de cuidado também aqui. Não é só
 
 
-                        17:09
-                        XP forçando. Beleza. BTG forçando também. Levaram do BTG, galera. Compra no dólar aqui, tá? Comprar aqui 37, dois contratinhos. Se não andar, stopar no 32. Vamos ver se ele acelera. Comprar mais um. Vai ficar com três parciais curtas. Tem muita gente que tá comprando essa tá vendendo essa região e não tá passando por enquanto.
+                        16:36
+                        porque todo mundo tá eufórico que o mercado vai continuar de fato eufórico. É realmente fazer a leitura de acordo, é fazer a leitura de acordo com a movimentação no mercado, tá? Enquanto isso, eu vejo um dólar um pouco mais arrefecido, juros ganhando bastante força para baixo. Vamos ver. F 3737. Tá aqui, ó, na tela, ó.
 
 
-                        17:44
-                         Deixa eu ver que que esses caras vão fazer aqui. Beleza. Necton defende essa região. [roncando] É, tá abrindo no curto. Deixa eu só puxar isso para cá. As facas está fechando a [roncando] ó. Inclusive para mim aqui não fica tão bom. Por mais que tenha tido absorção aqui, não fica tão bom, tá? Ó, vamos lá. Me tirou no 32, galera.
+                        17:15
+                        Tá aqui, ó, com menos 4% por enquanto no leilão. Ainda não abriu, tá bom? Boa. Deixa eu aproveitar aqui já fazer um negócio. Fala, Kira. Bom dia, meu querido. Bem demais. Pô, tava falando com o áudio fechado
 
 
-                        18:20
-                         Compras agora não vou fazer mais não, tá? Eu estou, deixa eu ver abrir meu relatório aqui. Negociação, relatório de performance. Nesse momento eu estou 280 para trás. Vou ficar de olho nisso daqui porque esse mercado tá caindo a conta Goa, tá tendo absorção, mas compras aqui só se tiver uma absorção. Vamos lá, deixa eu desenhar isso para vocês, tá? [roncando] Se tiver um um absorção gigantesca na casa de uns 5 kg aqui, ó, aí sim eu posso comprar.
+                        18:55
+                        aqui. Boa, galera. E aí, tudo certo? Tudo em ordem? Fala, Kira, como que você tá, meu querido? Bem demais. Tá bom. Vamos aguardar um pouquinho aqui esse mercado tomar. Fala aí stopo até o talo. Como assim? Não entendi. Você vai operar com stop longo hoje? É isso? Ô Akira, olha, vou te falar um negócio. Eu acho que no final do dia a gente pode ter até um uma continuidade do
 
 
-                        18:50
-                         Caso contrário, não vou comprar mais, tá, pessoal? Então, esse número que vocês estão vendo aqui, ó, 3, 2, 1000, 1140, 400, só tiver um aqui de 5 kg. 5.000 minis para m fazer alguma coisa e eu poder de fato falar assim, não vou comprar, tá? Então, a caso contrário aqui, eu vou tentar esperar um um respiro dele para tentar vender, tá? Lá em cima eu não fiz isso, então chora agora na Juqueira.
+                        19:58
+                        movimento, mas assim é importante tomar bastante cuidado porque o mercado assim ele adora pegar a galera de saia curta, sabe? Mercado adora pegar ã o mercado adora pegar o pessoal de saia curta achando que o mercado vai continuar o movimento, mas às vezes no final o mercado ele ele realmente reprfica um algo muito fora do do do normal.
 
 
-                        19:25
-                        Beleza? Só com absorção zona gigantesca, uma absorção muito grande, tá? Caso contrário, não. E senão os caras vão ficar tomando meu dinheiro aqui, assim como tomaram ontem. E aqui tudo é preto do branco, tá? Deixa eu fechar aqui. Beleza, tudo certo. Repito, só se houver uma absorção muito grande, tá? Deixa eu tirar isso para cá.
+                        20:25
+                         Dólar cair 2% é meio pesado, tá? Dólar cair do é 2% é muito forte. Então aqui eu acredito que a gente possa ter primeiro um movimento de de um primeiro movimento de falha do movimento do de baixa no dólar e volta a reprficar o movimento mais comprador e depois ele volta a acelerar para baixo, tá? E a mesma coisa no índice.
 
 
-                        20:04
-                        Meu amigo fala: "O Mauro SNP desabando?" Já tava desabando, né? Eu tava desabando bem. Isso aqui é o o WSP food, então ele não conta muito, mas o NASQ tava 2.8, quase 3% também tá muita gente precisando de realizar 037 de alta por enquanto. O Oro falou que tá formando um strike de compra.
+                        20:51
+                         Acredito que esse índice aqui ele vai apresentar um movimento de queda, vai voltar a cair, depois ele sobe de novo, tá? entendeu? Ó lá, que legal. O índice índice já estamos vendidos. Movimento aqui de rompimento da mínima. Dólar é a mesma coisa, hein, pessoal. Vale lembrar que isso aqui é só trocação de lote.
 
 
-                        20:39
-                         O que seria um strike de compra? É os candles nos 5 minutos. Ми explicка. Por enquanto nada. Beleza. 5 minutos são as informações do Kendle. Algoritmo dog trabalhando dois
+                        21:51
+                         Por enquanto a gente não tem o movimento de alta acontecendo nos deis. Ó, a perda desse patamar, abre espaço
 
 
-                        21:47
-                        algoritmozinhos [limpando a garganta] de 50. De 50 em 50. Humum. por enquanto não está na minha estrutura para trabalhar comprando, tá, pessoal? Então eu já eh já estou aqui, fiz algumas compras, não deu certo. Aguardar um pouco mais. Beleza.
+                        23:44
+                        para maior aceleração da queda. Quanto a defesa e a presença de compradores abre margem para um repique e retomada da alta. Boa. Alguém pegou essa venda aqui do índice com a gente, pessoal? Deixa eu só ajustar aqui o texto. Alguém conseguiu pegar aqui, pessoal, esse movimento? Ó lá o dólar fazendo aquele mesmo movimento que a gente comentou.
 
 
-                        23:06
-                        Beleza. Vamos lá, pessoal. Tem que ter calma, né? Quando a gente tá no, eu vocês estão vendo? Eu não tô no flow. Então o que que eu tenho que fazer? Eu tenho que ter um pouco mais de cautela, tenho que olhar com um pouco mais de carinho, tá? Captoma o falou que comprou e tirou ele no zero. É o mercado préferiado também, né, pessoal? Ele fica de fato amanhã, então nem se fala.
-
-
-                        24:01
-                         Amanhã é um dia que esquisito. Hm. Espera um pouquinho. Juros veio um pouco mais forte. Quina do UBS. Mercado brigando aqui. Nada. Espera, espera, espera e espera. Tá. Morgan. Baixar isso aqui.
-
-
-                        25:20
-                        Opa, fluxo mais bonito aqui de venda, tá? Nesse momento, vamos ver o que que esses caras vão aprontar aqui. Beleza, UBS veio. Juros um pouco mais forte e o BSV. BTG Record. Tem dois caras do BTG brigando e brigando bonito, tá? Deixa eu ver como é que tá o nosso
+                        25:19
+                        Nossa, esse dólar defender. Nossa, ó como defendeu esse índice. Nossa, galera, tô vendendo esse dólar e o índice aqui, se pegar nosso 0 a z0 tudo bem, hein? Galerinha, não se esqueçam de deixar o like, hein? Tô vendo que vocês entraram aqui, mas ninguém deixando o like. 130 pessoas por enquanto. É importante vocês darem um like aqui para ajudar a compartilhar a live, hein, pessoal? Galera, esse dólar perdendo a ver o app
 
 
                         26:30
-                        querido índice. Soldo remanescente bem positivo. Duplicar essa janela aqui só para ver um negócio. OK. Beleza, range tá grande aqui no curto prazo. E o BS vendendo bem para você também. Não fala brigando é dois players geralmente é mercado, tá? Ranato. Ranato é o Ranato,
+                        aqui, eu vou vender ele com força, tá? Já abriu? Sim, abriu com 3% de queda. Ô, ô, Thago, 4% de queda, na verdade. Boa. Enquanto isso, pessoal, olhando lá
 
 
-                        27:33
-                        assim como Itaú e e JP também aqui no fundo brigando bem e UBS vendendo. Cara, eu vou tentar forçar esse rompimento, tá pessoal? Vou tentar forçar esse rompimento aqui, tá? Eh, e se eu errar pela terceira vez seguida, eu vou est pedindo música pelo Fantástico e pode não ser o meu dia no dia de hoje.
+                        27:56
+                        fora, olhando lá fora, pessoal, a gente tem aqui petróleo ganhando força na alta, a gente tem, ã, ouro também ganhando força na alta. Lado positivo aqui, VIX, impressionantemente caindo forte, tá? uma queda de 5%, isso tende a atrair investimento exterior. A gente sabe muito bem, galera. Tô descendo o stop game aqui do índice, tá? Não vou deixar esse trade voltar.
 
 
-                        27:55
-                         E tá tudo bem, tá? Mercado para mim não pode passar do 35, tá bom? Vamos ver como que esse mercado se porta nessas regiões, rapaz. Nem no 35 não é. Stop tem que ser mais curto, tem que ser de três pontos. Você não pode passar dessa região aqui, não. Não pode passar dessa região de forma alguma. Vamos lá. Beleza.
+                        28:30
+                        DXY, aparentemente no 0 a zer por enquanto, mas o movimento que tá acontecendo aqui nesse no nosso mercado pessoal agora, ele é 100% ã nacional, tá? não tem nada a ver com o exterior por enquanto. Então é um movimento que ele tende tende a ser mais eh menos acompanhado do cenário externo do que acompanhado, tá? Fala, Júlio.
 
 
-                        28:27
-                         Vou fazer um mé paraa frente aqui. Ah, é aqui mesmo. Não pode passar desse 32, tá? Vamos ver se ele vai vir com um pouco mais de força. Beleza. XP. Tinha que vir um pouquinho mais forte abaixo do 24. Os últimos algoritmos aqui do BTG trabalhando e 21 tem score institucional. Tem que fazer uma parcial aqui, tá? Uma parcial aqui. Se ele ficar para cima do 26, tem que fazer outra, senão aqui a gente pode vir descendo o stop. Stop game 27.
+                        29:07
+                         Saudade de operar com Clarinho. Pô, o Clarinho era bom mesmo, né, velho? Eu gosto bastante dele, gosto bastante do Claro. Gente boa para caramba, cara. Mas fala aí, que que você acha que mudou, hein? Ô, ô, ô, Julião, fala pra gente. Pô, galera, esse índice aqui, esse não é por nada não, mas essa venda aqui do dólar, zero acompanhamento de de di, tá? Isso aqui me deixa um pouco mais cabreiro em relação a essa posição.
 
 
-                        29:23
-                        Vamos ver isso. Abaixo do 24. Vamos ter pessoa física comprando. Vamos pelo menos no 21. O ideal [roncando] é ele vir no 21 rápido agora, tá pessoal? Rápido. Itaú. Forçando. Beleza. 21. Beleza, pelo menos não pedimos música no Fantástico, tá? Vamos ver como é que esse mercado vem. Mas é o seguinte, tava 280 para trás, tô 230, 240 pra frente.
+                        29:45
+                        Fala, Vitão. Fala, Raíça. Bom dia, pessoal. Bom dia. Bom dia. Boa, galera. sair do índice aqui. Posiçãozinha bem me queetref por enquanto. Esse dólar aqui eu só tiro o parcial lá na mínima do dia. E esse índice aqui querendo retomar a força, ele rompendo aqui o patamar da abertura do dia. Boa. Vamos embora.
 
 
-                        30:11
-                         Vou fechar aqui e vou ficar levemente negativo, tá? Colocar isso um pouco no bolso, entendeu? O fluxo dessa região, tentar consertar a casa. Tô levemente em negativo. Acertei essa tava 280 para trás. Fizemos aqui R$ 230, R$ 240. Então, deixa eu entender como que esse mercado vai suportar. Bom dia, meu amigo.
+                        30:21
+                         Quem não arrisca não ver Deus. Galera, quem conseguiu vender o dólar aqui, pode colocar stop game no preço, tá? O stop loss. Não, a gente não pode deixar essa operação voltar, tá? mercado aqui ele testou a zona de maior acúmulo do dia. E o que é importante aqui lembrar vocês, pessoal, que essa operação aqui do dólar, ela não foi acompanhada dos juros, tá? Então, acaba que fica fica uma posição pouco sem sem grandes grandes movimentos na alta, tá? É, desculpa, sem grandes movar da acima da sua da nossa vap do dia, tá? Se ele voltar a ganhar para cima,
 
 
-                        30:37
-                         Dormi comprado nesse dólar com 80 lotes. [roncando] Ah, mas tá bom. Deu, deu bom, né? Realizou lá em cima, né, meu lindo? Fala comigo, gigante. Danilão. Beleza. Meu amigo Danilo zerou na abertura. Perfeito, meu amigo Danilo Ramos Duarte dormiu comprado. É isso. Parabéns, meu amigo. Para quem não sabe, esse rapaz aqui, ó, o trader de 1 milhão 2025, foi o campeão da Copa BTG Trader, meu amigo Danilo, que eu tive o prazer de conhecer lá no
+                        31:17
+                        paciência. É, mercadinho aqui não tá querendo levar mais esse dólar para baixo, hein, pessoal. Para para é exatamente para baixo. Fala, Beto Sniper, como que você tá, meu querido? Não, se esse dólar foi só estopar a gente ali em cima e voltar, vai ser uma brincadeira com a nossa cara, tá? Nossa, brincadeira esse dólar, hein?
 
 
-                        31:41
-                        BTG Pactual, tá? Eh, excelente trader e continua ganhando grana. Parabéns. Não é aquele cara que ganhou o o o prêmio do do 1 milhão e foi colocar o dinheiro todo na renda fixa. É isso aí. É do risco, homem. Tá parabéns. É isso, Brunão. Bom dia. Bom dia para Donilo Santana. Então aqui consertamos aqui um pouco a casa, tá pessoal? Alexandre, Bruno, Taciano, João Paulo, Leila, Luan, Murilão, Juan, Thiago Kev, bom dia.
+                        32:33
+                        Ai, ai. Bom, vamos lá, pessoal. Vou tentar levar essa posição aqui até a mínima e vou até tirar o stop dela. Só eu só rom só tiro, só saio dessa posição se ela voltar a romper a máxima, tá? Pois é, Kira tá bem traiçoeiro essa esses movimentos que ele tem feito aqui de de pavio tá me tirando tudo, cara. Complicado.
 
 
-                        32:19
-                         Tava para trás, continua para trás, mas porém um pouco menos negativo. Então, pessoal, uma coisa também que a gente, né, essa semana não tá sendo uma semana tão boa para mim, não. Tá sendo bem sincero aqui. Ô, Márcio, muito bom dia, meu amigo. Márcio Moreira. Não está sendo uma semana tão boa para mim, tá? Pelo menos no dólar, né? Em outros ativos.
+                        33:05
+                         Tava vendido ali no 35, ele foi e me tirou com sete pontinhos e voltou a cair, cara. Impressionante. E eu não tenho problema de vender de novo, tá? Juros querendo ajudar aqui. Movimento
 
 
-                        32:42
-                        tem sido melhores, tá? Ã, Juquira, no dia de amanhã seria uma boa estratégia para não operar? Sim, seria não uma boa estratégia não operar, porém tem um agravante, né, que a gente tá falando do Brasil e o Brasil ultimamente ele tá [suspirando] tendo mais vol do que o restante do mundo, tá? Mas sendo bem sincero com vocês, não.
+                        34:48
+                        vendedor. Deixa eu jáar aqui o negócio. Bora. Tô alongando aqui essa operação, hein, pessoal. Juros querendo acelerar o movimento de baixo. bem importante aqui pra gente. Boa, galera. Para quem conseguiu pegar o
 
 
-                        33:09
-                        Ah, quero operar. opera pequeno esses dias de de feriado nos Estados Unidos é ruim. Ah, mas os futuros funcionam. Tudo bem, tudo bem que os futuros funcionam, mas o que que movimenta os futuros? É o mercado à vista. Então tem toda uma expectativa, obviamente, né, do overnight, do como de como foi a China, eh, de como foi a Ásia, tá? Porém, todavia, entretanto, que movimenta o mercado americanos futuros e índicees, de fato, são sim as ações, tá? E ah, tá negativo.
+                        37:23
+                        índice aqui comigo, pode colocar o stop no zero já, tá? Boa. Eu vou tirar uma parcel nessa VAP, tá? Só pra gente garantir uma parte desse trade. Boa galerinha. Ponto importante aqui,
 
 
-                        33:48
-                         Fez uma paraa frente, tá menos negativo. Perfeito. Espera. O Carlos fala: "Moisés, ontem foi uma mãe para você? Para mim não foi não. Brincadeiras à parte. Deixa eu ver aqui como que estav os últimos. Vamos ver aqui. 36. Tranquilo. Cinco. Tranquilo. Rapaz. Pior que não. Aqui essa noite choveu, Danilão. Essa noite choveu. Choveu até eu assustei.
+                        38:44
+                        tá? parcial feita no índice. Vou tentar, vou tentar levar esse trade lá na máxima do dia, só. Tá? Fala, músico, como que você tá, meu querido? Meta batida já, meu querido. Parabéns, hein? Show de bola. Galera, tô querendo vender mais esse
 
 
-                        34:50
-                        Para mim o clima bom é do Sul, não tem como. Tudo bem que Porto Alegre, por exemplo, Rio Grande do Sul, quando tá frio é muito frio. Quando tá calor é muito calor também, tá? Uma coisa que eu tenho observado, pessoal, aqui é que de fato esse mercado ele tá mudando um pouco. Essas boletas maiores, elas [roncando] são estão sendo diluídas nessas ofertas assim, ó.
+                        40:31
+                        dólar aqui, tá? Ó lá, dólar acelerando o movimento de baixa. Vou tirar uma uma parcial desses lotes a mais que eu coloquei no patamar de 20.50 50 e até ali 10 e 10,50 eu tiro uma boa parte da minha mão, tá? Posso dizer que eu tiro quase um pouco mais da metade da minha mão. Em dentro de 20 pontos, eu tiro metade da minha mão, tá? Beleza.
 
 
-                        35:16
-                         Então, quando tá entrando múltiplos dessa, mercado geralmente briga. Então, aqui, ó, começou no 28. Vou até marcar aqui pra gente entender. Começou aqui no 28, tá? No curto prazo. Então, múltiplas ofertas assim no curto prazo, tá fazendo verão, tá? tá fazendo o preço. Está me chamando bastante atenção, tá? Pelo menos o início do movimento.
+                        41:33
+                         Tem alguém vendido aqui no dólar e comprado no índice comigo? Ô, ô, Ítalo, não, não acredito que seja não, tá? Não concordo com essa sua afirmação no chat, não, tá? Ó lá, dólar, tiramos a primeira parcial. Pode descer o stop game aqui. Boa, Raíça, vamos que vamos, hein? Vou tentar tirar mais lote ali na mínima, tá? Boa tranquilo, cara.
 
 
-                        35:47
-                        São 9:32. Juros tranquilos. Esse ponto aqui me chamou atenção. Esse é 28, tá? Ó, BTG defendendo. Começou a entrar um pouco de dinheiro nessa região do 28. Opa, comprando no 29. Bonito. Comprou bem nos últimos cinco comprou 7.000. Muita gente fechou com ele. Eu vou junto com o BTG aqui, pessoal, ou contra ele.
+                        42:23
+                         Se dentro do seu operacional vai esperar, manda bala. É isso. Ó lá, com 2,5 de baixo a gente Opa. A gente tira mais uma parcial. E aqui é uma parcial grande, tá? Boa. Tirei aqui, tá, pessoal? Então, agora a gente continua. Opa, ó lá. Que beleza, galera. Tiramos aqui praticamente todas as nossos nossas parciais aqui do trade e agora deixa o trade andar, tá bom? Fala aí, o Ital. Ó o que eu tô falando.
 
 
-                        36:29
-                         Deixa eu ver que que eu vou fazer. Ou a favor ou contra do a [roncando] do o player do BTG aqui. Esse cara que montou uma posição do curto prazo. Vamos ver. Absorveu de novo. Agora tocou. Quem absorveu? Beleza. BTG também. Fala, olha quem voltou, inclusive da Europa fez, eu fiz um Eurotrip, tava enjoada e >> aproveitei, curti as férias. >> Ah, não tem como, com Não tem como não comer bem, né? >> Não, não tem, né? >> Nossa Senhora.
+                        43:27
+                        Existe mercado em todos os momentos, cara. Existe mercado em todos os momentos. Não é assim, se dentro do seu operacional não funciona operar antes das 10, pô, beleza. Mas não acredito que é um mercado para ficar, não é um mercado de stop, não, igual você falou. Entendeu? Obviamente tem bastante, pode acontecer, pode, mas a mesma quantidade que pode acontecer depois das 10.
 
 
-                        37:11
-                        >> Mas era assim, era um dia luxando, outro dia comendo McDonald's, sabe? Cada [risadas] escolha é uma renúncia, entendeu? É sobre isso. A Itália ali, meu amigo. >> Não, a Itália ela tem um lugar especial no meu coração. Eu acho que a melhor culinária assim, eu acho que é italiana e um pouco. Já pensou a Itália com churrasco? [risadas] >> Nossa.
+                        43:54
+                        Beleza? Então aqui, galera, vai descendo o stop game aqui do dólar. Vítor, mas eu não tô entendendo. Os deis não estão caindo. Fala para mim. Ó lá, a gente vê o movimento de pullback aqui nos deis voltando a acelerar o movimento de baixa. Você concorda comigo que quando a gente coloca ali a curva dos FS, a gente tem uma aceleração do movimento de baixa? Ah, você tá falando do índice, então.
 
 
-                        37:37
-                         Aí >> as massas e o churrasco. >> É verdade. Mas eu adoro a massa lá. né? Foi o lugar de fato que eu comi melhor, porque aqui aqui mesmo no Brasil eu gosto muito de restaurante comer massa, eh, risoto também. Ai, adoro, adoro. >> Não fale isso não. Daqui a pouco é é 10, daqui a pouco é 11 é o almoço, tá? >> É verdade. Exatamente.
+                        44:53
+                        Ah, você quer entrar na Não, sim, sim, eu entendi. Aí, aí eu acho que faz sentido. Se você for entrar só na venda no dia de hoje, aí, pô, você tá super certo de de esperar um pouco para vender. Aí eu concordo contigo, entendeu? Aí eu concordo contigo, porque assim, o mercado tá subindo, os estão caindo, eh, existe espaço para ele voltar a acelerar o movimento comprador, tá? Então, se existe espaço para acelerar o movimento comprador, você pode esperar um pouco para depois você vender, entendeu? Mas assim, pessoal, é sem casar com
 
 
-                        38:03
-                         Ô, Joquira, me conta aqui, Joquira, que que você viu aí nesse mercado até agora? Gabi, eu tava, eu tava 200, eu tava, fiz umas comprinhas, tava no negativo, eh, tava R$ 280 para trás, fiz uma operação aqui que deu R$ 230, aceitei, falei assim: "É meu, deixa eu ficar só R$ 50izinhos negativos aqui e deixa eu ver o que que eu apronto, porque esse mercado com pré-feriado inclusive >> é >> ele ele tá sabe aquele mercado mais batedor de carteira, Gabi? >> Uhum.
+                        45:27
+                        posição, tá? O objetivo aqui é a gente fazer dinheiro e não ficar casando com posição. Hoje a gente já conseguiu fazer alguns trades dólar. Estamos pegando agora ali, praticamente recuperando ali um um dos topzinhos que a gente levou um pouco antes. E o índice aqui bem bem interessante, tá? Resultado bem legal.
 
 
-                        38:36
-                         Então eu tô tô um pouco, eu quase pedi música no Fantástico. Eu ia errar a terceira seguida, né? Falei: "Ainda bem que eu não errei". >> Vamos ter um pouco de cautela, né? Vamos. >> Aqui não tá muito bonito não, viu, Gabi. Você também daqui a pouco vai sair dados, né? Dos Estados Unidos, Pico, eh >> PCE. Então acho que também pode, o mercado tá aguardando isso, né? E o sentimento no acho que no geral já é um sentimento mais negativo.
+                        46:13
+                        Boa galerinha, começando agora o leilão de abertura do mercado, tá? Leilão do Aista. Vamos ver como que vai se comportar esse mercado. M. Galera, pulei fora aqui do dólar. dólar
 
 
-                        39:01
-                         Então qualquer ruído, qualquer suspeita, qualquer narrativa, né, qualquer tese assim diferente, já coloca mais lenha aí na fogueira e aí acaba acendendo aí essa reação mais negativa do mercado. Mas Juquira, muito, muito obrigada, tá? A gente se vê, >> estamos junto sempre, Gabi. >> Amanhã. Tchau, tchau. >> Tchau. Tchau. Valeu.
+                        48:02
+                        pegou o nosso stop aqui da posição. Se ele voltar a cair, a gente vende de novo, tá? Tô zerando aqui o índice também. Beleza. Melhor passarinho no bolso, no na guardado do que dois voando, né? Galera, deis voltando a ganhar força na
 
 
-                        39:21
-                        >> Valeu. E aí, pessoal, como vocês estão? Deixa eu só fazer um pronto. Um ajuste aqui. Conseguem me ouvir? Me ver direitinho? Tudo certo? Pronto. Boa. Bom dia, Márcio, Ítalo, Danilo. Bom dia. Bom dia. Um minutinho, galera. Só um segundo, eu já volto. Bom dia, pessoal. Tudo bem, galera? Como
+                        49:35
+                        baixa. Tô prontinho para vender de novo esse dólar. Tá, vamos embora. Deixa eu até colocar essa operação aqui no connect para vocês. 17 14. Boa. Coloquei para vocês, pessoal. Os de voltando a cair, acelerando o movimento de baixa novamente. E se ít voltar a ganhar força cima de
 
 
-                        53:58
-                        que vocês estão? Tudo certo? Tudo tranquilo? Tudo joia? Me avisem se vocês estão me vendo, por favor. Mas é isso, galera. Como que vocês estão? Queria saber se tá tudo certo com vocês. Por enquanto o índice futuro aí no 0 a 0 tava fazendo um movimento de queda de 05% e agora volta a trabalhar
+                        50:51
+                        Vap, eu entro novamente, tá? Mercado dando uma estabilizada agora com
 
 
-                        55:04
-                        próximo. Aham. volta a trabalhar próximo da estabilidade. E aí eu vou colocar minha tela aqui com vocês pra gente poder acompanhar a abertura do mercado à vista, tá? O Ibov, lembrando que no pregão de ontem, Ibov fez um movimento de queda de 0,43, chegou a ter um dia que parecia que ia ser positivo e devolveu tudo.
+                        51:59
+                        a abertura do avista. Boa doletinha voltando a acelerar o
 
 
-                        55:24
-                         Só para vocês terem uma noção, o índice futuro chegou a subir aproximadamente aí 1,57, 1,60% e acabou voltando por agora. No caso dólar, a gente fez aí um gap de alta de 1% de alta e fez essas máximas e mínimas mais baixas que as anteriores aqui. Bom dia pro Víor, pro Mauro, pro Danilo, pra Raíça, pro Ítalo, pro Aruan, pro Carlos, mais quem aí, ó? Pro Éder.
+                        53:30
+                        movimento de baixa, pessoal. Ele ele buscando ali o 501. Eu tiro mais um lote e tento buscar ali pelo menos uns 3% de baixa nessa operação. Tá bom. Fechado. Tem alguém aqui comigo? Galerinha, sobre o home broker, eu tô
 
 
-                        55:53
-                         Bom dia, galera. Sejam todos muito bem-vindos. Queria saber um pouco de vocês. Vocês já fizeram alguma coisa hoje de manhã? Não fizeram? Como que estão as posições de vocês aí? Tá? queria saber um pouco de vocês. Daqui a pouco a gente vai ter a divulgação do PCI, tá? O PCI, que é o principal indicador, principal indicador, eh, principal proxi, principal forma com que o Fed acompanha a inflação, tá? E o que que a gente consegue observar aqui? Núcleo de índice de preço do PCE mensal. Expectativa tá em 0.3.
+                        55:05
+                        vendo aqui já, tá? Que que tá pegando. Se quando eu tiver uma mod de evolutivo, eu aviso vocês aqui, tá bom? Galera, mas não é por nada não. Se esse mercado aqui começar a puxar daqui, eu já compro agora mesmo, tá bom?
 
 
-                        56:42
-                         O anterior 0.3. Anual 3.2. Anterior 3.1. PIB dos Estados Unidos que também vai ser divulgado daqui a 40 minutos, 3.4 contra uma projeção de cerca de 2.2%. Então vamos acompanhar porque se os indicadores de inflação vierem mais altos, anotem aí o playbook, tá? Se o PCI vier mais alto, tá? Eh, você pode ter um movimento de abertura da curva americana e uma queda mais forte no S&P500.
+                        56:13
+                        Ó lá. Esse juros tá dando uma aliviada, hein? Tô achando que esse juro algum tem alguém errado aqui, tá, pessoal? Esse movimento do dólar caindo, juro subindo, índice subindo, alguma coisa de errado tem, tá? Eu acho que aparentemente são juros que estão errado, pô. Perdi a antecipa. Ó lá, galera, stop no zero do dólar.
 
 
-                        57:16
-                        Se o PCI vier um pouco mais baixo, você tem um fechamento da curva e uma um possível movimento de alta no S&P 500. Agora, se o PCI vier muito abaixo, tá? muito muito abaixo. Aí a coisa pode complicar porque aí você pode ter um fechamento de curva e um movimento de queda no SM500. Entendem? Então são essas referências que a gente tem.
+                        57:05
+                         Perdi a antecipação aqui da operação do índice. Tinha que ter pego. É, agora comprar agora não muda nada, galera. Tô comprando aqui o índice no com rompimento da sua VOAP do dia. Tô tirando uma parcel de 10 pontos aqui no dólar, tá? Parcel feita, entrada no índice junto aqui, tá? Stop no zero do dólar, tá, galera? Caramba, pessoal, tava falando,
 
 
-                        58:27
-                        Mas é isso, galera. Vocês entenderam mais ou menos aí o que que seria esse, digamos que shit pro PC? Bom, eu acho que assim, outra outros pontos aqui para trazer de
+                        59:43
+                        tava falando com o áudio fechado. Galera, tem mais alguém comprado aqui junto comigo no índice, vendido no dólar aqui. Mais uma parcial retirada do dólar. Stop no zero do índice e deixa o mercado andar. Ô Aruan, o que que eu falei para você? Eh, eu eu tava com áudio fechado, mas eu comentei, mas tava com áudio fechado.
 
 
-                        59:32
-                        Brasil, né, a gente tem observado aí uma divergência entre bolsa, câmbio e juros. Então, ontem o dólar ele chegou a recuar, eh, e os fecharam aproximadamente 19 ponto base, mas o mercado de ações continua bastante pressionado. Eh, ponto importante também para dizer para vocês, principalmente quem acompanha notícias, é o ajuste fiscal que foi aprovado, ele ainda não encerra essas preocupações, tá? Então, o governo liberou aí 3.
+                        1:00:36
+                         Me diz um negócio. Você falou que ali a operação não compensava entrar porque tava um para um, mas eu não entendi. A operação que a gente tava fazendo aqui é uma operação de pelo menos uma parcial de 1000 pontos contra stop de 500. Meu alvo no índice, meu alvo no índice está no 1850, que é a primeira parcial, mas vou colocar um pouquinho mais para cima.
 
 
-                        59:56
-                        43 bilhões do orçamento e piorou a projeção de déficit efetivo para aproximadamente 77 bilhões. E o próximo teste fiscal, digamos assim, vai ser a as despesas obrigatórias, a PEC das despesas obrigatórias. Então, a capacidade de promover essas mudanças estruturais vai ser fundamental paraa credibilidade do ajuste e redução de juros longos, OK? E hoje o que a gente tem aqui em termos de notícias e e risco dentro do mercado de ações, Vale, Petrobras e Brasquen, tá? É onde concentram hoje os principais riscos, porque Vale perdeu 5.51%,
+                        1:00:58
+                         185 170 primeira parcial e vou tentar buscar, vou vou vou correr para abraço aqui lá em 2000 pontos de operação. Galera, foi o que eu falei, o se o se o R BR tiver fora, eu já entrei em contato aqui com a galera. Assim que eu tiver uma devolutiva do pessoal, eu aviso vocês, tá? Beleza, tá bom?
 
 
-                        1:00:34
-                        eh, Petrobras caiu cerca de 1,81, Brasquem recorre cerca de 14%, então você tem algumas preocupações ali de demanda, investimento, reestruturação de capital, tá? Vale trazer aqui para vocês também que eh basicamente na parte de cenário internacional também a gente teve aí healthcare que liderando as altas, um avanço de 2.95%.
+                        1:02:19
+                        fechado. Só me confirma se vocês estão conseguindo me ouvir bem aqui, pessoal. >> Ah, agora melhorou. Agora melhorou. Melhorou agora, né, Ítolo? Não é, eu não sei o que tá acontecendo. A entrada aqui do microfone, ele tá dando umas tá dando uns probleminhas, mas vamos que vamos. Eh, assim que se piorar aí o áudio de novo, pessoal, só me mandem aqui no no chat que eu ajusto, tá? fechado.
 
 
-                        1:01:05
-                        Consumo básico subiu 1,66, então pregão um pouco mais defensivo lá fora. fechado. Mas o quê, pessoal? Que que foi?
+                        1:03:18
+                        Fala, Marci, pegou 800 pontos no índice. Beleza, hein, meu querido? Voz de cantor. Quem dia, quem vê pensa, né? Galera, o pessoal aqui com falou que o
 
 
-                        1:02:39
-                        H Só um minuto, galera.
+                        1:04:23
+                        aplicativo Home Broker, o aplicativo ou o aplicativo do Home Broker tá funcionando. O que não tá funcionando parece que é a parece que é o web, tá? Tentem ver pelo home broker de vocês do app. Mas o pessoal já tá trabalhando com bastante força para resolver isso, tá, pessoal? Ó lá, o Marcelo deixou deixou confirmado aqui no chat.
 
 
-                        1:04:37
-                        Não, pedinho. Pessoal, futuro querendo acelerar nessa abertura, tá? E agora testando a média móvel do tempo gráfico maior. Eh, eu por enquanto não vou sair operando isso aqui não, tá? Eu acho que é importante tomar um pouco de cuidado, especialmente esperar uma confirmação melhor. O índice para quem tá comprado vale subir no stop.
+                        1:05:09
+                         Realmente o home broker do aplicativo do telefone abriu. Sim. É, olhem o aplicativo pelo home brok o o home broker pelo aplicativo, tá galera? Por enquanto, assim que eu tiver uma devolutiva sobre o retorno aqui do web, eu aviso vocês, tá? Que beleza, hein, Marcinho? Cinco contratinhos, cara. Bom demais, hein, fera? Bom demais. Pessoal, se tirar a gente no zer a zer aqui, não tem nenhum problema, tá? Juros aqui voltando a ganhar força na alta.
 
 
-                        1:05:16
-                         Então 165 180 é uma é uma região de suporte e depois o 165 515, tá? Eu acho que também é um ponto importante aqui pra gente ter como referência. fechado. Mas por enquanto é isso, galera. Futuro
+                        1:05:54
+                        Olha, tô ajustando meu stop game aqui do dólar. Tô achando que essa alta aqui dos juros, ele vai começar a fazer mais preço agora com a abertura do mercado à vista, tá? Ó lá, vou, tô pensando até em virar mão, tá? Ó lá, saiu dos dois. Resultado do dólar por enquanto, nossa, voltou tudo. R$ 480 e do índice R$ 2.000.
 
 
-                        1:06:31
-                        aí a gente tem um teste da média mai tempo gráfico maior, 165 760. Para cima disso, a gente tem lá 0% de alta em 166, 111 e eh a média de 200 aqui em 166 355. Acima disso, 1% de alta 166 940. suportes que eu tô olhando aqui, VAP, tá na região do 165203 e para baixo a faixa de abertura eh em 164 650, tá bom? Para mim aqui também é uma referência importante.
+                        1:07:08
+                        Ó lá, dólar voltando a ganhar força. É, pessoal, tô pensando em fazer uma comprinha, pelo menos até eu ver o app aqui desse dólar. É, juros defendendo. Não fiz nada, hein?
 
 
-                        1:07:10
-                        O dólar ele segue ainda pressionado. Então o dólar ainda segue com movimento de queda. É, não tem muito o que a gente observar aqui. E aí, por enquanto é isso. Se ganhar a média M de 21, eu tenho lá 166 355. Para cima disso, 1% de alta e depois 1,5 de alta, tá? Eu vou esperar um pouco mais e esperar a confirmação.
+                        1:09:00
+                        Ô Moisés, eu gosto de acompanhar todos, tá? Eu gosto de acompanhar todos. Eh, todos de vértice F. Tá bom. Ó lá, Juros voltando a ganhar força, Mas aqui, pelo que eu tô vendo, é só o 37 que tá subindo forte. 35, 33, 31. Não estão ganhando força, tá? Lobo
 
 
-                        1:08:04
-                         A gente tem agora abertura do mercado acontecendo por aqui. CSN subindo 1,54, Copasa subindo 1,57. E aí, por enquanto, é isso. Vocês estão posicionados em alguma coisa? Querem comentar alguma posição? Fiquem à vontade para falar, tá? Se vocês forem observar aqui, o que que
+                        1:10:08
+                        solitário, sem grande convicção dessa alta por enquanto, tá? Boa, galerinha. Lembra da daquela nossa posição de vale? Tá pegando a nossa saída agora, tá? Vale abrindo com 1%. Lembra que ontem a gente comprou ela abrindo aqui acima do nosso patamar. Resultado super positivo aqui em Vale. Petro também a gente tinha pego ontem no day trade, né? A gente até aumentou nossas posições.
 
 
-                        1:09:55
-                        a gente vê? O SNP já fez um movimento de alta, falhou em dar essa continuidade e agora já começa um recuo. Como a gente vende um movimento de queda no Ibov, tá? Eu acho perigoso. Eh, eu acho perigoso a gente tomar algum tipo de posição comprada nesse momento, porque naturalmente o viés maior aqui ainda é um viés de queda.
+                        1:10:49
+                        Ó lá, que interessante também. Ó lá o que eu tava falando. O mercado ele tava subindo sozinho. O 37 subindo sozinho por enquanto, pessoal. zero convicção aqui desse movimento por enquanto. Índice já defendeu. É, tô um pouco mais quieto aqui, tá,
 
 
-                        1:10:29
-                         Quer dizer que é impossível fazer operações de compra? Não, mas a gente tem que saber às vezes fazer tomar trades menores, eh, ou de alguma forma, tá, ter uma sensibilidade, ter uma sensibilidade um pouco maior, tá bom? Esse negócio que eu mandei nos grupos
+                        1:11:52
+                        pessoal? por enquanto. Ó lá, dólar começando a defender.
 
 
-                        1:12:40
-                        aqui, manda lá no Syfony também. Eu só peço só para você tomar cuidado porque eu ia pedir para você fazer que senão ia demorar, que é porque você tem que dar os espaços e tal, entendeu? certinho? Porque no sífone às vezes a formatação vai ruim. Tá bom? Tô aqui de volta, galera. Perdão. Então, futuro, por enquanto, falhando, tá? eh falhando o rompimento dessas regiões, mas de qualquer maneira os compradores tentando pressionar o mercado ainda um pouco, OK? Coinha, pode passar o número do suporte
+                        1:13:29
+                        Deixa eu só ver a abertura aqui de petro como que tá saindo. 3,5 de alta, dólar voltando a ganhar força na baixa, mas isso aqui não tá sendo acompanhado dos juros, tá, pessoal? Deixa eu dar uma atualizada aqui no
 
 
-                        1:13:59
-                        do WhatsApp? Claro, claro, claro, sem problema. Eh, o que que se você tiver em regiões metropolitanas, 08001 251, se você tiver em demais localidades, 464 2511. Beleza? Que que você me diz sobre o bit? Então, Bit X tá com movimento de queda, máximas e mínimas mais baixas. Hã, é, aí se você puder dar os espaços e tal, bita, com movimento de queda, máximas e mínimas mais baixas que as anteriores, topos e fundos descendentes, tá? Então, por enquanto é isso.
+                        1:14:32
+                        chat. Fala, Marcelão. Galera, o Marcelo deixou aqui no chat que parece que o home broker aqui pela web voltou, tá? Ainda não é uma confirmação que eu tenho do time aqui, mas aparentemente temos um feedback do Marcelo aqui no chat, tá? Fala, Elder, como que você tá, meu querido? Bem demais. CCMH27. Tá, vamos lá.
 
 
-                        1:15:14
-                        Olhando aqui por enquanto pr as maiores altas, Bif subindo R,50. Papel com movimento em V. Talvez agora sim que eu vou pensar numa compra de índice, tá pessoal? Um pouco mais atrasado, mas eu vou começar a pensar nessa compra aqui agora. Botar meu stop aproximadamente 165 315. botar meu objetivo lá paraa frente.
+                        1:15:24
+                         CCMH27, ele vem apresentando pra gente uma falha no movimento comprador. Assim, é, é o próximo contrato, né? Então, com isso, eu prefiro olhar o futuro. O futuro ele vem apresentando pra gente mais o movimento de lateralidade nesse fundo após o fundo ali em 6930, tá? Entretanto, desde o dia 24 ele vem apresentando um price action bem negativo, tá? Então, a perda desse patamar em 70.
 
 
-                        1:15:50
-                        É isso mesmo, amigão. Ó, então, e uma parcial lá em cima nos 167.000 pontos, tá? Opa, Raíça trouxe aí pra gente, ó. Estados Unidos propõe uma tarifa de pelo menos 20% sobre a China. É, exatamente. Essa discussão de tarifas voltou a ganhar força. Lá fora, nesse momento, a gente consegue acompanhar o SNP caindo cerca de 1.
+                        1:15:52
+                        24 e também esse patamar de 60.30, 69.30, 30, ele abre espaço pra gente voltar a ver ele retomando o movimento vendedor. Vai lembrar que o milho ele é muito ligado a dólar, tá? Essa queda que ele vem apresentando agora é por conta da queda do dólar. Então, se o dólar continuar caindo do jeito que tá, acredito que a gente venha ver o movimento de aceleração vendedor, tá? Então, a gente já tem o primeiro gatilho técnico em 70.29 do 29.
 
 
-                        1:16:13
-                        70, NASAQ caindo cerca de 2,70, DXY subindo 0,15, tá? E aí, pessoal, daqui a pouco a gente tem aí divulgação do PCI. Natura hoje subindo 3,50, Brava subindo 2,43 depois de um forte movimento de queda e Magalu subindo 1,83 no dia de hoje. maiores quedas continuam Santander, Embraer e Veg. Boa. Vamos ver, pessoal. Se ele falhar
+                        1:16:21
+                         E o próximo e o próximo e a próxima próxima próximo suporte é somente 69.30. O rompimento desse 69.30 para mim ele continua o movimento vendedor, tá bom? Eh, visto que a gente tem uma tendência de baixa maior no longo prazo, a gente tem sim uma expectativa mais de continuidade do movimento vendedor do que do movimento comprador.
 
 
-                        1:18:44
-                        esse movimento, não tem problema. A gente tenta estopar mais curto e espera um próximo trade, tá? Bom dia, Marcelão. Como que você tá? Dólar acelerando quedas aqui, tá, pessoal? 010 de queda. A gente tá trabalhando perto dessa região de ajuste. Para baixo tem 0,5% de queda em 5880 e 1% de queda em 5850. Tá bom, Suzano, uma queda de 107, hein? Susano, se vocês observarem, começa a ter um enfraquecimento, tá? Lembrando que é um papel que tinha performado super bem
+                        1:16:47
+                         E do BGI, do Boi, o Boi vem apresentando um movimento de de retração, tá? Entretanto, ele ainda tem esse suporte de 404.74 para ele defender. No geral, no geral a gente segue comprado em boi, tá? a gente tem a gente tem alguns fundamentos aqui explicados eh pelo nosso time de research com uma perspectiva de ã de alta aqui pro boi.
 
 
-                        1:19:54
-                        e agora começa a lateralizar perto dessas regiões de topo. 5904. aqui a próxima resistência que é o topo de fevereiro de 2026. Fechado. Qual que é a expectativa usada a inflação dos Estados Unidos? Então, eh, o Fed, ele olha bastante o PCI, tá? Ele olha o CPI também, naturalmente, mas ele olha bastante o PCI, tá? é a principal [roncando] proxy de inflação, de fato.
+                        1:17:15
+                         Entretanto, essa defesa nesses patamar de 415 abre espaço paraa gente ver uma aceleração do movimento vendedor. Como a gente tem uma tendência de alta bem formada, defendida pela média móvel de 200 períodos, eu ainda acredito numa possibilidade de suporte nesse 404 e 74. Mas assim, toma bastante cuidado de como ele vem apresentando esse movimento, tal, porque a gente ainda tem esse suporte em 393, mas a expectativa é que ele continue sim a subir, tá bom? Ô, ô, Ítalo, mas você viu que teve um rebound ali, né, na no rating da de
 
 
-                        1:21:08
-                        Pois é, Douglas. Eu ainda tava falando com a Gabi que eu esqueci meu fone em casa hoje. Você acredita? Vou ter que ir lá em casa no almoço porque ficar sem fone não dá, né? Mas é isso. Hoje o que tem de expectativa paraa inflação pro pro PC, eh, o núcleo projeção é uma alta de 0.3, o anterior também foi 0.3 e o anual 3.2, o anterior foi 3.1.
+                        1:18:12
+                        Bradesco, né? O próprio Bradesco e fez um rebalanceamento das da expectativa das próprias ações, entendeu? Então eles aumentaram o rating, tá? Fala, Clifford, CS MG, pô, eu gosto muito de Copaza, tá? Eu realmente gosto bastante de Copasa. O rompimento de 64 77 abre espaço pra
 
 
-                        1:21:39
-                        PIB dos Estados Unidos no Q3, expectativa de 3.4 contra um anterior de 2.2. Então aqui, perdão, aqui a gente vai ver se você tem essa aceleração da atividade ou não, tá? OK? Mas é isso. O dólar por enquanto então tá trabalhando perto do ajuste nessa região de 5906. Próximas regiões de suporte que eu tô olhando pro dólar, 5880 e depois a região de 5850.
+                        1:19:17
+                        gente ver uma retomada e aceleração do movimento comprador, tá? É para mim aqui um uma resistência próximo patamar de defesa a gente vai ter só em 79,35, se ainda tem 20% ali de upside para essa operação. Gosto bastante, tá? manteria minha compra. E cara, se você está comprado, mantenha até lá em cima, até 7935, tá bom? Gosto bastante.
 
 
-                        1:22:05
-                        OK, pessoal. Vou zerar esse índice aqui. Vou esperar um pouco mais. Aquele meu viés inicial tava correto, né? Acabei indo contra aqui o que eu imaginava e não deu certo. Eu falei para vocês, acabei fazendo o contrário, mas vamos esperar um pouco mais. Lá fora o S&P 500 ele tá trabalhando ainda 1,83 de queda.
+                        1:19:43
+                         Suporte aqui, onde você pode ter na queda é somente o 58.23. Tem bastante espaço, né? O stop tá caro, mas eu ainda confio bastante. O Jink J. Jink J. Lojas Renner. Olha, Lojas Renner para mim não é a melhor varegista aqui que você pode ter, tá? Na carteira. Entretanto, esse rompimento dos 10 e retomada acima desse patamar abre espaço pra gente ver sim uma aceleração do movimento comprador.
 
 
-                        1:22:28
-                        NASDA aqui com cerca de 2,85 de queda e o dólar global nesse momento tá com 0,14 de alta, tá? Vale segue subindo cerca de 0.30, Itaú caindo 0,15 com suporte na região de R7,90. É, então, pois é, vacilei aqui nesse índice, tá? Desculpa, turma. Ah, deixa eu ver mais o quê. É, acho que por enquanto é isso, galera.
+                        1:20:12
+                        Entretanto, eu não ficaria por muito tempo posicionado nela, não. Me diz um negócio. Seu objetivo é comprar ela agora ou seu objetivo é sair de uma posição que você comprou e e tava dando ruim? Conta para mim. Porque assim, ele tem diversas defesas aqui para cima e o ativo ele vem apresentando pra gente diversas falhas em patamares superiores, mesmo com ano sendo super positivo.
 
 
-                        1:22:57
-                        Não tem muito mais aqui o que falar. É o dólar para quem tá vendido, eu desceria o stop mais ou menos ali pro 922, tá? [roncando] Boa, Ítalo. Parabéns,
+                        1:20:38
+                        Eh, mesmo com ano sendo super positivo, eh, ela ela não performou, tá? pessoal. Ah, ô, ô, Jink J. Sobre melhor varegista, eu iria de Smart Fit, tá? Deixa eu só ajustar e já faço aqui,
 
 
-                        1:25:38
-                        dólar para quem tá vendido, desceria o stop mais ou menos ali pro 5911, tá? o índice começando a testar VOAP, eu vou fazer uma nova compra aqui na rejeição dessa VOAP, tá? Então, por enquanto é isso que a gente tá observando. tentar botar minha parcial ali em
+                        1:21:49
+                        ó. Para mim, a melhor varegista que você pode ter agora ainda é com potencial smart fit, tá? Rompimento da média móvel de 200 períodos 21,50. abre espaço pra gente ver uma aceleração do movimento comprador e o movimento tem vindo, tá? É um ativo que ele tava performando super mal ao longo desses últimos anos, assim, não super mal, mas não vinha de um movimento tão interessante.
 
 
-                        1:26:47
-                        1%. Boa. Então, eu vou esperar um pouco, tá? Eu tô v tá um pouco misto agora que assim o índice pelo menos ele testou essa VAP, acabou rejeitando o movimento. Petre 4. Vamos lá. de agora né? Eu vou
+                        1:22:12
+                         Mas a gente viu grande potencial nessa retomada aqui do movimento. Com essa melhora do mercado, Smartfit tem um grande potencial para continuar o movimento comprador. Tá bom? Fala Mar, não vou fazer nada hoje, achando complicado esse mercado. Bancos puxando forte, de complicados, nem venda nem compra. Like dado, bom dia. Tamo junto, meu querido.
 
 
-                        1:28:10
-                        fiz um teste um teste. Petri 4. A gente tá com máximas e mínimas mais baixas, tá? Falhou o rompimento 4797. fez uma volta em V para baixo. Suporte que eu tô olhando aqui agora é a região do do 40 50 e um pouco mais para baixo disso eu tenho a região de 365, tá? Que é uma outra região de suporte importante.
+                        1:22:33
+                         Pô, eu acho que é uma baita de uma decisão sua, cara. Assim, uma baita de uma decisão acertada, tá? Reiner chegar em 12? Não, não compraria não. Real, tendência ainda doativa é de queda. A gente precisaria ver ele ainda rompendo a média móvel de 200 períodos, rompendo ali o 1525, entendeu? Tem muito espaço ainda para ela começar a demonstrar um valor para mim.
 
 
-                        1:28:51
-                         Petro continua bastante pressionado ainda, tá? Eh, Petra ainda continua bastante pressionado. Vale também de alguma forma pressionada. mercado não tá tranquilo. Daqui a 4 minutos daqui a 4 minutos a gente vai ter a divulgação do PCI. Braer continua como maior queda, tá 769 falhando 104. Suporte que eu tô olhando 91,50 87,50. Santander tá caindo 3,27, Cogna caindo 1,21.
+                        1:23:40
+                        No gráfico de 15 minutos, cada um tá dando um movimento de mais de 10.000 1000 pontos. Tá andando muito para baixo. Fala, Andrezão. Eneva, pô. Na hora Eneva eu eu deixei aqui, ó, que eu não consigo mostrar para vocês, mas eu deixei um gatilho aqui de rompimento ontem desse 28 e10. Rompeu e não para de subir. Pancada.
 
 
-                        1:29:55
-                        Bif subindo Natura subindo 4,23, Brava subindo 2,35, Magalu subindo cerca de 206. Eu tenho resistências aqui no 1155 e no 1320, tá? Mas vamos ver esse futuro ainda bastante consolidado, tá? Que que você fala do minério? Então, cara, deixa eu pegar aqui para
+                        1:24:00
+                         Gosto bastante de Eneva, tá? O movimento ele é muito sólido, isso pelo técnico, tá? O movimento ele realmente é bem sólido. Vem apresentando uma retomada no movimento comprador super interessante. Rompeu o 28.7 7 de uma forma impressionante e vem acelerando ainda o movimento de alta. Eh, você já tá comprado, André? Você já tá comprado? Se você já tiver comprado, eu manteria, tentaria levar até o 32,48 ali aproximadamente, tá? Pelo menos até ali eu tentaria levar.
 
 
-                        1:31:06
-                        nesse momento. Ai, deixa eu pegar aqui para vocês, ó. minério, ele tá trabalhando com um movimento de alta de cerca de 0,11, mas você tem um movimento de queda muito forte, tá? Então, médias alinhadas para baixo, tubos e fundos ascendentes, isso acaba impactando nesse price section de vale também, tá? Dólar acelerando quedas para baixo do 893.
+                        1:24:37
+                        Boa. Vamos pra abertura do mercado aqui, meus amigos. Vamos embora, galerinha. Maiores altas até o momento. Temos, então, vamos três MRV. Eh, desculpa, vamos lá. Vamos três com 15, quase 16% de alta. MRV localiza 12%. Cirelinha, quem diria, B3. Vai lembrar que estávamos comprados em B3. Provavelmente deu até a saída já.
 
 
-                        1:32:08
-                         suporte que eu tenho 1% de queda, 0% de queda, 880 e 850. Azevedo, travaços. Vamos lá. Topos e fundos ascendentes. Eh, precisa superar a região do 1480, tá? Pegando da mínima paraa máxima, eu tenho lá 33,70 e 55,90. São as próximas resistências que eu tô acompanhando. Médias alinhadas, topos e fundos ascendentes. Você tá comprado em 9,20.
+                        1:25:07
+                         BBAS e tenda. Ah, o ô ô André, você tá desde o eh neva desde os 25, pô. Muito boa compra, cara. Eu tô contigo nessa. Sou teu fã, tá? Porque, cara, uma uma baita de uma empresa Да. Boa. Deixa eu ver aqui o chat novamente.
+
+
+                        1:27:17
+                        tá aparecendo. Beleza. Vai fazer sanepar. Gosto bastante de Sanepar também tá querendo realizar posição. Ô, ô, Alex, mas por quê? Por que você quer realizar a posição? O ativo defendeu ali na máxima anterior em 30.700, retomou o movimento de alta próximo a rompimento da média móvel de 200 períodos.
+
+
+                        1:27:43
+                         Sabe o que eu faria se eu fosse você? Deixa um stop game, tá? Stop game 33.84. Tá, deixei stop game ali em 33.84. Deixa subir. Fala, Taí. Cirela. Claro, meu querido. Vamos lá. Bom, sirelinha, pessoal, e eu tomaria um pouco mais de cuidado aqui em relação, galera. Tô gostando de pensar na venda aqui desse índice, tá? Juros voltando a subir, dólar subindo também.
+
+
+                        1:28:40
+                        Ó lá, ó lá. Fala, tão entrando? Tão, tão, tão me ouvindo? Tão, né? Firmeza. Então, galerinha, vendi aqui esse índice. Vou tirar uma parcial. Na verdade, eu vou tentar rodar com todos esses slotes aqui, sem tirar parcial. Vou tirar na mínima se for necessário. Juros aqui ganhando bastante força. Isso aqui pode levar o dólar.
+
+
+                        1:29:32
+                         Ó lá, stop gain no zero já do índice. Dólar rompendo. É só ver o app do dia, abrindo espaço para uma maior aceleração do movimento comprador. Vou ficar de fora aqui, tá, pessoal? Como já tô positivo, e um ponto importante aqui, hein, pessoal, poucas ações caindo hoje, tá? Que que a gente tem caindo? A gente tem Suzano, Veg, Minerva, Pridal.
+
+
+                        1:30:08
+                        Ah, a gente tem caixa e vale também, mas isso também não não faz tanto preço, né? E na alta, pô, vamos outlier aqui, tá? Ó lá, que beleza de trade, hein, pessoal? Alguém vendido aqui comigo? Vamos embora, pessoal. Que dia bom, hein? Que dia bom, galerinha. Que dia bom. Infelizmente a gente não pegou essa volta do dólar, mas a gente conseguiu pegar uma parte da ida, né? Boa, Raíça. Tamo junto, hein? Vamos que
+
+
+                        1:31:13
+                        vamos. Galera, eu só tiro o parcial e na verdade eu vou tirar o contrário aqui, ó. Vou fazer assim, ó. Tirar poucos contratos. Vou tirar na mínima do mini ali, tá? Boa.
 
 
                         1:32:54
-                         Tá bom, tá bom. Colocaria o stop em 9,80 e tentaria pegar 3369 55,90. Galera, PC sendo divulgado agora, ó. Pedidos iniciais, seguro desemprego veio menor do que o consenso. Então, nesse momento, PI veio 0.3, o núcleo veio 3.3, PIB dos Estados Unidos 4.3, pedidos
+                        Fala, Taí. Acabei de falar de cirela, meu querido. Até para você não pegou, mas vamos lá. Eh, cirelinha, pessoal, eu particularmente eu gosto bastante de cirela, tá? Eh, porém Cirela, ela assim ainda, eu acredito ainda muito cedo pra gente pegar ela, mesmo que ela tenha movimentado, tem apresentado um movimento de alta bem relevante, cerca de 42%, mas ela continua trabalhando abaixo da média móvel de 200 períodos, tá? Então, eh, assim, você já me responde um negócio, ó, Taí, você tá você tá comprado ou não? Se você já
 
 
-                        1:33:57
-                        iniciais e seguro desemprego 189.000. Dado anterior foi revisado de 203 para 202, tá? Nesse momento o SP tá até apontando aqui para baixo. DXY também. Bitcoin querendo acelerar quedas aqui. Vamos ver se o índice consegue fazer alguma recuperação. O índice agora brigando em relação à sua média móvel de 200 dias, tá?
+                        1:33:31
+                        tiver comprado, meu, corre pro abraço, tá? Corre pro abraço. Eh, o que que eu faria se fosse você? Se você já estiver comprado, coloca um stop game 20.43 e deixa o andar o 20. Pô, deixa o mercado ir, cara. Eh, pô, assim, como você já tá comprado, eh, o mercado tá puxando super bem, entendeu? Se a gente olha o próprio imob nesse momento, ó, o imobindo bem, tá próximo ali de um rompimento, isso aqui tende a acelerar o movimento de todas as imobiliárias como um todo, tá? É a melhor opção que eu colocaria, não, mas
+
+
+                        1:34:09
+                        tem um grande potencial aí de valorização, sim. Eh, só para você entender que que eu gostaria de comprar no setor imobiliário ali, eh, levando em consideração shopping, construtora, eh, como um todo, né? Eu preferiria estar posicionado em alus do que em Cirela, mas como você já está em Cirela, eu não sairia agora não, tá? Eu pagaria para ver.
+
+
+                        1:34:33
+                         Deixa o stop game ali próximo de 80.81 e deixa o mercado andar. Que que eu sugeriria se eu fosse e para você no sentido de que, pô, você tá com uma posição pesada, pô, você quer realmente executar alguma coisa, tira uma parcial na média móvel de 200, tá? Tira uma parcial nesse 24.66 66 e 24.66 e beleza, entendeu? E deixa o stop game ali para baixo.
+
+
+                        1:35:01
+                         Eh, tá, eu se eu fosse você, eu faria isso. Tira o stop game, deixa o mercado andar. Tira parcial, deixa o mercado andar e coloca o stop game, entendeu? Eu faria isso se eu fosse você. Fechado. É, galerinha, que beleza, hein? De trade. Tinha que ter entrado com a mão cheio aqui, né? Mas tudo bem. Tinha, tinha que ter entrado. Eu saí a
+
+
+                        1:36:14
+                        congestão para mim. Boa. Mandou bem. Baita de um trade, hein, Raíça. Pô, você é fera também. Tava vendida, tava comprada, só tá tradando demais. Tá girando, hein? Defendeu muito bem na média móvel de 21 períodos, hein, galera. Pô, meu, deixar esse trade voltar tava tão bonito, mas tudo bem. Que giro louco aprendeu comigo que ô sai fora.
+
+
+                        1:36:50
+                        Nada disso não. Giro louco não. Tu tá vendo, Moisés? As mulheres estão tudo dominando aqui a o o o chat. Enquanto os homens fica brigando ali, briguinha de ego, as mulheres estão treidando e girando, tá fazendo mais grana que todo mundo aqui. Fala, Wellington, como que você tá, meu querido? Ah, Azevedo. Nossa, que que técnico estranho, né? Olha.
 
 
                         1:37:33
-                        Galera, futuro disparando, tá? índice futuro disparando, dando aí 650 pontos, 690 pontos, vou botar stop no 0 a zer. Quem quiser eh quem quiser fazer uma parcel pode fazer, tá? Alguém fez essa reentrada comigo aqui ou não? Superando a média de 200 ali em 166, 324, a gente pode ter um movimento de alta até 1% ali no 166 938, OK? Então o núcleo do PCE veio em linha no
+                        Bom, de qualquer forma, ah, se a gente olha aqui tecnicamente, o mercado vem apresentando movimento construtivo aqui na alta. Ô, ô, Wellington, me diz um negócio. Você tá comprada, pelo jeito, como é uma empresa desconhecida, não desconhecida, mas não é tão conhecida, você deve estar posicionado, né? Fala para mim, Wellington, você tá comprado onde? Ah, lá imaginei. 9,60.
 
 
-                        1:38:45
-                        mês, tá? 0.3, mas acima do esperado anual. O ficou em 3.3 contra 3.2. PIB cresceu 4.3 em ritmo analisado acima do 3.4 projetado e o pedido de seguro desemprego ficar em 189.000 abaixo dos 2011.000 esperados. Então você tem atividade de emprego mais resiliente, tem um menor espaço paraa flexibilização monetária do Fed, invés de alta de juros e o DXY, possível pressão sobre o S&P 500, tá? Fechado.
+                        1:38:15
+                         Mas você você tem você é insider ou ou você realmente entrou pelo técnico 960, tá? Pô, você tá fazendo 59%. Olha assim, eu acho que a melhor pessoa para dizer aqui é realmente você que tá posicionado, tá? Porque assim, o técnico tá interessante porque ele tá apresentando price action positivo aqui, mas todas as vezes que ele subiu forte, olha o que acontece, ó.
 
 
-                        1:39:27
-                        Galera, quem quiser fazer parciais no índice, pode fazer, tá? Eu vou tentar fazer uma parcial mais longa porque geralmente eu prefiro. Pode comentar de dux. Claro, Julião. Vamos lá. Comentando de dux aí pro Júlio e Dux. A gente tem topos e fundos ascendentes. Pegaram a referência, né? Eh, topos e fundos ascendentes, testando a região do 725, tá? Recentemente tivemos um gap de baixa no dia 23 e agora o papel tá mais lateral.
+                        1:38:42
+                         Sobe forte, 70% derrete. Sobe 70% 100% derrete. Sobe 100% der. Então ele tem uma caracter, esse papel tem uma característica que parece que quando toda vez que ele sobe tem alguém tradendo o papel. Ô Aruan, vem comigo, cara. Vem comigo. Vai, vai por mim. Existe, tá? existe, tá? Então assim, como característica do ativo, se eu fosse você, eu já sairia.
 
 
-                        1:40:07
-                        Para ter uma retomada da alta, eh, a gente precisa tentar superar a média de 200, superar essa média de 50 ali em 1097, OK? É o que eu espero para uma tentativa de recuperação. No. 166, 940, 167, 760, onde eu acredito aí que podem ter próximas existências. Média de 200 agora em 166, 324 é uma referência importante pra gente, tá? Eh, 0,5% de queda tá aqui em 5882.
+                        1:39:22
+                         Se você comprou 960, o mercado subiu 100%, pô, e a característica técnica é que quando ele chega, quando ele puxa por volta de 100%, ele derrete, tá chegando no seu limite. Então eu sairia. O que que eu faria se eu fosse você? Coloca o stop game, coloca stop game 17.8. Eh, desculpe. Stop game não, uma parcial 17.
 
 
-                        1:41:29
-                        Pera aí, como assim? Que prêmio? Ô Geone, não entendi não. Como assim? Que prêmio? Ah, tá. Não entendi. Beleza. Beleza.
+                        1:39:56
+                        8 e um stop game na tela, entendeu? Não, não, não, Arua, não tô falando que não, não. O ponto que eu falei não é que realmente existe. É exatamente esse o ponto. A galera assume, entendeu? Não tô falando que não existe, tô falando que a galera assume, sacou? Ô X Mateus, crias do T. Que T? Arua pode, mas tem gente que não não imagina essas consequências, entendeu? E aí acaba falando para colocar um o ego ali à frente, entendeu? Sacou? Entendeu o que eu disse? Mercado financeiro é uma eh é uma briga para ver quem quem tem o
 
 
-                        1:43:15
-                        Sì. Tá, eu já mandei aqui para vocês, tá, Johnny? Mas eu acredito que é para esperar novas instruções, tá bom? Fechado. Ah, sim. Eu mas eu já mandei aqui, mandei aqui pro pessoal e aí assim que eu tiver novidades eu passo para vocês. Se ganhar a média 200 166 321.
+                        1:41:00
+                        ego maior, entendeu? E no final quem tem grana de verdade é quietinho, fica na dele, sacou? Mas aí, pô, nossa, em evento que tem de gente falando que, pô, pegou uma operação, fez a vida e foi ver o cara nem teve informação, é loucura. Briga de ego, cara. Vai por mim. Tem muito, ainda mais a gente aqui que trabalha em banco, que e assim, né, tem gente que fala a verdade, que realmente é, mas também tem gente que fala só para para inflar, entendeu? Então não dá para saber se é verdade, se é realmente se realmente verdadeiro ou
 
 
-                        1:44:23
-                        Próxima resistência 1% de alta 166 830, tá? Conseguiram fazer parcial de alguma forma, galera, ou não? Só, só um minuto, pessoal. Boa. Mason, o que foi passado para mim é
+                        1:41:42
+                        mentira, entendeu? Galerinha, tô gostando desse dólar aqui numa possibilidade de venda a partir do rompimento da da VAP do dia, tá? Ô Arua, você sabe bem, cara. Você não é, você já é malaco velho. Você já é malaco velho. Você sabe que, pô, você chega em evento ali, a galera quer quer cantar de galo. Fala, Moisés.
 
 
-                        1:46:00
-                        que em breve você vai receber os próximos passos, tá? Fica tranquilo. ASA subindo 388. Mercado veio no movimento de queda, agora lateralizando perto dessa região de 14:30. Próxima instências que eu tenho, média de 21 e média de 50, tá? R$ 16,11, 1805. São as próximas existências. >> [suspirando] >> Bravo subindo 4,40, Natura subindo 4%,
+                        1:42:12
+                         Quais médias eu uso aqui, ó? Deixa eu abrir para você, ó. Esse aqui é tudo que tem no meu gráfico, ó. Então, eu tenho uma média móvel exponência. Tá vendo aqui em cima, ó, do lado? Aqui, ó. Tá vendo? Aqui, ó, em cima aqui, ó, onde eu tô apontando. Então, aqui, ó, média móvel de 21 períodos exponencial, média móvel aritmética de 50, média móvel de 200 aritmética.
 
 
-                        1:47:29
-                        Bif subindo 3,46, Martit subindo 3,23. três, tá? Smart Fit, eu acho que vale destacar papel tá com uma recuperação no price action bem interessante, tá superando 1940, a gente tem 26,20 ali como próxima resistência relevante. Eu gosto desses movimentos. Não acho ruim não. Mas é isso, tá? O dólar tem o 883. Se
+                        1:42:37
+                         Aí a gente tem VAP, volume profile, vol mensal. E assim, eu coloco um stop ATR aqui quando eu tô com uma operação muito longa, tá? Quando eu tô com uma operação muito longa, eu coloco o ATR aqui na tela pra gente ver onde eu vou colocar meu stop. Eh, minha meu acompanhamento de operação e aí eu coloco análise de variação.
 
 
-                        1:48:48
-                        perder isso aqui, a gente tem 1% de queda em 850. um pouco mais para baixo 1,5 futuro. Tô subindo aí 300 pontos, tá? Lembrando que a abertura do mercado americano é às 11:30. Então, apesar do PC ter saído antes, você só já só vai ver o real reflexo no price action. mais tarde. OK. Enfim, pessoal, vamos seguir
+                        1:42:55
+                         É isso tudo aqui que eu tenho no na minha tela. É pouca coisa até. Ô Aruan, mas realmente isso aí eu não aceito, tá? Eu não aceito. Tipo assim, só quando é lembrancinha, tal. Aí eu, beleza, mas eu eu evito, entendeu? Tipo, ah, o cara quer dar um boné, pô, de boa, valor baixo assim, não tem problema. Mas, mas pô, tem gente que quer dar uns presentes que você fala: "Não dá para aceitar", entendeu? Eu evito, eu evito no máximo assim, sabe? Fala, Danilão, como que você tá, meu querido? Bem demais.
 
 
-                        1:50:29
-                        acompanhando aqui, tá? O importante agora é a gente verificar se ele vai conseguir superar essa média de 200 ou não. Vou subir no meu stop aqui para 400 pontos, tá? Eu quero saber um pouco de vocês, acho que vocês estão muito quietos aí no chat. Quanto que tá Banco do Brasil agora? Então, o Banco do Brasil tá 0,21 de queda.
+                        1:43:50
+                        Vai operar só à tarde hoje, pô. Acho que vai ter um bom mercado hoje à tarde, hein? Boa galerinha, vamos que vamos, hein?
 
 
-                        1:51:08
-                         A gente tem todos e fundos ascendentes, máximas e mínimas mais baixas. Região do 1365 aqui é uma principal região de suporte. Agora E aí,
+                        1:45:05
+                        Mercado derretendo ainda. Rompimento dessa mínima pode abrir espaço pra gente ver uma aceleração no movimento vendedor do índice, tá? Boa. Vou buscar 1% aqui de de 1% e5 de alta do dia, tá? Platamar de 181655. Boa galerinha, tô descendo stop game
 
 
-                        1:53:15
-                        Mas é isso, pessoal. Se o índice superar média Galera, tô esperando aqui o índice, tá?
+                        1:47:43
+                        aqui. Eh, dólar, índice defendendo esse patamar. Tô querendo vender esse dólar aqui com rompimento da VOAP. É a única coisa, pessoal, que juros não tá acompanhando não. Então aqui eu vou vender bem pequenininho. Nie. Fala, Márcio.
 
 
-                        1:54:42
-                        Saíram na média de 200. Boa. É uma boa saída, tá? Eu que tenho mania de tentar segurar mais posições, enfim, eu tento segurar, fazer posições maiores, mas eu entendo quem queira sair agora, não tem problema. Opa, tô falando aqui um tempão e tava
+                        1:50:50
+                        Sim, sim, sim. A gente pegou vários trades hoje. O índice foi 100% positivo. Acho que a gente não levou nenhum stop. Resultado tá de 3.000. É, galera, dólar aqui falhou no rompimento da VAP. Tô zerando ele aqui, voltando a retomar ali a cama da média móvel de 21. Posso até comprar ele, mas não gostei desse movimento.
 
 
-                        1:57:11
-                        sozinho. Eh, galera, eh, eu acabei saindo aqui do índice. Eu espero que vocês espero que vocês tenham conseguido performar bem. E assim, eu coloquei objetivos maiores, tá? Eu tenho esse, eu tenho essa característica de tentar pegar objetivos maiores. Não quer dizer que você precisa, eh, não quer dizer que você precisa ir junto comigo até o meu objetivo final, tá? Não tem problema.
+                        1:51:13
+                         Dólar aqui foi um pouquinho difícil para mim, tá? Tô com 285 só pra frente. Eu só operei dólar e índice hoje, Marci. Esse é o resultado, ó. Tá na tela. Fala, Ismania. Ismênia. Vamos lá. Eh, hack V. Olha, eh, eu não sei se você já tá posicionado em hack V ou não, mas assim, quando a gente olha dentro de tendências, ah, que vem vem apresentando pra gente uma tendência mais lateral nesse ano, tá? Eh, e recentemente ela voltou a trabalhar entre a média móvel de 21 e a
 
 
-                        1:57:47
-                        Isso realmente não tem problema. Tá não, tá não. Então o índice aí, galera, o que eu falo com vocês é o seguinte, assim, vocês não precisam ir até os objetivos finais que eu coloco. Cada um sai ali no momento que acha que é melhor, que acha que faz mais sentido, tá? >> [roncando] >> Então, futuro falhou a média de 200.
+                        1:52:17
+                        de 200 e a de 50, dando um indício mais de lateralização do que continuidade ou reversão aqui de movimento, tá? Eh, como a gente olha topos e fundos mais baixos que os anteriores, menos fundos, a gente olha topos mais baixos que os anteriores, aqui a gente tem mais uma característica de possibilidade de ficar nesse nesse patamar ou até mesmo numa quantidade da queda do que retomada da alta, tá? Então aqui eu só compraria eh que v se ela voltasse a ganhar força acima de 12.85.
 
 
-                        1:59:00
-                        dólar encontrando a região de suporte do 5883. E aí, por enquanto, é isso. Tô atento nesse índice, galera. índice aparentemente querendo fazer uma falha de rompimento dessa média de 200 e acelerar quedas aqui, tá? Petro e Vale. Vamos lá,
+                        1:52:49
+                        Caso contrário, caso contrário, eu ficaria mais na venda mesmo, tá fechado. Eh, se você tiver comprada, utiliza como alvo aqui o patamar de 12.81 e uma parcial aqui na sua VAP. Se você estiver vendida, toma bastante cuidado com o rompimento da média móvel de 200 períodos, tá? Tá, se você quer vender, só venderia ele retomando abaixo da média móvel de 21.
 
 
-                        2:00:21
-                        cara. Petro, a gente tem um movimento de queda, uma reversão de alta para baixa com falha desse movimento R$ 48. Médias alinhadas aqui 3965 é uma região de suporte 36,30. Vale topos e fundos ascendentes, médias alinhadas para baixo, suporte 52,50 e 51,30, tá? Então, médias alinhadas, topos e fundos descendentes, preço perdendo a região dos 5938.
+                        1:53:26
+                        Tá bom. Ô, ô, Márcio, não entendi. Tá tudo certinho aí. E tem um aí com três três dígitos. Como assim três dígitos? Ah, e outra, a gente tinha aquelas posições que a gente tinha feito de vale. Vale, ela chegou a tirar parcial, né? Foi nesse topinho aqui, ó. Lá o resultado do dia. E aí a gente tinha Petro também que acabou colocando a gente tirando parcial também.
 
 
-                        2:00:52
-                        Vale, tem um próximo suporte em 52,50. Na verdade, entre essa região, né, de 51,30 e 52,50. Ja. Veg. Veg, a gente tem resistências de 5282,
+                        1:54:16
+                        Ah, passa de 1000. Sim, sim, sim. É que foi o índice, né? O índice a gente conseguiu pegar super bem. O que eu bati cabeça hoje foi no dólar, tá, Márcio? Hoje, pô, esse dólar aqui nessa abertura aqui, fazendo pivô para tudo quanto é lado, pavio, na verdade, me deixou meio envieszado, tá? Eu cheguei a ficar bem negativo, não bem, né, mas cheguei a ficar um pouco negativo no dólar.
 
 
-                        2:01:56
-                        tá? Papel com uma resistência relevante e agora tem suporte na média de 200 e tem também fundo anterior em 41 e 33. Outras resistências que eu tenho 64,20, 71,30. Então, mercado com uma volta em V. e teste de resistências aqui. M. >> [roncando]
+                        1:54:50
+                        Eh, ó, cadê? É, eu cheguei a ficar dois R$ 2.500 para trás aqui no dólar e aí a gente recuperou tudo. Uai, tá pequena para vocês verem a tela. Deixa eu ver. Você tá vendo pelo celular? Você tá vendo pelo computador? Que aqui eu tô vendo pelo computador, tá? Tá boa. Eu consigo enxergar tudo aqui. Você não acha mais difícil operar os dois ativos? Olha, não,
 
 
-                        2:04:23
-                        >> Por enquanto é isso, tá? Já falou de IRB? Luciano perguntou se eu já falei de IRB. Não, Luciano, eu tava esperando você chegar. Ó, IRB, papel um pouco mais consolidado. Temos uma resistência ali em 63, 75, tá, pessoal? Vou tentar fazer um novo trade aqui no í, tá? Na compra rapidinho, pessoal. Eh, mas em Luciano IB a gente tem um um
+                        1:55:55
+                        não. Eu acho bem de boa, tá? Porque quando você tá operando um, você opera, quando você não tá operando um, você tá operando o outro e assim vai, entendeu? Eu, para mim, para, para mim particularmente é bem tranquilo, galerinha. Me deem dois minutos aqui. Vou aproveitar para pegar uma água e renovar meu café. Tá? Enquanto isso, sem nenhuma posição no dólar. Dólar a gente tá zerado.
 
 
-                        2:05:51
-                        price action mais lateral, tá? entre essa região do 56,30 e a região do 6375. E aí superando 6375, próximos níveis que eu tenho 75 60, vai 71,30 e 75 60 e depois 83 95, tá? Então uma lateralidade superando 6375 72, depois 83. Magalu, Magalu tem uma entrada em 880 no 15. Faz sentido, cara. Magaluno diário. O papel vem tentando sim fazer uma recuperação, mas ele tá meio que voando, né? Não tem um parâmetro muito claro.
+                        1:56:33
+                        Resultado na tela de 285, bem pouco, tá? Estamos com a venda do índice índice retomando aqui. Se ele falhar de novo esse fundo, voltar a ganhar força acima da média móvel de 21 períodos, quem quiser pode até virar mão aqui, tá pessoal? Mas se ele romper e permanecer abaixo da de 21, o alvo segue sendo 181 655, tá? Beleza, me deem dois minutinhos aqui, eu já volto com vocês, galera.
 
 
-                        2:06:36
-                        Eh, você quer fazer uma entrada em 880? Não é a entrada mais confortável do mundo, mas dá para fazer. Só que é importante você ter um stop abaixo do 867. OK. Bom dia, Brunão. Como que você tá? Mas enfim, pessoal, tô posicionado no
+                        1:57:06
+                         Coisa rápida. Fala galerinha, estou de volta com vocês
 
 
-                        2:08:36
-                        índice aqui, esperando para ver se vai ter algum tipo de reação. Não. Tem um microcanal de alta nos 5 minutos do índice. Tem. Tem sim. Aqui que você disse, né? Dá para falar que tem sim. Seria isso aqui, né? É, eu confesso que assim, canais de alta, canais de baixa, eu acabo refinando no olho mesmo, sabe? E aí, pessoal, importante lembrar que daqui a 20 minutos a gente vai ter aí abertura do mercado americano e ali vai ficar um pouco mais claro do que que pode acontecer pra frente, OK? Enfim, pessoal, vamos ver se ganhar o
+                        2:13:30
+                        aqui. Tudo bem? Tudo certo? Tudo em ordem? Pô, galera, esse dólar, esse índice aqui, testando novamente app, voltando trabalhar abaixo das médias móveis de 21 períodos. Vamos junto com esse trade. Que que vocês acham? Opa, aqui, ó. Ar pa pá pá pi pi. Faço assim, ó. T Galera, vou tirar uma parcial desse
 
 
-                        2:10:23
-                        166 e 300, a gente pode ter um novo movimento de alta. Anima, vamos lá. Vocês estão com que posições em aberto? Anima. O papel vem fazendo um movimento
+                        2:14:58
+                        trade lá no 455, tá? Fechado. Opa, coloquei o fone, não coloquei a música. Tá doido. Ixe. Será que acabou a bateria? Eita, acho que acabou a bateria. Calma aí, só pegar aqui um negócio. Pronto. Ó lá, galerinha, mais um trade aqui para nós. É, stop já no zero, tá? Caramba, eu cheguei e já botei um trade aqui para vocês. E vamos que vamos. Hoje
 
 
-                        2:11:29
-                        de queda um pouco mais forte. Tá? Eh, vale destacar para vocês aqui que a gente tem uma região de suporte mais ou menos ali entre 1,95, 2, tá bom? Eh, por enquanto não vejo aí um vetor de alta ainda no papel, segue com topos e fundos descendentes. Resistências que eu tô olhando, média de 50 e média de 200 são as principais faixas de resistência que eu tô acompanhando, OK? E especialmente aqui no caso do índice, vamos ver ali superando a média de 200, a gente consegue fazer essa recuperação. Não.
+                        2:16:03
+                        o dia tá forte. Minha parcel tá no 82 460. Stop no zero já. Tá, galera, como eu falei para vocês, hoje não é dia de ficar deix devolvendo operação, não, tá? Так.
 
 
-                        2:12:37
-                        Então vamos lá. Superar média 200 a gente deve acelerar, tá? Так. Bitcoin, cara. Bitcoin. O que que a gente tá olhando aqui? 2,47 de queda, topos e fundos ascendentes, máximas e mínimas as baixas. chegou a bater 3% de
+                        2:18:56
+                        Fala, Marl. Dei trade eming papéis hoje, pô. Vamos ver junto. Vamos ver juntos. Uai, tirou meu trade aqui. Que aconteceu? Uai, que aconteceu? Cadê meu trade? Ah, brincadeira que pegou no zero. Foi isso mesmo? Bom, beleza. Vamos lá, pessoal. Então aqui e day trade nas ações hoje. Deixa eu ver. Pô, essa veg tá super interessante para fazer um day trade, hein.
 
 
-                        2:13:41
-                        queda. Agora eu acho que assim, vamos lá, eh, pro movimento maior pro movimento maior, assim, Se fazer um trade mais longo no Bitcoin, eu acho que tá um pouco complicado. Agora no tático aqui eu faria uma compra sim. Enfim, pessoal, botei o stop no 0 a z0
+                        2:19:55
+                        Nossa, que vacilo, cara. Eu nem reparei que tinha pego o stop game. O stop game não, stop no zero, né? No game não foi. Ô, ô, Marlit, tô procurando aqui alguma pra gente fazer. Ó, ultrapara aqui, ó, retomando o movimento de alta. Rompimento em 33 pode dar início ao movimento de alta. Deixa eu ver para baixo.
 
 
-                        2:16:01
-                        no inci, tá? No caso do bit, botei lá no stop no 341 960, objetivo 347 980, tá? Dólar aqui no Z0 a Z0. Vou zerar o dólar, tá pessoal? Infelizmente não deu bom aí no dólar pra gente, apesar de ter sido um dia por enquanto bom de índice. É, o mercado, eu tô sentindo também que tá um pouco mais difícil de ler, cara.
+                        2:21:00
+                         Mais fácil, né? Esse índice caindo. Pois é, Raíça. Volatilidade. Nossa, nem reparei. Ô Marl, uma dúvida aqui. Você quer só comprada ou só vendida? Tem alguma preferência? Deixa eu ver essa B3. A B3 eu tô gostando, tá? Galerinha, 10 minutos para abertura, hein? Na verdade, na verdade, calma aí que eu acho que eu confundi.
 
 
-                        2:17:20
-                        A sala vai até que horas, Paulo? A gente vai até 4:30. Beleza. É, eu tô indo melhor no índice do que no dólar. Cara, eu acho que assim, às vezes o que acontece também que a gente fica recioso do de a gente fica recioso de não ter pegado a venda de índice, né? E aí deu esse movimento de volta em V. Perdão, a gente não conseguiu pegar o movimento de queda do dólar e aí tenta pegar uma volta em V.
+                        2:22:00
+                         Não é, hoje ainda é vacilei. Hoje ainda é feriado nos Estados Unidos, só que que acontece é feriado nos Estados Unidos, mas eles vão ter um um momento de abertura, tá? Eh, a única coisa que vai encerrar mais cedo, vai encerrar 1 hora da tarde, então teremos a abertura do mercado americano, sim. Agora às 11:30 e fecha 1 hora, tá, galera? Ô Marley, que que você acha dessa neva aqui, ó, voltando a ganhar força na compra, ó? Topa.
 
 
-                        2:18:00
-                         O índice agora um pouco mais travado também, tá? Acabei saindo no zer a zero aqui. Vou esperar uma melhor definição do cenário. Eu quero saber um pouco de vocês, o que que vocês estão operando, o que que vocês fizeram, como que tá os três de vocês aí. Só um minuto, galera. Galera, fiz uma virada de mão aqui no
+                        2:23:14
+                         Eu topo aqui nela, hein? Vamos lá. Que mais? Rai Drzil não entraria ainda. Vibra não. Energiza não. Guerdal retomar. Ah, deixa eu ver o que mais. Nossa, olha que trade lindo teria dado, cara. Estaria com 600 pontos já. Uma pena, uma pena. chorando pelo leite derramado aqui, literalmente. Pô, me enerva também melhorando bem. Boa. Então, entramos aqui em Minerva e
 
 
-                        2:19:17
-                        índice, no dólar. Basicamente o que a gente começa a ter o índice falhando o rompimento do topo e querendo acelerar esses movimentos de queda. E o dólar aqui quem sabe fazendo essa volta em V, não dando continuidade na queda. É sempre mais difícil ficar fazendo essas viradas de mão para lá e para cá, mas o mercado ele tá ele tá com uma volatilidade mais ampla, porém trabalhando dentro de um range.
+                        2:24:32
+                        Neva. Vamos ver. Fleuri. Fleuri. Ainda não. Fala Carlão. Como que você tá, meu querido? Bem demais. Pô, dia super positivo aqui pra gente. Bom dia, né? Boa. Quem conseguiu pegar essa venda aqui continua vendido, hein, pessoal? Boa. Vamos lá, pessoal. Mercado
 
 
-                        2:19:51
-                        Então, realmente, muitas vezes o que acontece é que você tenta pegar um movimento mais amplo, ele volta, te tira e assim vai. Luquin, eu acho que ano que vem chega a
+                        2:26:59
+                        americano. Deixa eu só pegar aqui. Vamos lá. Futuro do futuro do mercado americano, pessoal, tá apresentando pra gente uma queda nesses últimos minutos. Eh, só pegar aqui. Vamos lá, então. O futuro do do S&P,
 
 
-                        2:20:54
-                        100.000 de novo, esperando petróleo mundo guerra p só em 2030. É assim, a gente tá nesse cenário. O que pode melhorar em termos de notícia é se a gente tiver algum ajuste fiscal um pouco mais forte. Eh, o mercado, apesar também dessa volatilidade, ele tá um pouco em compasso de espera, [roncando] especialmente pela decisão da equipe econômica e todas essas coisas.
+                        2:28:06
+                        pessoal, vem apresentando o movimento de queda, tá? Deixa eu só adicionar isso aqui. E S I e S1. Tá o futuro, o futuro do SNP. Temos aqui do Down Jones. É o IM1. É isso. É. O futuro do Down Jones também apresentando o movimento de queda nesses últimos minutos. Entretanto, eles estão com uma abertura ainda positiva, tá? Então, se a gente olha aqui, a gente continua vendo o mercado americano ainda apresentando pra gente o movimento de um movimento de de alta na abertura.
 
 
-                        2:21:21
-                         Eu acho que são vetores importantes aí que a gente tá acompanhando, especialmente quando tá falando de mercado de câmbio. Se eu pudesse destacar aí quais seriam os vetores, ó, assim, fazendo meio que um guia de bolso, né? O que seria, o que seria fatores favoráveis pra alta do dólar contra o real é caso você tenha uma expectativa de elevação de juros nos Estados Unidos, né, às vezes por uma inflação ainda mais persistente.
+                        2:29:02
+                        Entretanto, o último movimento atual é de queda, tá? Então a gente vê uma continuidade movimento de baixa. Entretanto, eh, movimento de alta no dia, entretanto, no nesses últimos minutos segue sendo de baixa, tá fechado. Olhando pro Vix, Vix volta a ganhar um pouco mais de força na alta. Até por isso que a gente viu o movimento ã mais defensivo ali em relação ao ao índice.
 
 
-                        2:21:53
-                        Se você tiver ainda uma persistência da incerteza fiscal no Brasil, se você tiver algum movimento de aversão global ao risco e desaceleração da atividade econômica no Brasil, o que seriam fatores favoráveis à queda do dólar? Aprovação de um pacote fiscal mais extenso, a PEC de contenção de despesa obrigatória, um diferencial de juros que seria favorável ainda ao Brasil e uma correção do DXY do dólar no no mercado internacional, dólar global.
+                        2:29:41
+                         Dólar também voltando a ganhar força grande parte por conta dessa melhora Dxy. Mas também o do VIX, na verdade, mas também o DXY vem apresentando movimento de alta, tá? Isso aqui tem defendido bastante essa queda do dólar do do dólar aqui para nós, tá bom? Enquanto isso, vemos a abertura do mercado americano no positivo. Apesar da última queda, a gente continua vendo um movimento ainda eh de alta, tá? Ouro também defendendo bastante nesses últimos dias. Prata e petróleo.
 
 
-                        2:22:27
-                        Eu acho que esse é o esse é o balanço de forças. Algumas coisas pesam um pouco mais, outras coisas pesam pouco menos em diferentes momentos, tá? Beleza? Então assim, para quem gosta também de acompanhar notícias, acho que esses são vetores importantes. Ó, eB suportes aqui em R7,90,
+                        2:30:09
+                         Petróleo principalmente, né? Hoje petróleo só caindo. Eh, infelizmente isso é assim é é ruim para nós, mas ajuda a melhorar bastante as expectativa de inflação futura, isso ajuda bastante para nós. Ã, que mais? Bitcoin. Bitcoin segue acelerando o movimento de queda. A gente ainda tem uma expectativa de melhora aqui nesse movimento após a defesa no fundo do 59700, mas é um ativo que tá em movimento de queda, já cumpriu aqui 100%.
 
 
-                        2:24:38
-                        resistência em 48,75, tá? Então, R,90 é um suporte elevante, média 245, é uma média importante e depois 4875, OK? Axia no 0 a zero, galera. papel com topos e fundos ascendentes, médias alinhadas para baixo. E aí, nesse momento, vale destacar para vocês que dentre as maiores altas, a gente tem uma brava. Só que brava eh não é como se fosse a maior alta do dia dentro de uma tendência de alta.
+                        2:30:40
+                         H, do ombro, cabeça a ombro que ele vinha se formando, tá? Essa região do 59, ela tende a defender bastante, ã, mas ainda a gente precisa de uma pressão compradora para ter convicção desse movimento, tá? Enquanto isso, lá fora, Dxy no diário segue de alta, VIX no diário deu uma melhorada, mas segue também de alta.
 
 
-                        2:25:30
-                         O papel que tá corrigindo depois de um movimento muito forte, ele tá recuperando depois de um movimento muito forte de queda. ASA tá subindo 4,37, Smartfit subindo 3,80 com fundos mais altos. Natura subindo 3,76. Bif subindo 2,95. Ciaa subindo, opa, CA subindo 2,80 e Pera 273. Nas maiores quedas a gente tem BRAER caindo 580, Santander 3,50, Veg caindo aí os seus 2,15 depois do teste de uma região de resistência importante.
+                        2:31:01
+                         Nasdaq Futuro 2% de alta. O Down Johnis 1% de alta e o S&P também 1% de alta. Tá? Isso aqui tende a movimentar um pouco o mercado neste momento, tá pessoal? Juros aqui também vem apresentando um movimento de defesa nessa movimentação compradora. Pode ser até que, apesar do mercado americano estar indo super positivo, uma melhora fiscal, uma melhora do dos juros americanos com essa queda do dólar, com essa queda do petróleo, tende a adicionar aqui um viés positivo pro nosso mercado, tá? Enquanto isso, vamos aguardar, pessoal, mercado abrindo
 
 
-                        2:27:01
-                        Exatamente. Pessoal, daqui a 7 minutos a gente tem abertura do mercado americano. Vou só ajustar um pouquinho o stop aqui. Vale. Qual que pode ser o fundo do posto? Difícil, hein? Difícil determinar aqui. 52, 50 é uma próxima região, perdão. Suporte relevante que eu tô enxergando por aqui. Para mim é uma próxima região do suporte relevante.
+                        2:31:36
+                        agora. Vamos só ver aqui como que vai ser essa abertura e aí a gente já aplica mais algumas operações aqui para vocês, tá? Fala, Glau bom dia. Tudo bom? Nossa, que triste eu ter ele ter pego
 
 
-                        2:27:39
-                         Tá, vale, tá indo mal com movimento de queda ou minério, prata com uma queda expressiva também acaba prejudicando o papel. Então, hoje tem uma força relativa pior. Eu achei que ia recuperar especialmente ali mais ou menos em outubro de 26, mas não veio, tá? Não veio, realmente. Não, não veio. Enfim, pessoal,
+                        2:32:42
+                        meu stop game aqui. Galera, esse mercado aqui tá acelerando junto com o futuro da SNP, tá? Futuro da SP abrindo aqui, ó, apresentando pra gente uma queda bem forte. Tá bom. Pois é, Xus, você viu? Tô triste, cara. Так.
 
 
-                        2:29:26
-                        mais o quê, galera? Ah, í, infelizmente não deu. Não deu. Quero saber de vocês. Vocês estão operando o quê, pessoal? Como que estão as posições de vocês? O que que vocês estão posicionados? Comentem aí pra gente. tão batendo dólar absorção.
+                        2:34:34
+                        Mar não compra no dólar, pô. Sim, tá apresentando um movimento interessante aqui. Mas assim, vamos esperar abrir o mercado americano. Deixa o mercado dar uma equalizada e a gente já compra. Mas eu gosto sim, mas sim, eu gosto dessa compra aqui. Fala método Orion, na verdade, ã, o não, o [ __ ] não disse não, ele disse sim.
 
 
-                        2:31:35
-                        Vou só esperar agora a abertura do mercado americano e a gente consegue ter uma definição melhor, tá? É, pois é, cara. Hoje índice dólar para mim tá bem difícil. Hoje não tá sendo bom dia aqui para mim, não. Faz parte. Tem dias que são assim, né? Importante a gente manter a cabeça no lugar. >> [roncando] >> Pessoal, 30 segundos para abertura do mercado americano.
+                        2:35:06
+                        Tá, a única coisa que o mercado tava com uma expectativa, né, o mercado abriu já com uma baita de uma euforia, entendeu? sempre tem uma defesa. Ó lá, eu gosto dessa compra aqui do dólar, tá? Defendendo média móvel de 21 períodos, ganhando força acima da sua VAP. Pessoal, Dones abrindo
 
 
-                        2:32:43
-                        Sim, véspera de feriado nos Estados Unidos e na sexta-feira é só meio pregão, né? Vai ser o Thanksgiving, que é um feriado super importante para os Estados Unidos. índice futuro começando a apontar para queda. Vou ajustar aqui daqui a pouco meu tamanho do stop. Se perder a VOAP, a gente pode acelerar, tá? O dólar, eu queria que ele superasse o 91 pra gente ter algum tipo de movimento de avanço.
+                        2:36:43
+                        1% de alta nas Dak também, 1% de alta, mas apresentando já uma defesa nessa abertura, tá? Essa pia ainda não deu as caras, mas olhando aqui pro VIX, Vix também voltando a ganhar força na alta. DXY voltando também a ganhar um pouquinho mais de força na alta. Vamos embora, pessoal. Tô comprado aqui no dólar parcial no 60,5, na máxima do dia.
 
 
-                        2:33:55
-                        Eu tenho lá fechamento anterior em 165, 280, abertura em 164 650. No caso do dólar, se ganhar a região aqui do 5916, a gente pode ter algum tipo de avanço. É, galera, SP abriu em queda, tá? Essa nesse momento caino cerca de 2,49, o NASA caindo 3,68. DXY agora trabalhando 0 a 0, 10 anos caindo 2,11, Bitcoin caindo 3% e o petróleo subindo 1,19.
+                        2:37:15
+                         Eu vou tentar fazer 20 pontinhos nessa operação, tá? Fala, Márcio, alguma notícia? Não, não. O mercado só tava muito eufórico, entendeu? E agora ele apresenta uma defesa. Ô, ô, Márcio, não, não, não, não, não é
 
 
-                        2:34:47
-                        No balanço de riscos aqui a gente tem hoje como maiores contribuidores do IBOV Sabesp, tá? Sabesp tá puxando 121 pontos de índice hoje mesmo papel com apenas 3,96 de participação tá puxando 115 pontos. B3 tá puxando 60 pontos. Eneva puxando 50 pontos eatorial puxando 46 pontos. Nos maiores detratores, Imbra tá tirando 350 pontos de índice hoje.
+                        2:38:24
+                        só isso não, tá? Não é só porque tem um gap que ele tem que fechar, tá? Porque, por exemplo, ali o gap do dia de ontem não fechou, entendeu? Tem vários gaps que não se fecham, não é porque teve gap que ele fecha, mas uma questão que o mercado tava muito eufórico ontem na abertura, na no fechamento, o mercado depois que foi anunciado, foi aqui, ó, por volta de 5:20 da tarde, ele chegou a subir 4.
 
 
-                        2:35:24
-                         Vale tirando 100 pontos. Veg tirando 90 pontos e Petro tirando aí os seus 35 pontos de índice nesse pregão de hoje. Se tiverem alguma outra ação, alguma coisa que vocês queiram que eu dê uma olhada, fiquem à vontade, tá? Apesar disso, o índice tá começando a querer andar ao nosso favor aqui. E o dólar, eu queria ver ele para cima desse 916, pra gente ter uma visão um pouco mais clara.
+                        2:38:50
+                        700 pontos, chegou a dar 2%, de alta, fechou ainda com 2,17 de alta. mercado muito eufórico, com uma alta, com uma abertura já dando mais 3%, é natural que o mercado defenda, entendeu? É natural que o mercado defenda. E também a gente sempre tem aquela narrativa, né, em que Sim. Ô, ô, Márcio, ô ô, galera, meu áudio tá saindo. Eu acho que ele não tá me ouvindo.
 
 
-                        2:37:12
-                        Mas é isso, galera. Vamos ver se vai ter a perda da VAP aqui. >> Hum. Sim, venderia axia e tá uso >> é vag daria para tentar comprar para eneva comprar vibra reduzano. Galera, a tá dando aí cerca de 300
+                        2:39:18
+                         Ô, Márcio, tá conseguindo me ouvir? É exatamente o que eu tô falando. É uma realização após aquela movimentação de alta forte no dia de ontem, no fechamento do dia de ontem, entendeu? É super natural isso acontecer. Ah, então beleza. Ô, ô, Mateus, galera, tô esticando aqui esse trade, tá? Boa. Tirei a parcial. Stop no zero.
 
 
-                        2:38:21
-                        pontos mais ou menos. Vou botar meu stop no 0 a zer, tá? Vocês estão posicionados em algum trade agora que queiram comentar? Nvidíia. Vamos lá.
+                        2:39:56
+                        Ah, beleza. Então, Márcio. Mas sim, é exatamente isso. Mercado depois que teve essa a notícia do [ __ ] ontem, ele chegou a subir 2%5 após a notícia. Com isso, o mercado ficou muito eufórico e abertura com mais 3% é natural que você já começa a ter diversas realizações do mercado, entendeu? Eh, e aí a abertura ainda do do Avista, ele começou a ser tão forte que a gente tinha ação subindo 15, ação subindo 17%.
 
 
-                        2:39:34
-                        É, então Nvidia voltou a acelerar quedas, tá? 8,58 de queda com 16,90 aqui como principal região de suporte. Se perderu o 1690, pode sim ter uma queda mais expressiva. Magalu tá em 880. Então Magalu vem tentando fazer uma recuperação. Papel tem resistência aqui em 11,50, que é esses topos anteriores, que é o topo aqui de fevereiro 26, o topo de dezembro 25 e o topo de outubro de 2025.
+                        2:40:25
+                        Pô, não é por nada não, mas um trade onde você consegue fazer 17% de um dia pro outro não existe, né? Então o que que você faz a partir de um movimento como esse? Você zera, entendeu? E é exatamente o que tá acontecendo agora. Boa, galerinha. Então, mais um trade aqui para vocês. Dólar acelerando movimento de alta.
 
 
-                        2:40:12
-                        Sim, Simone, esse tem sido o principal fator aqui para Embraer no dia de hoje, tá? É o principal motivador de queda em BRAer. Para quem não viu, você tem aí eh Estados Unidos eles propuseram uma tarifa de 10% sobre aeronaves, aeronaves prontas fabricadas no Brasil, que atualmente é isento, mas foi colocada essa tarifa, isso acabou impactando em Braer.
+                        2:40:50
+                        V subindo stop game, tá? Próxima parcial eu vou tirar no 72,5. Mercado americano. Mercado americano DXY demonstrando um pouco mais de cara aqui na alta. VIX também voltando a subir forte, então risco retomando aqui no mercado. Galera busca proteção. Essa pia, apesar da abertura positiva, vem apresentando já uma quantidade de movimento de baixa.
 
 
-                        2:40:37
-                         Embraeram hoje caino cerca de 5,76. talvez tenha sido um movimento de queda forte demais pro que aconteceu, mas ao mesmo tempo eh de alguma forma isso coloca no radar a possibilidade do Brasil sofrer novas tarifas. Muita, em muitos casos, a gente observou que você começa a ter, você tem uma primeira tarifa e depois essa coisa pode se intensificar.
+                        2:41:14
+                         Ã, down Jones, a mesma coisa, tá? Apesar do movimento, a gente olha o conglomerado 1% de alta, ele vem apresentando movimento de baixa também. Nasc mesma coisa, tá bom? Lá fora também, petróleo derretendo, isso tem de aliviar a inflação. O que que faz com a nível de inflação? É um ponto positivo aqui pra gente.
 
 
-                        2:41:03
-                        Então acho que isso é uma um ponto importante, tá? É como se você abre você abre uma porta para essa discussão de tarifas ganhar força, especialmente aqui no Brasil. Tô aqui.
+                        2:41:36
+                         Ó lá, doloretinha, mais uma parcial, ouro continua caindo. Que beleza, hein, pessoal? Mais um trade aqui para vocês. Pode colocar o stop gain ali na máxima anterior. Então, 61,5. Eu vou tentar levar esse trade, olha, eu vou tentar levar esse trade para -1% de alta, tá? 600. Apesar de que esse patamar da média móvel de 250 períodos seja bem positiva para seja bem importante a do 82, tá? Boa.
 
 
-                        2:42:49
-                        Tenda. Vamos lá, Mauro. Cara, tenda, a gente vinha com topos e fundos ascendentes, tá? Papel encontrou suporte na região de 1425 e fez uma tentativa de recuperação. Resistências 18, 30, que é a média de 21 e 24 e 20 que é a média de 50, tá? Então, a gente tem tenda que veio acelerando o movimento de baixo. E agora se perderu o fechamento anterior em 165.
+                        2:42:17
+                         Alguém conseguiu pegar esse trade aqui do dólar, pessoal? Boa, Patrícia, parabéns, hein? Tamo
 
 
-                        2:44:22
-                         5 285 pode acelerar quedas, tá? 165, 285, principal região de suporte. Perdendo isso no índice, podemos ter aí um movimento de queda. No caso do dólar, se ganhar 5916, a gente pode ter uma revisão de alta e resistências para cima disso. Eu tenho abertura lá em 5958, tá? que é o que eu tô observando aqui. Coxinha, vai ser você amanhã no morning
+                        2:43:20
+                        junto. Ond tocou a máxima de ontem? Sim, tocou a máxima de ontem. Exatamente isso. Boa, Mateus. Tá no dólar também. Galera, vai colocando stop game, tá? Stop. Meu stop game aqui tá de 11 pontos. Que loucura. Não. Ô, Flávio, é mais uma realização de lucro mesmo, tá? Realização de lucro mesmo. Nossa, eu tô muito chateado com essa com essa minha venda. Ia pagar 3.
 
 
-                        2:46:03
-                        call? Não, eu vou no morning call na sexta, tá? Eu vou participar do Morning call na sexta-feira. E aí, dólar galera? Tô esperando a superação aqui dos 916 pra gente tentar ter uma reversão para alta. Índice futuro [roncando] com uma série de topos mais baixos anteriores. Ajuste e fechamento entre 165 285 e 165 e 400.
+                        2:44:04
+                        000 pontos, cara. 3.000 pontos ia pagar, mas tudo bem, vamos que vamos. Ã, o método, por que não pagou? Porque eu não, eu, cara, foi um vacilo meu. Eu tava vendido aqui no rompimento da nossa, da média móvel de 21 e aí tava lendo o chat aqui, ele pegou stop game, eu não vi. Aí, pô, derreteu e aí ele acabou pegando, ele acabou pegando no zero meu, na minha proteção, não vendi de novo e o mercado derreteu.
 
 
-                        2:46:34
-                        Para baixo disso, eu tenho lá 164 650 que é essa região de abertura, OK? SNP acelerando bem o movimento de baixa, então 299 de queda é um movimento bem forte. A gente tem BOV que nesse momento tá com topos mais baixos que os anteriores, perdendo a região do 166. Outro suporte relevante que eu tenho, 156 680, tá? Que é o que eu tô acompanhando por aqui.
+                        2:44:57
+                         Acredita? Mas assim, vacilo meu, ainda bem que vocês pegaram. O Márcio não foi por conta da abertura do mercado americano, ele só deu continuidade nesse movimento, tá? O o único movimento que realmente teve impacto em relação à abertura do mercado americano foi o dólar. dólar voltando a ganhar força.
 
 
-                        2:47:06
-                        No caso do índice futuro, se perder o fechamento anterior, eu acho que pode acelerar. Vamos ver, galera. Se perderu o
+                        2:45:17
+                         Então a gente olha aqui o DXY voltando a ganhar força. Ele voltou nesse movimento aqui de alta. A gente viu o VIX retomando o movimento de alta, o Down Jones, o SNP e Nasdaq abrindo com força. Eh, isso fez com que a gente tivesse uma positividade pro dólar, entendeu? Agora, em relação ao índice, o índice ele é mais uma questão de de realização de lucro dos investidores aqui do que o movimento lá fora.
 
 
-                        2:48:40
-                        fechamento do 165, a gente pode acelerar quedas aqui com região de abertura do 164, 650. Banco Central já entrou, vai entrar no dólar hoje? Não. Então os leilões que vão ter não são daqueles leilões que você que você tem um efeito tão grande. De uma maneira geral, o mercado já aliviou bastante a pressão, tá? movida. Vamos lá, Douglas.
+                        2:45:42
+                         Porque quando a gente tava olhando ali, o onde o mercado começou a cair era por volta de 10, era por volta de 11 horas, não era 11:30, entendeu? E um outro ponto super importante que levar legal a gente levar em consideração é que quando a gente olha o futuro americano, ele vinha de uma alta muito forte. Então, os futuros dos Estados Unidos estavam subindo bem e começaram a derreter.
 
 
-                        2:50:00
-                        [suspirando] Cara, a gente tem uma série de topos e fundos ascendentes movida. Se você quiser uma referência de preço, a referência seria 6,75, que é o topo anterior. Superando 67,75, a gente poderia ter uma reversão para alta com objetivo lá em 101, que é média móvel de 50. A média de 21 tá em 723, média de 50 tá em 101.
+                        2:46:01
+                         Então, aquele capital de risco começou a sair do mercado, os investidores aqui também começaram a realizar seus lucros. Fez com que o mercado devolvesse forte, entendeu? O método na verdade não, né? Ontem era feriado de ação de graça nos Estados Unidos, é um dos principais feriados que a gente que o americano leva em consideração, tá? Então, na verdade, ele eles realmente estavam de folga ontem.
 
 
-                        2:50:37
-                        OK. Por enquanto. Então, brata, eu assisti só cinco episódios só, cara. Eu gostei, mas eu confesso que para para esse tipo de de filme, série, é, eu tenho que ter mais paciência. Eu perco a paciência fácil, entendeu? É, galera, no pessoal, vou liberar vocês para almoço, mais tarde a gente volta, tá bom? Muito obrigado, desejo um excelente almoço para vocês.
+                        2:46:29
+                         Galera, vou tirar mais um lote aqui desse desse dólar na mínima de ontem, tá? 5608, tá? E tô subindo o nosso stop. Operação, operação aqui com 30 pontos e a o nosso stop com 20 pontos e meio. No. Ah.
 
 
-                        2:51:28
-                         Tive dificuldade aí para poder fazer os trades de hoje, mas cada dia um dia. Ontem a gente foi super bem, então é isso, faz parte. Beleza? Excelente almoço para vocês. Até daqui a pouco. Obrigado. Fala pessoal, boa tarde. Como é que
+                        2:48:54
+                        Boa. Belezinha, pô. Galerinha, aí curtiram hoje? Ai, vamos ver o resultado que a gente teve. Então, no índice a gente teve um resultado de R$ 2868. Na doleta, por enquanto, R$.700, com algumas operações em aberto. Com algumas operações, não, com uma operação em aberto. Bom, eu acho que eu vou ficando por aqui, hein, galera.
 
 
-                        5:11:23
-                        vocês estão? Tudo certo? Voltando aqui. Índice hoje operando agora com uma alta de mais de 1%, 1,16 e o dólar indo na contramão, né? Uma queda de quase 1,5. Tão conseguindo me ouvir direitinho, galera? Lincoln, qual que é a sua dúvida, meu colega? Você, se você recebeu as premiações, uma das premiações diárias, você provavelmente deve ter recebido um e-mail, tá? Com as orientações, tá bom? Boa, pessoal.
+                        2:49:31
+                        Fechado. Acho que eu vou ficando por aqui. Deixa eu só ajustar aqui. Vou só deixar ajustada aqui na tela. Stop game. Então, coloquei com a perda do patamar ali da sua. Ah, pessoal, tô saindo desse trade. Tá ótimo. Deixar aberto para qu R$400 no dólar, R$ 800 no índice. Tá, galerinha, eu vou ficando por aqui. Tamo junto.
 
 
-                        5:12:22
-                        Então, nesse momento, nós temos Petro subindo 1,87, Tubindo 03, Banco do Brasil 3,30 de alta, Bradesco quase 2% de alta e Vale subindo 2,25, recuperando parte da queda de ontem, tá? Os Deis hoje operando com fechamento de curva. Então daí 29 e 31 fechando em 1% 33 é 33 e 35 também cerca de 1% de fechamento na curva, tá? O índice aqui no 3 minutos tá batendo agora na mínima da semana passada ali perto dos 167.
+                        2:50:13
+                         Tenho todos uma ótima continuação de dia. Bom almoço para vocês. Se a gente não se vê mais, bom final de semana. Tamo junto e até a próxima. Valeu, grande abraço, pessoal. Parabéns pelo resultado e nos vemos na segunda-feira. Valeu, pessoal. Um beijo, um abraço e até a próxima. Ciao. Ciao. Fala pessoal, boa tarde. Tão conseguindo
 
 
-                        5:13:11
-                        300, tá? O ideal é esperar aqui um, nem que seja uma pequena correção, tanto no índice quanto no dólar, para tentar pegar uma operação nos dois, tá? Comentem aqui comigo como é que está aí o dia de vocês, pessoal. Eu sei que as pessoas começaram a receber esses comunicados via e-mail, tá, Lincoln? Se você não não recebeu ainda, tenta falar com seu assessor, algo nesse sentido, vê se tá tudo certo mesmo, tá? Ó, a gente está tentando corrigir um
+                        5:15:04
+                        me ouvir? Me ver direitinho? Tudo certo, gente? Que volatilidade, hein? Que volatilidade nesse mercado. Achei que, confesso que ontem e hoje fui surpreendida, tá? Como nós não temos o mercado americano, achei que hoje ia ser mais paradinho. Como é que foi aí para vocês, galera? Conseguiram operar bem? Nova casa.
 
 
-                        5:14:41
-                        pouco. Vamos ver se a gente consegue pegar alguma operação nele. lá fora nós temos não tá funcionando, nós temos Sen caindo 1,7, Dow Jones caindo 0,60, corrigindo parte da queda, mas ainda operando em campo negativo e NASDAQ caindo mais de 3%, tá? Pessoal, tô pensando aqui, dependendo de
+                        5:15:55
+                        Conseguiram operar bem, pessoal? Voltei. Acho que voltei. Voltou agora. Não voltou. Deixa só ver o negócio aqui. Boa tarde, Danilo, André, Alex, Alaninha. Boa, pessoal.
 
 
-                        5:18:05
-                        como fechar e tentar fazer uma compra no índice. acima desse 300 aqui. Mas o que me deixa um pouco desconfortável são esses últimos pavisos que ele deixou aqui no 2 minutos. Tá, tá tão interessante não. Eu opero há 6 anos. O Lincoln, qual que você tá falando? Do índice ou a Kira ou do dólar? Deixa eu ver aqui uma coisa.
+                        5:19:27
+                        Vou ver se para virou bastante, né? de manhã. Hoje nós tivemos então um pouco do mercado americano e agora a liquidez já vai diminuindo. Tivemos pressão aí em relação ao ao petróleo que traz pressão na petro. Preço do minério também pressionando vale. Então ajuda a explicar um pouco desse movimento, tá? Boa, Márcio, parabéns. No baita trade.
 
 
-                        5:19:00
-                        Ó, maiores altas hoje nós temos brava subindo 6,20 CS. Coan subindo cinco, Smartfit subindo 4,5 IASA 416 BR caindo 47 Samb caindo quase 4% Vivit 2% de queda e Veg caindo 1,65 tá em pontos Vale hoje tá colocando mais de 380 pontos no índice Petro 4 230 e Sabesp 130 pontoser tá retirando aí cerca de 260 pontos no índice, vegue cerca de 90 pontos e Viv 40 pontos.
+                        5:20:07
+                        Já encerrou? Já encerrou ou ainda não? Me conta. í zerou toda a alta do dia de hoje. E olhando aqui, galera, o Ibob no diário, ele fez uma movimentação muito interessante, tá? Ontem nós tivemos uma
+
+
+                        5:21:11
+                        alta bem expressiva. Hoje o dia também começou mais animado. E aí o Ibovespa no diário ele bateu exatamente na média de de 50 dias, na média de de médio prazo. Não conseguiu romper essa região de resistência próxima dos 184.000 e 200, 184.300. deixou esse pavio maravilhoso, tá querendo deixar esse pavio maravilhoso aqui no diário, tá mostrando de fato uma rejeição aí por parte dos compradores.
 
 
                         5:21:45
-                        Então, tô tentando entender também. Hoje nós tivemos alguns dados aí referente à economia americana. No. Mais alguma coisa, galera? Querem
+                        Os compradores até tentaram levar esse patamar de preço, mas os vendedores acabaram ganhando aí essa esse cabo de guerra, vamos dizer assim. Essa região do do 200, 300, galera, ela tá bem próxima desse topo aqui, que foi uma resistência super importante, eh, em, perdão, desse fundo aqui, na verdade, o fundo dessa congestão ali em setembro.
 
 
-                        5:23:39
-                        que a gente analise algum papel? Да. tentar pensar em fazer um contratendência aqui nesse índice, tá? Deixa eu ver quanto que seria o tamanho desse stop. 350 pontos. Esperar, galera.
+                        5:22:13
+                        em setembro, tá trazendo aqui para vocês, o índice, ele ficou basicamente o mês inteiro operando entre esse patamar dos 189.800 e essa base aqui do 184. Então essa região de suporte em setembro agora ela vira uma região de resistência. É justamente isso que nós chamamos de troca de polaridade. O que que é isso? uma resistência rompida vira um suporte e um um suporte rompido vira uma resistência.
 
 
-                        5:24:55
-                        Vou esperar. Realmente tá meio bem desafiador, tá? É, na verdade, a gente tá tendo hoje uma redução aqui do prêmio de risco doméstico. É uma coisa muito mais local do que macro. uma vez que lá nos Estados Unidos nós estamos tendo uma queda mercado americano. Lembrando que amanhã e quinta e sexta-feira a gente não vai ter pregão, tá? Por conta do Thanksgiving, né, o dia de ações de graça e tudo mais.
+                        5:22:48
+                         Então, não é à toa, né? não é simplesmente eh uma região de preço. Tem vários outros fatores que mostram porque esse patamar, essa região é uma região mais forte mesmo. Foi foi suporte em setembro e agora também eh o encontro da da dessa média aí de 50 de 50 dias, tá? Então, de fato, para que a nossa bolsa retome fluxo comprador mais consistente, precisa superar esse patamar dos 184.
 
 
-                        5:25:52
-                        Então são algumas algumas notícias vinculadas à questão fiscal, né? A quem pode assumir o o Ministério da Fazenda, alguns nomes ganhando mais força e aparentemente isso agradando, né? indo mais de encontro ao que o mercado julga ser o melhor. Então é basicamente isso, é algo muito mais local do que uma melhora macroestrutural, tá? Um ponto também que é bom a gente pensar é que a nossa bolsa ela ela é muito dependente do fluxo estrangeiro e como amanhã eh vai ser feriado nos
+                        5:23:27
+                        000, mais ou menos, tá? Pode ser isso sim, tá, Luía? Pode ser isso sim, né? Ontem nós tivemos ao longo de todo dia eh notícias sendo vinculadas a respeito de quem poderia ser o novo ministro da fazenda. acabou que o [ __ ] ele acabou confirmando no final da depois do fechamento do pregão de que de fato ele iria assumir esse cargo. Então pode ser que hoje pela manhã a gente ainda tivesse um resquício dessa animação do mercado que aparentemente gostou desse desse nome.
 
 
-                        5:26:58
-                        Estados Unidos, é amanhã e sexta-feira, pode ser que nós tenhamos aí uma antecipação de encerramento, né, de posições, ajustes e tudo mais, tá? São algumas teses que, ao meu ver, fazem sentido, tá bom? Ah, galera, eu vou tentar fazer essa
+                        5:24:04
+                         E aí começa a entrar vários vários fatores, né? como já tinha sido precificado. Quem colocou aí o lucro no bolso, começou a realizar hoje pela manhã durante basicamente umas du 3 horas, nós tivemos eh o investidor estrangeiro, o investidor americano operando até mais ou menos 1:30. Depois esse investidor a bolsa lá fechou, então esse investidor saiu.
 
 
-                        5:28:50
-                        venda no índice, tá? Eu vou vender cinco contratos. É um stop aí de 300 pontos. Vamos ver. é contra tendência, então de fato é mais arriscado. Ah, deixei ali
+                        5:24:26
+                         Então ajuda também a reduzir um pouco aí a quantidade de contratos. Vencimento de opções também, isso ajuda a ter uma realização maior. Eh, Petro sendo pressionada por questão de de preço do petróleo, Vale também sendo pressionada por questão do preço do minério de ferro. Então, todos esses fatores em conjunto acabam eh trazendo aí esse essa devolução, vamos dizer assim, dessa dessa alta do dia de hoje, tá? Se a gente olhar aí, o Ibovespa subiu basicamente 6% de somando a alta de ontem e de hoje, né? Então, corrigiu aí parte, porque se nós olharmos aqui os
 
 
-                        5:30:40
-                        uma praticamente meu alvo tá ali na na mínima do mês anterior. São quase mais ou menos 450 pontos, tá? E quer dizer, meu alvo não, minha parcial. Aí o meu outro alvo eu deixei mais ou menos nesse topo aqui, nesse último topo aqui do 2 minutos, no 166. 570 dá mais ou menos 600 pontos. Então, se a gente levar em consideração um ao final, é mais ou menos dois para um.
+                        5:25:09
+                        DIIS, pessoal, os DIIS hoje eles seguem com movimento de fechamento de curva bem expressivo, tá? DI29 fechando a curva em 3,45, o DI31 fechando em 3%, o 33 em 2,70 e o 35 em 2,45. Então, se fosse, se nós formos, fôssemos analisar somente a questão aí do da taxa de juros, isso estaria fazendo preço para cima, né? Mas não tem como nós analisarmos isso de maneira tão isolada.
 
 
-                        5:33:26
-                        vai até os 167, 547. É, se for lá vai me stopar. Mas de fato a tendência de hoje ainda segue sendo uma tendência de alta, né? Esta minha operação é uma operação contra tendência, então tem seus riscos. É mais questão interna, ô Víor.
+                        5:25:50
+                        Exatamente. Então, exatamente, Lu. Então, foi basicamente aí toda essa essa junção aí de fatores, tá? O índice financeiro hoje, nesse momento, subindo 1,60, o IMAT subindo 0, perdão, caindo 0,43, Imobindo 3%, subindo 3%. Então, subindo 3,10, Small Cap subindo 1,80. e utilites subind no 08, tá? Então temse sim o projeto de nova bolsa, né? Hoje inclusive nós fomos lá na A5X
 
 
-                        5:36:52
-                        Algumas notícias de de possíveis nomes, né? Alguns nomes ganhando mais força em relação a assumir o Ministério da Fazenda. Algumas novidades também em relação ao ajuste fiscal. Isso acaba tirando prêmio de risco, né? Então, eh, os DIIS tendem a fechar, o dólar também tende a se desvalorizar e a bolsa tende a a performar melhor, tá? É, mas foi algo bem marginal. Nasdak,
+                        5:26:57
+                        que pretende começar os seus trabalhos em meados do ano que vem, tá? foi bem legal, bem interessante. Eh, eu acho que isso só tende a agregar ainda mais para para pros investidores, né? Eu acho que nós PF PFs, a gente acaba ganhando com essa disputa aí de mercado. Então, o projeto deles tá bem legal, tá bem interessante.
 
 
-                        5:38:08
-                        querendo ou não, ainda tá com uma queda de mais de 3%. Acho que é um movimento mais técnico do que de fato uma melhora estrutural, sabe? E assim, no geral, o sentimento macroeconômico, ele tá negativo, ele segue negativo. E como amanhã é feriado, faz sentido pensar que algumas pessoas, né, como instituições possam estar eh se desfazendo de posições, né, como amanhã e sexta-feira vai ser feriado.
+                        5:27:25
+                        Eles inicialmente vão ser uma bolsa focada em derivativos. Então vai ser bem bem interessante ver como é que vai ser essa atuação, tá? Olha,
 
 
-                        5:38:57
-                        Então, essas negociações só retomariam na segunda-feira. pode estar tendo um desmonte mesmo de posição, principalmente porque, né, tem-se hoje o Trump anunciou algumas novas tarifas, pode ser que ele faça outros anúncios, então a incerteza, a incerteza vai ficando cada vez maior e então é melhor talvez se desfazer dessas posições do que ficar nesse limbo nos próximos aí quatro dias, né? Não entendi. Ô Simone, o que que você
+                        5:28:47
+                        essa foi uma dúvida que realmente surgiu lá, Moisés. Vamos lá. Basicamente, eles também já estão tendo integrações com os principais com as principais plataformas aí de operação. Então, eles vão ter eh, vou dar um exemplo, o índice, eles não vão ter o infot, eles não vão ter o o win, por exemplo, eles vão ter um índice deles.
 
 
-                        5:41:06
-                        quis dizer? Não entendi o que que você quis dizer. Boa, Antônio. Galera, o índice
+                        5:29:10
+                        Mas como é que você vai conseguir operar isso? dentro do próprio profit, eles já estão em conversa aí com a analógica e tudo mais. Da mesma maneira que você troca um ticker, eu tô aqui no gráfico olhando o índice. Eu vou lá e quero olhar. Vale, vale três. Da mesma maneira que eu tô trocando um ticker para sei da minha visualização do índice pra vale, você vai também conseguir mudar de bolsa.
 
 
-                        5:43:03
-                        beliscou ali o nosso stop, né? Será que ele tá numa congestão? Pode ser. Alguém nessa venda comigo, pessoal, ou não? Ei, Cris, como estás?
+                        5:29:38
+                         Então, se eu estou operando o índice win da B3, não quero mais operar o da B3, quero operar o da 5x. Aí vai ter o ticker do índice que corresponde, né, ao mini índice lá da A5X, que vai ser um outro código, entendeu? Ficou claro? Eu acho que Ítalo foi mais uma realização mesmo, tá? Ao meu ver, foi muito mais uma realização de lucros do que E pode ser também esse.
 
 
-                        5:44:47
-                        É, galera, não tá interessante não. Se esse me stopar, eu vou aguardar um pouco. 15 minutos. Deixa eu ver. É, de fato, principalmente esse último candle aqui, né, que fechou no 15 minutos, ficou bem interessante para nós que estamos vendidos. O ideal é que ele consiga voltar a operar abaixo do 300. Aí eu consigo ficar um pouco mais confortável na operação.
+                        5:30:25
+                         Eu acho que é isso. Subiu no ato. Como é que é? subiu no ato, caiu no fato. É isso. Subiu na especulação em relação a quem poderia ser o novo ministro, acabou se confirmando. Pessoal surfou essa especulação, surfou essa onda, colocou o lucro no bolso e acabou. Eu acho que é isso, é isso que explica, principalmente essa correção tão, tão drástica, não, não vai ser o mesmo, vai ser o mesmo, tá? É, subiu no boato, caiu no f Isso.
 
 
-                        5:45:51
-                        Por enquanto tô passando um calorzinho. Bom, galera, acabei voltando aqui. O
+                        5:31:09
+                         Falei errado. Exatamente. Foi o que a gente viu ontem. Subiu no boato e caiu no fato. Foi isso. Caiu tal. Não, porque t foi uma notícia ruim, foi porque como já se concretizou, quando estava sendo boato, ainda tinha um prêmio de risco, ainda tinha literalmente um risco de de você acreditar nisso.
 
 
-                        6:04:55
-                        índice acabou me estopando, né? Infelizmente. Eu tava ouvindo aqui de manhã, parece que Costinha hoje também não foi um bom dia para ele no índice, né? Isso. Inclusive para mim agora tá dando uma nova compra, tá? In tá dando uma
+                        5:31:32
+                         Eccaro tava tinha uma especulação tanto pro lado de que ele poderia confirmar, quanto pro lado que ele poderia declinar o convite. A partir do momento em que ele confirmou, não era mais um boato, era um fato. Então, quem pegou lá embaixo, cara, realmente confirmou e tal, vou colocar no bolso. E é isso aí.
 
 
-                        6:05:59
-                        nova compra, o dólar tá dando uma venda. Tentar ter esse dólar aqui. Vamos ver. dólar. Não vou tentar fazer parcial não, tá? Algum papel, galera, que vocês gostariam
+                        5:31:50
+                         É o que para mim é o que mais explica esse essa movimentação, tá? É, agora o mercado tá completamente lateral, né? Índice, volume baixíssimo. O dólar até pode estar dando uma venda, tá, galera? Mas assim,
 
 
-                        6:07:45
-                        que a gente fizesse a análise? tava nele agora. É, índice agora tá subindo mais lentamente, já é esperado, né? A tarde seru um pouco mais devagar. Achei que ele ia conseguir, né, se segurar nessa região de resistência aqui da semana passada. Não conseguiu. Era uma operação mais arriscada, era uma operação contra tendência.
+                        5:33:21
+                        stop caríssimo. Caríssimo, caríssimo. M. É, agora os stops mesmo pegando a favor da tendência, os stops estão bem Tem caras agora. M.
 
 
-                        6:08:43
-                         Agora a gente tá posicionado somente no dólar mesmo. Tá um minuto, galera. Gente, eu perdi meu óculos.
+                        5:35:24
+                        Ai, que bom, Moisés, que bom. E agora você tá fazendo testes. Como é que é? Isso, exatamente. Vai testando aí. Deixa eu ver aqui.
 
 
-                        6:17:03
-                        Não sei o que aconteceu. Não sei. Aura Sandra, deixa eu ver aqui. Aura hoje tá subindo 1,70. ainda não conseguiu confirmar essa região aqui do 117, 116 como um pivô de baixo, né? Apesar dessa leve alta no dia de hoje, a tendência do papel ainda é uma lateralização, tá? Mas me chama a atenção o fato de que o papel já está operando abaixo da média de 200.
+                        5:36:49
+                        Ó, maior alta hoje tenda subindo 11.6. Rap vida Vida 10,30 de alta e Magalu 8,40 de alta. Maiores quedas nós temos Natura Caino 5,70, vibra 5%, Petro 3 4,30 e Petro 4 36,60. Em pontos Axa puxa o índice 280 pontos para cima, B3 270 e Bpac 160. Petro 4 puxa esse índice 500 pontos para baixo, vale 450 pontos e Petro 3 370.
 
 
-                        6:17:57
-                        Então ele operando abaixo desse patamar de fato chama a atenção. Sim. ideia. Não, atenção, porque não houve essa
+                        5:37:28
+                        Então, os maiores pesos do índice hoje com uma queda relevante é o que tá pressionando nosso mini índice nesse momento. Maga louca. Gostei. Gostei do Maga Louca. Deixa eu ver. Banco do Brasil. Ó, Banco do Brasil voltou a operar acima dessa região de suporte importante, tá?
 
 
-                        6:19:08
-                        confirmação do pivô de baixa. Então, assim, é como se fosse um alívio momentâneo, mas o fato de que ainda opera abaixo dessa média de 200, eh, o que que acontece? O papel ele tá numa tendência lateral, mas com viés um pouco mais negativo, justamente porque ele tá operando abaixo das três médias, entendeu? É esse o ponto.
+                        5:38:33
+                        Mas tá querendo, tá querendo deixar com um pavio bem expressivo aqui no dia de hoje. Eu esperaria para ver como é que o Banco do Brasil vai se comportar aí na próxima semana, porque se vier perder essa região dos 16 e 30 mais ou menos, pode ter espaço para flertar ali com os 14 de novo. Talvez uma operação um pouco mais curta aí de swing trade.
 
 
-                        6:19:38
-                        Se você falasse assim: "Não, você tem o papel vai subir ou vai vou cair?" Vou falar, eu vou falar: "Não sei, mas se a minha vida dependesse disso, eu acredito que tem mais chance do papel operar no movimento de queda, entendeu? Por quê? porque ele está operando abaixo das três principais médias no long na as a média curta, a média de médio prazo e a média de longo prazo estão acima do preço.
+                        5:39:03
+                         Agora, se romper essa abertura de hoje e conseguir realizar máximas e mínimas mais altas nos próximos dias, vai ter espaço para testar esse patamar entre os 20 e o 21, tá? É, infelizmente
 
 
-                        6:20:06
-                        Então isso me chama a atenção nesse sentido, tá? Brava. Deixa eu ver. Brava.
+                        5:40:33
+                        estopou aí esse dólar. Vendeu no 181. Nossa, que trade, hein? Que trade, meu amigo. Pessoal, eu vou lhe renovar meu café e
 
 
-                        6:22:05
-                        Brava hoje tá subindo aí quase 7%. Mas a tendência do papel ainda segue sendo uma tendência de baixa bem bem forte, tá? O papel tá na sua mínima histórica depois que ele perdeu principalmente essa região aqui dos 13, que foi um fundo em 2025, 1340 mais ou menos. Isso chamou atenção e de fato a eh acelerou essa queda.
+                        5:41:35
+                        já retorno com você. Boa. Voltei aqui, galera.
 
 
-                        6:22:32
-                        Esse essa alta de hoje para mim ela é muito mais um repique técnico do que de fato uma melhora estrutural, tá? Não, até quem sabe uma realização aí de lucros por parte dos vendidos, enfim, o cenário do papel ainda é um cenário bem bem desafiador, tá? paraa gente traçar aqui em brava os próximos alvos. Os próximos alvos a gente teria que pegar um fibo nesse.
+                        5:46:12
+                        É, o chat do YouTube, ele bloqueia mesmo. O Moisés algum papel, pessoal, que vocês queiram que a gente dê uma olhada? Saudade de uma viagem. Viajar é bom, né? Mas voltar para casa também é bom. Eu tava com muita saudade dos meus dos meus filhos peludinhos. Ó, galera, índice
 
 
-                        6:23:23
-                        Vamos ver aqui. Tem um alvo ali mais ou menos na região do do 10,80, seria os 38.2 do Fibo, tá? Basicamente, para swing trade. Deixa eu ver. Então,
+                        5:48:41
+                        batendo no 1% de queda nesse momento. Essa média aqui de 21 minutos, ela tá pressionando o preço para baixo. Что? Exatamente. Agora os gringos estão indo
 
 
-                        6:24:29
-                        YouTube não acho tão interessante, tá? A gente até saiu da nossa posição de compra de tubo que nós estávamos praticamente no zero a zer. O papel ele já opera abaixo das três médias, mas se a gente observar essas três médias elas estão querendo praticamente ficar ficar horizontais. Então isso mostra de fato uma falta de tendência, uma falta de direcional no curto prazo, no curto, no médio e no longo prazo, né? Então, não acho tão interessante.
+                        5:50:30
+                        fazer suas comprinhas, né? Mais algum ponto, galera?
 
 
-                        6:25:05
-                        Banco do Brasil talvez esteja um pouco mais interessante, mas tem um ponto de que tem uma resistência logo ali, né, perto ali dos dos 16. O papel tem que conseguir perder esses 14 para de fato confirmar uma queda, tá? Um um pivô de baixa. Aí esses 14 ele não tá conseguindo romper. Então, se fosse para fazer qualquer coisa em Banco do Brasil, pensando em venda, teria que primeiro perder esses 14 e o stop ideal teria que ficar acima aqui desses 16,50, talvez perto dos 17, tá? foi lá,
+                        5:53:41
+                        E aí, Fala galera, voltei. A gente teve uma
 
 
-                        6:26:37
-                        foi no seu alvo. Gente, estou Inclusive no swing trade hoje nós
+                        6:35:28
+                        simulação de incêndio aqui, por isso que demorou um pouco mais do que o usual, mas já deu tudo certo, tá? Acabou que esse índice de fato fez um repique ali na região do 1% de queda, mas agora a tendência de fato ainda é uma tendência de baixa, né? levando em consideração que ele zerou essa alta aí de mais de 3% que ele tinha no dia e já negativou, tá? Vamos ver.
 
 
-                        6:27:50
-                        lançamos um novo swing trade, uma compra em fleuria acima dos R$ 23 que ainda não foi acionada. Achou, achou, Raí, que eu falei chique. aqui. Bitcoin. Bitcoin tomou, tocou ali na
+                        6:36:03
+                         O dólar ainda no 3 minutos tem utilizado essa média de 50 como uma média, como uma região de resistência. Eu tentei fazer essa venda no dólar fui stop estopada também. Não vou tentar fazer nada agora não. Alguém tá posicionado em algum papel pessoal ou não? Acho que não é.
 
 
-                        6:29:53
-                        mínima de ontem e recuou, mas mesmo assim segue tentando corrigir parte da queda do dia, né? Estamos passando um calorzinho aí nesse
+                        6:37:16
+                        Acho que galera não tá mais posicionada não. Tá vendido no índice. Vendido em que ponto, ô Danilo? Ah, um contratinho só, não, só para
 
 
-                        6:31:25
-                        dólar, hein, galera. E índice não para de subir. Vale, já tá subindo 3%. Petro 1,82. Temos ITube. 1,3 de alta. Banco do Brasil 3,80 de alta e Bradesco R,90.
+                        6:38:45
+                        falar que tá operando, né? Vamos ver. já tá com a meta batida aí no dia. Ja. Ah, boa. Então isso que importa.
 
 
-                        6:33:38
-                        Já olho para você, asa. Então, ASA no ONO cai quase 40%, tá? O papel nos últimos meses ele ficou um pouco mais lateral, mas mesmo assim o viés ainda é o é um viés de queda, tá? O papel, ele de fato ele não consegue romper essa região aqui dos R$ 13, que é um patamar de preço operado pela última vez lá em 2016.
+                        6:41:23
+                        Mais algum ponto, galera? Algum papel que vocês gostariam que a gente desse uma analisada? Comentem aqui comigo. Ercado, agora deu uma travada mesmo, galera. É isso. Comprar o quê, Márcio?
 
 
-                        6:34:12
-                        Então é um suporte muito forte e muito importante no ativo, mas mesmo assim ainda não vejo um cenário de compra, tá? Preço segue pressionado aí pelas três médias, então não faria nada no ativo nesse momento, né? casa o setor aí de consumo, setor de consumo tem sofrido bastante, né? Então, principalmente agora, não é algo que me chama a atenção para uma compra e também paraa venda, como tem esse suporte mais forte, não acho tão interessante assim, tá? Você tem carteira ou queria fazer alguma operação? Eh,
+                        6:44:51
+                        Ah, tá. Não posso não posso comentar sobre BPAC, infelizmente. Deixa eu ver aqui.
 
 
-                        6:35:43
-                        Por enquanto não acho tão interessante não. É, tá, tá, tá estranho. Concordo com você. até mesmo para buscar operações aqui
+                        6:47:10
+                        Vale cai no 2,78. Petro também ca no 2,78. Itub subi no 0,87. Banco do Brasil subindo 0,97 e Bradesco subindo 057. Tá nesse momento, Ibov literalmente no 0 a 0, índice financeiro subindo 1 1,76 e caindo 1,17 subindo 4,57 small caps subindo 2,30 e utilities 1% de alta. Deixa eu dar uma olhada, pessoal. Como é que tá a agenda da semana que vem? Na terça, nós temos Pemar e inflação na
 
 
-                        6:36:53
-                        para swing trade, a gente tá tendo dificuldade, tá? tem um papel que tá muito esticado, o risco retorno não tá valendo a pena ou e ou então eh os stops e os alvos também estão ficando, né, bem bem maiores por causa dessa maior volatilidade que a gente tem observado. De fato, tá bem complicado. no day trade ou no swing trade.
+                        6:48:19
+                        zona do euro e também alguns PMA aqui lá nos Estados Unidos, além do JTS também, tá? Dado de emprego nos Estados Unidos. Na quarta, PIB do Brasil, o ADP lá fora. Quinta-feira, pedidos iniciais por seguro desemprego e alguns dados de PMAI também aqui no Brasil. E aí na sexta-feira o famoso payroll, tá? Então na próxima sexta-feira, dia 4, nós teremos payroll, tá pessoal? Então, esses são os destaques da próxima semana, os principais dados, galera.
 
 
-                        6:39:08
-                        swing, né? Entendi. É, hoje não tá sendo dia para mim não, galera. Topar também não tá interessante não. Fez uma compra ou se fez uma venda em Banco do Brasil. Então, a o que o que eu observei,
-
-
-                        6:40:18
-                        ô Marl, foi algumas notícias referente a nomes para que estão ganhando, né, mais força para assumir o Ministério da Fazenda, algumas novidades referente a a o reajuste fiscal. Então isso acabou tirando o prêmio de risco e trazendo uma melhora marginal também. Um outro ponto que eu também acho que faz sentido a gente pensar, eh, a nossa bolsa, ela é muito dependente do do estrangeiro e amanhã e na sexta-feira nós teremos feriado, né, do Thanksgiving lá nos Estados Unidos.
-
-
-                        6:40:58
-                         Então, pode ser também que hoje nós já tenhamos uma realização de lucros, enfim, de de posição e tudo mais, porque a incerteza, cada um, cada país aí com a sua realidade, mas a incerteza macroeconômica, ela é um sentimento geral. E por exemplo, hoje o Trump anunciando aí essas medidas, essas novas tarifas e tudo mais, pode, muita coisa pode acontecer nesses quatro dias, contando aí com com sábado e domingo, que não tem pregão.
-
-
-                        6:41:31
-                         Então eu acho que as pessoas hoje elas se sentem muito mais desconfortáveis em manter uma posição aí, por exemplo, em quatro dias que ela não vai conseguir fazer ajuste, se manter comprado, enfim, do que assumir o risco de não, OK, prefiro não, talvez surfar uma um uma alta, alguma coisa assim. Prefiro não correr esse risco, entendeu? Então eu acho que pode ser uma realização também devido a essa questão do feriado lá fora, sabe? Mais algum ponto, galera?
-
-
-                        6:47:38
-                        E o dólar passando aí. Seguimos passando um baita calor, hein, galera. Essa é a verdade. Deixa eu ver. É, agora já tá mais pro final. Deixa eu ver. Ah, teria sido uma compra ali nos as mais ou menos às 3 horas, 3:05 no rompimento dos 9:26. Agora acho meio arriscado. Não faria
-
-
-                        6:48:43
-                        não. liquidez vai vai diminuindo. Ну, Um minutinho, pessoal.
-
-
-                        6:58:45
-                        Oi, Marl. Sim, eu te respondi. Você viu? Se não tiver visto, me fala que eu que eu respondo de novo, não tem problema não, tá? Ah, galera, acho que esse dólar vai estopar, tá? Infelizmente, fala, Patti, tudo bem? Boa tarde. Como é que você tá? Pois é, tá complicado. Não vejo nenhuma
-
-
-                        6:59:55
-                        compra nesse momento, não, tá? Não sei se tá falando no day trade, no single trade, mas em ambos dos cenários acho desafiador. Bem desafiador. Tá bastante. Hoje a gente até recomendou uma compra em Fleuri no swing trade nos R$ 23, mas não foi acionado ainda não. Magalu vendeu hoje. É, João, tá passando calor, né? Ah, tá. Você tava na operação, tava
-
-
-                        7:01:10
-                        tinha um papel em carteira e aí realizou, né? Saiu a 907. Entendi. Qual que tinha sido seu preço de compra? Comprou muito bem. Deu para colocar um bom lucro no bolso, João. Não. Ah, não. Mas aí se a gente ficar nessa
-
-
-                        7:02:49
-                        lamentação sempre, a gente nunca vai estar satisfeito, né? Pensa sim. E aí tenta entender o que que te fez sair nessa região. Era um estudo que você fez? Você já tinha programado, saído, não sei, na abertura do dia. Acho que mais do que ficar se lamentando é entender o que o que você fez.
-
-
-                        7:03:15
-                         Se foi um estudo que você fez, cara, tá tudo bem. É isso mesmo. Você seguiu o seu operacional, respeitou o que você havia se proposto, entendeu? É, e pensa, a gente a gente também tá vivendo um cenário de muita incerteza, então prudência é importante. É, é isso. Que bom.
-
-
-                        7:05:52
-                        Não posso falar sobre Bpat, João. Não. É,
-
-
-                        7:06:59
-                        mais algum ponto, galera? O índice foi lá no 250, basicamente controu uma resistência, fez uma correção. Aqui no 2 minutos tá indo até essa média de 50, né? Perto do 166790. Alguém pegou essa venda aí no índice? Boa tarde. Boa tarde. Pegou? Boa, boa, Márcio, parabéns. Como assim? Não entendi sua dúvida. Tô
-
-
-                        7:08:43
-                        nem aí. Não entendi como assim. É, galera, o dólar ele tá com uma certa dificuldade de conseguir romper essa região do 830, né? Nosso stop tá um pouco próximo dessa região. Eu me sentiria mais confortável se o dólar conseguisse voltar a operar abaixo do 820. Acho que não existe isso, tá, Toné? E eu acho que é aquele que combina com o seu perfil, com eh as suas características, com o que você tem de possibilidade.
-
-
-                        7:09:43
-                        Não tem aquele setup mágico, vai depender muito de cada pessoa. É bem é bem individual. Eu gosto de fazer mais operações favor da tendência, então eu tento buscar esse tipo de operacional. Mas assim, igual o dólar, eu tentei fazer essa venda, que era a favor da tendência e tô passando esse baita calor. Mas o importante mais do que ter um setup, um bom setup é você ter um bom gerenciamento de risco, senão não não adianta nada.
-
-
-                        7:11:08
-                        A particular, eu não sou muito de scalpe, não. Prefiro fazer operações mais longas. Não, Eliomar, eu não posso, por questões de regulamentação operar em conta real, tá? Boa tarde, Carlos. Tudo bem? Nada. Ó, o dólar querendo voltar a operar abaixo desse patamar do 820, o que eu
-
-
-                        7:12:14
-                        havia comentado que seria interessante pro nosso cenário. Tá? Uma vez que nós estamos vendidos aqui no dólar, vamos ver nosso preço de entrada tá lá embaixo, lá no 804,5, tá? Ibov hoje subindo 1.7, índice financeiro subindo 2,75 subindo 1,90 imób subindo 2,12 small caps 2,30 de alta e utilities subindo 1,70, tá? índice fez um repique ali na média de
-
-
-                        7:13:35
-                        200, perdão, na média de 50 do 2 minutos. Pode dar uma entrada aí paraa compra, uma compra um pouco mais curta, porque querendo ou não, liquidez vai vai diminuindo, né, ao longo da tarde. Exatamente, Márcio, qual eu falei, pode sim dar uma nova entrada nesse índice, tá? Aí seria buscar um alvo mais curto, ver se vale a pena aí o risco retorno.
-
-
-                        7:14:09
-                        Eu entraria também com uma quantidade de contratos menor. Oh. Sim, o dólar tá consolidando agora.
-
-
-                        7:15:28
-                        Concordo com você. Depois de um movimento mais expressivo aí, principalmente na parte da manhã, basicamente desde 2 horas da tarde, o dólar em consolidação próximo aí desse do 830, entre esse 830 e 810, mais ou menos, um range de 20 pontos. O que a gente pode ver de ouros é o ETF de ouro, ô Eleomar. ou fazer a análise do do ouro lá fora, mas aí aqui na B3 a gente não consegue operar, né? Seria o G, seria o GLD, por exemplo, não seria o Gente, esqueci o ticket do ouro.
-
-
-                        7:16:35
-                        O cha não seria o cha USD. Vale, de fato, tentou romper essa região do 55, fez mínima ali no 54,60 e hoje com essa alta, né, uma alta de 3,5, deixa um candle de força bem expressivo no diário. Apesar disso, a tendência do papel ainda é uma tendência de baixa. O próximo, a próxima resistência estaria ali mais ou menos o 58, 59, tá? Próxima resistência em Vale.
-
-
-                        7:17:37
-                        Os canais de atendimento estão passando aqui embaixo, Ricardo, os telefones, e-mails e WhatsApp, tá? Disponha, Ricardo. índice ensaiou uma retomada aqui da da alta, mas acabou não se não não se confirmando e agora volta a testar a média de 50. Se vier romper esse patamar
-
-
-                        7:18:43
-                        aqui do dos do 700, acaba confirmando um pivô de baixa, tá? Uma correção, pessoal, é natural depois de uma alta tão expressiva assim, um dia, né? Uma alta de mais de 1,5. Foi justamente essa correção que eu estava esperando o índice fazer, se de fato ela se confirmar, mas acabou não acontecendo e me stopando, tá? Ó, pessoal, tava falando, tava no mudo.
-
-
-                        7:21:00
-                        Falei que o o Bitcoin aqui, Bitfoot, ele já tá operando acima da mínima de ontem. Então, pode tentar fechar esse gap de ontem, de hoje para ontem, né? De ontem para hoje. E lá fora o Bitcoin ele marginalmente voltou a operar acima dos 60.000. Tá com uma alta no dia de 0,56. Solana subindo 1,5 e Etheré subind no 07, tá? Mais algum ponto, pessoal?
-
-
-                        7:26:30
-                        Mercado para mim hoje foi bem complicado, tá? Quem conseguiu se dar bem, ter boas operações, parabéns. Não, correção, Luiz, correção. No dia de hoje ele tava subindo mais de um por de um e5, né? Normal e natural acontecer correção no intraday.
-
-
-                        7:27:36
-                        Cirela. Olha o sim. Então, Cela, no ano cai quase 21,5. Acho que tá errado. Pera aí. Tr é pronto. Cela cai na verdade quase 23%, tá? Tem um suporte importante ali nessa região dos 16,50 mais ou menos. Fez um repique nesse suporte, mas não teve força para voltar a operar acima dos 20 dos R$ 21. Tá bom? O papel agora ele tá mais lateral do que qualquer coisa.
-
-
-                        7:28:26
-                         Eu acredito que ele tem mais chance de ficar operando entre esse range dos 21 e 1650 do que de fato romper uma dessas extremidades. De qualquer maneira, o o mais recomendado é esperar mesmo o melhor direcional. Disponha, Taí. Obrigada. Obrigada.
-
-
-                        7:30:52
-                        Pois é, stop. Sempre precisamos trabalhar com stop, né? Deu uma reagida. O dólar também tentando reagir para baixo, ensino, tentando testar aí a máxima do dia. Ja. Vamos ver, galera. Vou liberando vocês,
-
-
-                        7:32:06
-                        tá? E a gente se vê novamente amanhã, tá bom? Muito obrigada. Até mais. Tchau. Tchau.
+                        6:49:19
+                         Mercado mais parado hoje, então vamos encerrando por aqui, tá bom? Obrigada aí pela companhia, um bom final de semana para todos, pessoal. Tchau. Ciao.
 
 
                                             Resuma qualquer vídeo instantaneamente
@@ -2046,8 +1874,8 @@ Tubetranscript.com
 
             // Geo-limit config
             const GEO_LIMIT = {
-                isLimitedCountry: false,
-                country: "GB",
+                isLimitedCountry: true,
+                country: "US",
                 maxFreeViews: 1,
                 visibleGroups: 2
             };
@@ -2154,7 +1982,7 @@ Tubetranscript.com
             }
 
             $(document).ready(function () {
-                const videoId = "AU8GmLgFWVE";
+                const videoId = "6yQVCRrzUj8";
                 const fileVideoId = "";
                 const translateLang = "";
 
@@ -2311,7 +2139,7 @@ Tubetranscript.com
                     throw new Error('Unsupported format. Use "srt" or "vtt" or "txt"');
                 }
 
-                downloadTextFile(content, `AU8GmLgFWVE.${ext}`);
+                downloadTextFile(content, `6yQVCRrzUj8.${ext}`);
             }
 
             // Helper functions for formatting and grouping transcript
@@ -2325,7 +2153,7 @@ Tubetranscript.com
 
             function extractTranscriptFromHTML(withTimecodes){
                 let contentBody = "";
-                const videoId = "AU8GmLgFWVE"
+                const videoId = "6yQVCRrzUj8"
                 const url = `https://www.youtube.com/watch?v=${videoId}`;
                 // contentBody += `${document.title}\n`;
                 contentBody += `${url}\n\n`;
@@ -2372,7 +2200,7 @@ Tubetranscript.com
             }
 
             function downloadSummary() {
-                downloadTextFile(extractSummaryFromHTML(), 'AU8GmLgFWVE_summary.txt');
+                downloadTextFile(extractSummaryFromHTML(), '6yQVCRrzUj8_summary.txt');
             }
 
             async function copyTextToClipboard(text) {
@@ -2935,7 +2763,7 @@ Tubetranscript.com
 
             // Retry summary
             function retrySummary() {
-                const videoId = "AU8GmLgFWVE";
+                const videoId = "6yQVCRrzUj8";
                 summaryLoaded = false;
                 fetchAndRenderSummary(videoId);
             }
@@ -2946,7 +2774,7 @@ Tubetranscript.com
                 summaryLoaded = true;
                 // Hide promo on desktop when loading starts
                 $('#summary-promo').hide();
-                const videoId = "AU8GmLgFWVE";
+                const videoId = "6yQVCRrzUj8";
                 fetchAndRenderSummary(videoId);
             });
 
@@ -2991,7 +2819,7 @@ Tubetranscript.com
             function startProTranscription() {
                 if (proTranscriptionStarted) return;
                 proTranscriptionStarted = true;
-                const videoId = "AU8GmLgFWVE";
+                const videoId = "6yQVCRrzUj8";
                 fetchProTranscription(videoId);
                 gtag('event', 'pro_transcription_start');
             }
@@ -3125,7 +2953,7 @@ Tubetranscript.com
 
             // Retry Pro Transcription
             function retryProTranscription() {
-                const videoId = "AU8GmLgFWVE";
+                const videoId = "6yQVCRrzUj8";
                 proTranscriptionStarted = false;
                 startProTranscription();
             }
@@ -3139,7 +2967,7 @@ Tubetranscript.com
                 }
 
                 let contentBody = "";
-                const videoId = "AU8GmLgFWVE";
+                const videoId = "6yQVCRrzUj8";
                 const url = `https://www.youtube.com/watch?v=${videoId}`;
                 contentBody += `${url}\n\n`;
                 contentBody += `Transcript:\n`;
@@ -3186,7 +3014,7 @@ Tubetranscript.com
                         content += `${index + 1}\n${start} --> ${end}\n${sub.t}\n\n`;
                     });
                 } else if (ext === 'txt') {
-                    const videoId = "AU8GmLgFWVE";
+                    const videoId = "6yQVCRrzUj8";
                     const url = `https://www.youtube.com/watch?v=${videoId}`;
                     content += `${url}\n\nTranscript:\n`;
                     savedProTranscription.forEach((sub) => {
@@ -3196,7 +3024,7 @@ Tubetranscript.com
                     return;
                 }
 
-                downloadTextFile(content, `AU8GmLgFWVE_pro.${ext}`);
+                downloadTextFile(content, `6yQVCRrzUj8_pro.${ext}`);
             }
 
             // Switch to Pro Transcription tab and start generation
