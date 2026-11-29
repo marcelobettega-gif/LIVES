@@ -1,8 +1,8 @@
 VIDEO_ID: zHQcaaU5SuI
 URL: https://www.youtube.com/watch?v=zHQcaaU5SuI
-FETCHED_AT: 2026-11-29T17:02:31-03:00
+FETCHED_AT: 2026-11-29T17:29:09-03:00
 SOURCE: 2outube-form
-TRANSCRIPT_LENGTH: 40439
+TRANSCRIPT_LENGTH: 40867
 
 Transcript
                 Fechamento de Mercado SEMANAL  PARTE 2 27-11-26 SIMH3 ANIM3 ECOR3 MRVE3 WEGE3 PETR4 AXIA3 VALE3 ITUB
@@ -46,6 +46,8 @@ Transcript
                     Whole channel → one file
                     Not now
 
+
+            try{var k="zHQcaaU5SuI",f=JSON.parse(localStorage.getItem('2t_free')||'null'),d=new Date().toISOString().slice(0,10);if(!localStorage.getItem('2t-ent')&&!localStorage.getItem('2t-pass')&&!localStorage.getItem('2t-batch')&&f&&f.d===d&&f.v&&f.v.length>=1&&f.v.indexOf(k)<0){document.documentElement.classList.add('tx-hold');setTimeout(function(){document.documentElement.classList.remove('tx-hold')},5000)}}catch(e){}
 
 2:37 Well, guys, my bad. The internet is acting up here, right? It happened yesterday, as I said, right ? I still analyzed 61 stocks before realizing it was glitching. And now it's happening again. I lost your messages there, you know? Whoever sent a message at the beginning, I lost it okay? There's no way for me to go back there to do it.
 3:03 Let's go straight then, eh, to what matters, right? I'm going to talk about the dollar which is showing a weekly engulfing pattern. Man, what is this, man? Look, weekly engulfing. If it breaks this low here, it sets up perfectly man. It sets up, it looks really good, man. I'll even color it gold. Damn, if it breaks this low here, man, it has everything to collapse and very strongly man.
