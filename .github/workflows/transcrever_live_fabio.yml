@@ -37,14 +37,16 @@ jobs:
           pip install playwright
           python -m playwright install --with-deps chromium
 
+      - name: Validar sintaxe dos scripts
+        run: python -m py_compile transcrever_live_fabio.py formatar_transcricoes.py
+
       - name: Rodar transcrições
         shell: bash
         run: |
           set -uo pipefail
 
-          # Cada site de transcrição recebe até 150 segundos após o comando
-          # de gerar a transcrição. O Python consulta a página a cada 5 segundos
-          # e só considera falha depois desse período.
+          # Seis fontes, com exportação TXT/cópia e validação de conteúdo.
+          # Até 150 segundos por exportação; bloqueios são descartados antes.
           export TRANSCRIPT_WAIT_SECONDS=150
           export POLL_INTERVAL_SECONDS=5
           export MAX_PROVIDER_CYCLES=2
