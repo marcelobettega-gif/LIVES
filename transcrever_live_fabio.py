@@ -194,6 +194,9 @@ def validate_transcript(text: str) -> bool:
 
     text = normalize_whitespace(text)
 
+    if re.search(r'(?i)<!doctype|<html\\b|<script\\b|<style\\b', text):
+        return False
+
     if len(text) < MIN_TRANSCRIPT_LENGTH:
         return False
 
@@ -893,41 +896,178 @@ def try_youtube_transcript_ai(video_id):
 # ORQUESTRAÇÃO DOS PROVEDORES — FINITA, SEM LOOP INFINITO
 # =============================================================================
 
+
+from time import monotonic
+from urllib.parse import urlsplit
+from types import SimpleNamespace
+from playwright.sync_api import TimeoutError as PlaywrightTimeout
+
+PROVEDORES = [
+    ("tubetranscript.com", "https://tubetranscript.com/", None, None),
+    ("2outube.com", "https://2outube.com/", None, None),
+    ("youtubetotranscript.com", "https://youtubetotranscript.com/", r"Paste YouTube URL here", r"^Get Free Transcript$"),
+    ("youtube-transcript.io", "https://www.youtube-transcript.io/", r"Paste your Youtube video link here", r"^Extract transcript$"),
+    ("youtube-transcript.ai", "https://youtube-transcript.ai/", r"Paste YouTube URL or video ID", r"^Get Transcript$"),
+    ("yytranscript.ai", "https://yytranscript.ai/", r"(paste|enter).*(url|link|video)", r"^(get|generate|extract|fetch) (the )?transcript$"),
+]
+
+RESTRICAO = re.compile(r"daily (limit|quota) (reached|exceeded)|(?:limit|quota) (?:has been )?(?:reached|exceeded)|(?:out of|no more|insufficient) (?:credits|tokens)|upgrade to (?:continue|unlock)|(?:sign|log) in to (?:continue|unlock|download|view)|verify (?:that )?you(?:'re| are) human|access denied|too many requests|install (?:our|the) (?:browser )?extension (?:to|for)", re.I)
+PREVIA = re.compile(r"(?:transcript preview|preview only|partial transcript|unlock (?:the )?full transcript|(?:get|download|read) the full (?:version|transcript) (?:by|with|[-–—])|showing (?:only )?the first \d+ (?:seconds|minutes|lines)|\[truncated\])", re.I)
+ERRO = re.compile(r"^(?:error[: ]|no (?:transcript|captions|subtitles)|transcript (?:not found|unavailable)|video (?:unavailable|private)|failed to|something went wrong)", re.I)
+
+
+class RestricaoDoServico(Exception):
+    pass
+
+
+def validar(texto):
+    texto = texto.strip()
+    if (len(texto.split()) < 20 or "\0" in texto or
+            re.match(r"^\s*(?:<!doctype|<html\b|[{[]\s*[\x22])", texto, re.I)
+            or ERRO.match(texto) or PREVIA.search(texto) or RESTRICAO.search(texto)):
+        raise ValueError("Exportação vazia, curta, parcial ou não identificada como transcrição.")
+    return texto + "\n"
+
+
+def visivel(loc):
+    for item in loc.all()[:30]:
+        if item.is_visible() and item.is_enabled():
+            return item
+    return None
+
+
+def controle(pagina, regex):
+    expressao = re.compile(regex, re.I)
+    for role in ("button", "link", "menuitem", "option"):
+        item = visivel(pagina.get_by_role(role, name=expressao))
+        if item is not None:
+            return item
+    return None
+
+
+def checar_resposta(resposta, pagina, dominio):
+    host = urlsplit(pagina.url).hostname or ""
+    if host != dominio and not host.endswith("." + dominio):
+        raise RestricaoDoServico("Redirecionamento para outro domínio.")
+    if resposta is not None and resposta.status in (401, 403, 429):
+        raise RestricaoDoServico(f"HTTP {resposta.status}; serviço indisponível nesta execução.")
+    if resposta is not None and not resposta.ok:
+        raise ValueError(f"HTTP {resposta.status}.")
+
+
+def checar_pagina(pagina):
+    for item in pagina.get_by_role("dialog").all():
+        if item.is_visible():
+            msg = item.inner_text(timeout=2000)
+            if RESTRICAO.search(msg) or re.search(r"sign in|log in|captcha|subscription|upgrade", msg, re.I):
+                raise RestricaoDoServico("Serviço exige login, verificação ou assinatura.")
+    if re.search(r"access denied|just a moment|attention required|too many requests", pagina.title(), re.I):
+        raise RestricaoDoServico("Página de bloqueio ou verificação.")
+    corpo = pagina.locator("body").inner_text(timeout=5000)
+    if RESTRICAO.search(corpo):
+        raise RestricaoDoServico("Limite, autenticação ou restrição informada pelo serviço.")
+    if PREVIA.search(corpo):
+        raise ValueError("A página informa que a transcrição está incompleta.")
+    return corpo
+
+
+def exportar(pagina, prazo, TimeoutError):
+    while monotonic() < prazo:
+        checar_pagina(pagina)
+        txt = controle(pagina, r"^(?:download(?: as)? |export(?: as)? |save(?: as)? )?(?:\.?txt|plain text|text file)(?: \(\.txt\))?$")
+        menu = controle(pagina, r"^(?:download(?: transcript)?|export(?: transcript)?|download options)$")
+        if txt is None and menu is not None:
+            # Alguns sites baixam diretamente; outros exibem opções.
+            try:
+                with pagina.expect_download(timeout=2500) as evento:
+                    menu.click(timeout=4000)
+                download = evento.value
+                if not download.suggested_filename.lower().endswith(".txt"):
+                    raise ValueError("Exportação não é TXT.")
+                return validar(Path(download.path()).read_text(encoding='utf-8-sig'))
+            except TimeoutError:
+                txt = controle(pagina, r"^(?:download(?: as)? |export(?: as)? |save(?: as)? )?(?:\.?txt|plain text|text file)(?: \(\.txt\))?$")
+        if txt is not None:
+            try:
+                with pagina.expect_download(timeout=12000) as evento:
+                    txt.click(timeout=4000)
+                download = evento.value
+                if not download.suggested_filename.lower().endswith(".txt"):
+                    raise ValueError("Exportação não é TXT.")
+                return validar(Path(download.path()).read_text(encoding='utf-8-sig'))
+            except TimeoutError:
+                pass
+        copiar = controle(pagina, r"^(?:copy (?:full )?transcript|copy (?:all )?text|copy transcript to clipboard|copy all|copy)$")
+        if copiar is not None:
+            # Ler apenas o conteúdo da área de transferência após o botão público.
+            origin = "{0.scheme}://{0.netloc}".format(urlsplit(pagina.url))
+            pagina.context.grant_permissions(["clipboard-read", "clipboard-write"], origin=origin)
+            pagina.evaluate("navigator.clipboard.writeText('')")
+            copiar.click(timeout=4000)
+            pagina.wait_for_timeout(500)
+            texto = pagina.evaluate("navigator.clipboard.readText()")
+            return validar(texto)
+        pagina.wait_for_timeout(1200)
+    raise ValueError("Nenhum controle de exportação integral identificado no prazo.")
+
+
+def baixar_alternativo(pagina, video, provedor, timeout, TimeoutError):
+    dominio, inicio, placeholder, botao = provedor
+    url = f"https://2outube.com/watch?v={video.id}" if dominio == "2outube.com" else inicio
+    resposta = pagina.goto(url, wait_until="domcontentloaded", timeout=25000)
+    checar_resposta(resposta, pagina, dominio)
+    if placeholder:
+        campo = pagina.get_by_placeholder(re.compile(placeholder, re.I)).first
+        campo.fill(video.url_do_formulario, timeout=12000)
+        pagina.get_by_role("button", name=re.compile(botao, re.I)).first.click(timeout=12000)
+        pagina.wait_for_timeout(1500)
+        checar_resposta(None, pagina, dominio)
+    return exportar(pagina, monotonic() + timeout, TimeoutError)
+
+
+
+
 def try_all_providers(page, video_id, youtube_url):
+    video = SimpleNamespace(id=video_id, url_do_formulario=f"https://www.youtube.com/watch?v={video_id}")
+    suspended = set()
     for cycle in range(1, MAX_PROVIDER_CYCLES + 1):
-        print("")
-        print("=" * 72)
-        print(f"CICLO {cycle}/{MAX_PROVIDER_CYCLES} — {CHANNEL_NAME}")
-        print("Prioridade: 2outube formulário -> 2outube direto -> TubeTranscript -> fallback")
-        print("=" * 72)
-
-        # 1) Caminho manual confirmado pelo usuário como funcional.
-        transcript = try_2outube_form(page, youtube_url)
-        if transcript:
-            return transcript, "2outube-form"
-
-        # 2) Se o serviço já tiver cacheado o vídeo, tenta URL direta.
-        transcript = try_2outube_direct(page, video_id)
-        if transcript:
-            return transcript, "2outube-direct"
-
-        # 3) Segundo site por formulário, também com >= 2 minutos de tolerância.
-        transcript = try_tubetranscript(page, youtube_url)
-        if transcript:
-            return transcript, "TubeTranscript"
-
-        # 4) Fallback HTTP final.
-        transcript = try_youtube_transcript_ai(video_id)
-        if transcript:
-            return transcript, "youtube-transcript.ai"
-
+        for provider in PROVEDORES:
+            domain = provider[0]
+            if domain in suspended:
+                continue
+            tab = page.context.new_page()
+            try:
+                print(f"Ciclo {cycle}: tentando {domain}", flush=True)
+                if domain == "tubetranscript.com":
+                    response = tab.goto(provider[1], wait_until="domcontentloaded", timeout=25000)
+                    checar_resposta(response, tab, domain)
+                    checar_pagina(tab)
+                    field = find_visible_input(tab)
+                    if field is None:
+                        raise ValueError("Campo de URL ausente")
+                    field.fill(video.url_do_formulario, timeout=12000)
+                    if not click_transcript_button(tab):
+                        raise ValueError("Botão de transcrição ausente")
+                    raw = exportar(tab, monotonic() + TRANSCRIPT_WAIT_SECONDS, PlaywrightTimeout)
+                else:
+                    raw = baixar_alternativo(tab, video, provider, TRANSCRIPT_WAIT_SECONDS, PlaywrightTimeout)
+                # Only explicit exports, never raw page HTML. Some services export without timestamps.
+                clean = normalize_whitespace(raw)
+                if count_timestamps(clean) < MIN_TIMESTAMP_COUNT:
+                    clean = "TRANSCRIPT\n\n" + clean
+                transcript = prepare_transcript(clean)
+                if not transcript:
+                    raise ValueError("Exportação não passou na validação de lives")
+                return transcript, domain
+            except RestricaoDoServico as exc:
+                suspended.add(domain)
+                print(f"{domain}: suspenso nesta execução: {exc}")
+            except Exception as exc:
+                print(f"{domain}: falha: {str(exc).splitlines()[0][:250]}")
+            finally:
+                tab.close()
         if cycle < MAX_PROVIDER_CYCLES:
-            print(
-                f"Nenhum provedor funcionou no ciclo {cycle}. "
-                f"Aguardando {WAIT_BETWEEN_CYCLES}s antes do último retry..."
-            )
             time.sleep(WAIT_BETWEEN_CYCLES)
-
     return None, None
 
 
@@ -1014,6 +1154,7 @@ def main():
                 "Chrome/140.0.0.0 Safari/537.36"
             ),
             locale="pt-BR",
+            accept_downloads=True,
         )
         page = context.new_page()
 
