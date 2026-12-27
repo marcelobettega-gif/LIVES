@@ -1,13 +1,15 @@
 import os
 import re
 import time
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
-from urllib.error import HTTPError, URLError
-from urllib.request import Request, urlopen
-from zoneinfo import ZoneInfo
+from time import monotonic
+from types import SimpleNamespace
+from urllib.parse import urlsplit
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import TimeoutError as PlaywrightTimeout, sync_playwright
+
+import legendas_youtube as yt
 
 
 # =============================================================================
@@ -23,7 +25,7 @@ CONTENT_KIND = os.getenv("CONTENT_KIND", "live").strip().lower()  # live | video
 OUTPUT_FILE = Path(os.getenv("OUTPUT_FILE", "ultima_live.txt").strip())
 
 # Estratégia de descoberta do conteúdo no canal.
-# - latest: primeiro conteúdo válido e não agendado.
+# - latest: vídeo publicado ou transmissão encerrada mais recente.
 # - btg_latest_completed: última live encerrada do BTG, sem limite de dias.
 DISCOVERY_MODE = os.getenv("DISCOVERY_MODE", "latest").strip().lower()
 
@@ -34,12 +36,8 @@ FORCE_RETRANSCRIBE = os.getenv("FORCE_RETRANSCRIBE", "0").strip().lower() in {
     "on",
 }
 
-# O ponto principal desta versão:
-# depois de mandar o site gerar a transcrição, o script NÃO considera falha
-# precocemente. Ele verifica a página a cada 5 segundos por até 150 segundos.
-# Portanto, nenhum provedor de formulário é abandonado antes de 2 minutos.
+# Prazo para cada exportação manual nos sites de reserva.
 TRANSCRIPT_WAIT_SECONDS = int(os.getenv("TRANSCRIPT_WAIT_SECONDS", "150"))
-POLL_INTERVAL_SECONDS = int(os.getenv("POLL_INTERVAL_SECONDS", "5"))
 
 # Evita o comportamento antigo de loop infinito. Se todos os provedores falharem,
 # fazemos no máximo 2 ciclos completos e devolvemos erro para esse canal.
@@ -100,13 +98,6 @@ def extract_video_id(url: str):
             return match.group(1)
 
     return None
-
-
-def canonical_video_url_from_href(href: str, video_id: str) -> str:
-    href = href or ""
-    if "/live/" in href:
-        return f"https://www.youtube.com/live/{video_id}"
-    return f"https://www.youtube.com/watch?v={video_id}"
 
 
 def count_timestamps(text: str) -> int:
@@ -190,7 +181,7 @@ def validate_transcript(text: str) -> bool:
 
     text = normalize_whitespace(text)
 
-    if re.search(r'(?i)<!doctype|<html\\b|<script\\b|<style\\b', text):
+    if re.search(r'(?i)<!doctype|<html\b|<script\b|<style\b', text):
         return False
 
     if len(text) < MIN_TRANSCRIPT_LENGTH:
@@ -225,36 +216,25 @@ def prepare_transcript(text: str):
     return text if validate_transcript(text) else None
 
 
-def get_saved_video_id():
+def arquivo_atual():
     if not OUTPUT_FILE.exists():
-        return None
-
-    try:
-        head = OUTPUT_FILE.read_text(encoding="utf-8", errors="ignore")[:1500]
-    except Exception:
-        return None
-
-    match = re.search(r"(?m)^VIDEO_ID:\s*([A-Za-z0-9_-]{11})\s*$", head)
-    return match.group(1) if match else None
+        return {}, ""
+    header, _, body = OUTPUT_FILE.read_text(encoding="utf-8", errors="ignore").partition("\n\n")
+    campos = dict(linha.split(": ", 1) for linha in header.splitlines() if ": " in linha)
+    return campos, body.strip()
 
 
-def existing_file_is_valid_for(video_id: str) -> bool:
-    if not OUTPUT_FILE.exists():
-        return False
-
-    try:
-        text = OUTPUT_FILE.read_text(encoding="utf-8", errors="ignore")
-    except Exception:
-        return False
-
-    if f"VIDEO_ID: {video_id}" not in text[:1500]:
-        return False
-
-    if "\n\n" not in text:
-        return False
-
-    transcript_part = text.split("\n\n", 1)[1]
-    return validate_transcript(transcript_part)
+def resumo(info, resultado):
+    destino = os.getenv("GITHUB_STEP_SUMMARY")
+    if not destino:
+        return
+    if info:
+        dia = yt.data_publicacao(info) or "data não confirmada"
+        referencia = f"[{info['id']}]({yt.url_video(info['id'])}) · {dia}"
+    else:
+        referencia = "vídeo não identificado"
+    with open(destino, "a", encoding="utf-8") as arquivo:
+        arquivo.write(f"- **{CHANNEL_NAME}** · {referencia} · {resultado}\n")
 
 
 # =============================================================================
@@ -282,18 +262,12 @@ FUTURE_MARKERS = (
 
 
 def candidate_selectors():
-    if CONTENT_KIND == "video":
-        return (
-            'ytd-rich-item-renderer a[href*="/watch?v="], '
-            'ytd-rich-item-renderer a[href*="/live/"], '
-            'ytd-grid-video-renderer a[href*="/watch?v="], '
-            'a[href*="/watch?v="], a[href*="/live/"]',
-        )
-
+    # Só cards da aba do canal. Links destacados no cabeçalho podem ser antigos.
     return (
-        'ytd-rich-item-renderer a[href*="/live/"], '
-        'ytd-rich-item-renderer a[href*="/watch?v="], '
-        'a[href*="/live/"], a[href*="/watch?v="]',
+        'ytd-rich-item-renderer a[href*="/live/"], ytd-rich-item-renderer a[href*="/watch?v="], '
+        'ytd-grid-video-renderer a[href*="/live/"], ytd-grid-video-renderer a[href*="/watch?v="], '
+        'ytd-rich-grid-renderer yt-lockup-view-model a[href*="/watch?v="], '
+        'ytd-rich-grid-renderer yt-lockup-view-model a[href*="/live/"]',
     )
 
 
@@ -315,6 +289,7 @@ def get_card_for_link(link):
         "xpath=ancestor::ytd-grid-video-renderer[1]",
         "xpath=ancestor::ytd-video-renderer[1]",
         "xpath=ancestor::ytd-rich-grid-media[1]",
+        "xpath=ancestor::yt-lockup-view-model[1]",
     )
 
     for selector in candidates:
@@ -377,10 +352,8 @@ def is_future_card(card_text: str) -> bool:
     return any(normalize_for_match(marker) in normalized for marker in FUTURE_MARKERS)
 
 
-def looks_like_completed_live(card_text: str) -> bool:
-    """Reconhece uma reprise na aba /streams, mesmo sem data em dias."""
+def em_andamento(card_text):
     text = normalize_for_match(card_text)
-
     # "AO VIVO" faz parte do título até nas reprises do BTG.
     in_progress = (
         "assistindo", "watching now", "started streaming", "streaming now",
@@ -388,7 +361,13 @@ def looks_like_completed_live(card_text: str) -> bool:
         "comecou a transmitir", "comecou a ser transmitid", "comecou ha",
         "ao vivo agora", "live now", "em andamento",
     )
-    if any(marker in text for marker in in_progress):
+    return any(marker in text for marker in in_progress)
+
+
+def looks_like_completed_live(card_text: str) -> bool:
+    """Reconhece uma reprise na aba /streams, mesmo sem data em dias."""
+    text = normalize_for_match(card_text)
+    if em_andamento(card_text):
         return False
 
     if re.search(r"transmitid[oa] (?:ao vivo )?(?:ha|em|ontem|hoje)\b|foi transmitid[oa]|streamed\b", text):
@@ -432,8 +411,6 @@ def discover_candidates(page, max_links=140):
                 candidates.append(
                     {
                         "video_id": video_id,
-                        "href": href,
-                        "url": canonical_video_url_from_href(href, video_id),
                         "card_text": card_text,
                     }
                 )
@@ -443,162 +420,45 @@ def discover_candidates(page, max_links=140):
     return candidates
 
 
-def find_btg_latest_completed_live(candidates):
-    """Usa a ordem da aba /streams, da mais recente para a mais antiga."""
-    for item in candidates:
-        video_id = item["video_id"]
-        card_text = item["card_text"]
-        if is_future_card(card_text):
-            print(f"BTG: ignorando live agendada ({video_id}).")
-            continue
-        if not looks_like_completed_live(card_text):
-            print(f"BTG: encerramento não confirmado ({video_id}).")
-            continue
-
-        preview = re.sub(r"\s+", " ", card_text).strip()[:180]
-        print(f"BTG: última live encerrada selecionada: {video_id} | {preview}")
-        return video_id, item["url"]
-
-    raise RuntimeError("BTG Trader: nenhuma live encerrada encontrada na aba /streams.")
-
-
 def find_latest_content(page):
-    label = "live mais recente" if CONTENT_KIND == "live" else "vídeo mais recente"
-
-    print(f"Abrindo canal: {CHANNEL_NAME}")
-    print(f"URL do canal: {CHANNEL_URL}")
-    print(f"DISCOVERY_MODE: {DISCOVERY_MODE}")
-
-    page.goto(CHANNEL_URL, wait_until="domcontentloaded", timeout=90000)
-    page.wait_for_timeout(7000)
-
-    print(f"Procurando {label}...")
-    candidates = discover_candidates(page)
-
-    if not candidates:
-        raise RuntimeError(f"Nenhum conteúdo candidato encontrado em {CHANNEL_URL}.")
-
-    if DISCOVERY_MODE in {"btg_latest_completed", "btg_recent_completed"}:
-        return find_btg_latest_completed_live(candidates)
-
-    # Fluxo padrão para Fábio/Clube: pega o primeiro candidato que não esteja
-    # claramente marcado como futuro/agendado.
-    for item in candidates:
-        video_id = item["video_id"]
-        card_text = item["card_text"]
-
-        if is_future_card(card_text):
-            print(f"Ignorando conteúdo agendado/programado: {video_id}")
-            continue
-
-        print("Conteúdo candidato encontrado:")
-        print(item["url"])
-        return video_id, item["url"]
-
-    raise RuntimeError(
-        f"Não foi possível localizar {label} válido e não agendado em {CHANNEL_URL}."
-    )
-
-
-# =============================================================================
-# LEITURA DA TRANSCRIÇÃO NA PÁGINA
-# =============================================================================
-
-def safe_element_text(element):
-    """Lê texto sem depender de inner_text em nós que não sejam HTMLElement."""
+    live = CONTENT_KIND == "live" or DISCOVERY_MODE in {"btg_latest_completed", "btg_recent_completed"}
+    print(f"Buscando no canal {CHANNEL_URL} ({DISCOVERY_MODE})")
     try:
-        tag = (element.evaluate("el => (el.tagName || '').toLowerCase()") or "").lower()
-    except Exception:
-        tag = ""
+        ids = yt.listar_canal(CHANNEL_URL, live)
+    except Exception as exc:
+        print(f"Listagem do yt-dlp indisponível ({type(exc).__name__}).")
+        ids = []
+    info = yt.selecionar(ids, live)
+    if not info:
+        print("Consultando a aba do canal pelo navegador.")
+        page.goto(CHANNEL_URL, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(7000)
+        ids = []
+        for item in discover_candidates(page):
+            card = item["card_text"]
+            if is_future_card(card) or em_andamento(card):
+                continue
+            if live and not looks_like_completed_live(card):
+                continue
+            ids.append(item["video_id"])
+        info = yt.selecionar(ids, live)
+    if not info:
+        raise RuntimeError(f"Nenhum conteúdo concluído encontrado em {CHANNEL_URL}.")
 
-    if tag in {"input", "textarea"}:
-        try:
-            return element.input_value(timeout=1500)
-        except Exception:
-            pass
-
-    try:
-        return element.text_content(timeout=2500) or ""
-    except Exception:
-        return ""
-
-
-def extract_transcript_from_page(page):
-    candidates = []
-
-    # Seletores preferenciais. O body inteiro fica somente como último fallback.
-    selectors = (
-        '[class*="transcript"]',
-        '[id*="transcript"]',
-        '[class*="caption"]',
-        '[id*="caption"]',
-        "textarea",
-        "pre",
-        "article",
-        "main",
-    )
-
-    for selector in selectors:
-        try:
-            locator = page.locator(selector)
-            for i in range(min(locator.count(), 40)):
-                try:
-                    text = safe_element_text(locator.nth(i))
-                    text = prepare_transcript(text)
-                    if text:
-                        candidates.append(text)
-                except Exception:
-                    # Não polui o log a cada nó inválido.
-                    continue
-        except Exception:
-            continue
-
-    try:
-        body = page.locator("body").text_content(timeout=5000) or ""
-        body = prepare_transcript(body)
-        if body:
-            candidates.append(body)
-    except Exception:
-        pass
-
-    if not candidates:
-        return None
-
-    return max(candidates, key=len)
+    dia = yt.data_publicacao(info)
+    titulo = " ".join((info.get("title") or "").split())[:160]
+    print(f"Vídeo selecionado: {info['id']} | {titulo} | data: {dia or 'não confirmada'}")
+    if not dia:
+        print(f"::warning::{CHANNEL_NAME}: data não confirmada. Verifique {info['id']} antes da análise.")
+    else:
+        idade = (datetime.now(yt.FUSO).date() - dia).days
+        if idade >= 7:
+            print(f"::warning::{CHANNEL_NAME}: conteúdo de {dia} ({idade} dias). Não há corte por idade.")
+    return info
 
 
-def poll_for_transcript(page, provider_name: str, max_wait_seconds: int):
-    """Espera o provedor processar o vídeo antes de considerar falha.
+# Fallback por exportação TXT ou cópia integral nos seis sites.
 
-    Verifica a cada POLL_INTERVAL_SECONDS e só abandona o provedor depois de
-    max_wait_seconds. Com o default atual, são 150 s = 2 min 30 s.
-    """
-    elapsed = 0
-
-    while elapsed < max_wait_seconds:
-        page.wait_for_timeout(POLL_INTERVAL_SECONDS * 1000)
-        elapsed += POLL_INTERVAL_SECONDS
-
-        transcript = extract_transcript_from_page(page)
-        if transcript:
-            print(
-                f"{provider_name}: transcrição válida após ~{elapsed}s "
-                f"({len(transcript)} caracteres)."
-            )
-            return transcript
-
-        print(f"{provider_name} ainda processando... {elapsed}s")
-
-    print(
-        f"{provider_name}: nenhuma transcrição válida após "
-        f"{max_wait_seconds}s de espera."
-    )
-    return None
-
-
-# =============================================================================
-# PROVEDOR 1 — 2OUTUBE (PRINCIPAL)
-# =============================================================================
 
 def find_visible_input(page):
     selectors = (
@@ -658,179 +518,11 @@ def click_transcript_button(page):
     return False
 
 
-def try_2outube_form(page, youtube_url):
-    """Replica o caminho manual: abre 2outube, cola URL, manda gerar e espera."""
-    print("")
-    print("[2outube] Abrindo formulário...")
-
-    try:
-        page.goto("https://2outube.com/", wait_until="domcontentloaded", timeout=90000)
-        page.wait_for_timeout(3000)
-
-        input_box = find_visible_input(page)
-        if input_box is None:
-            print("[2outube] Campo de URL não encontrado.")
-            return None
-
-        print("[2outube] Colando URL do YouTube...")
-        input_box.fill(youtube_url)
-        page.wait_for_timeout(500)
-
-        if not click_transcript_button(page):
-            print("[2outube] Botão para gerar transcrição não encontrado.")
-            return None
-
-        print(
-            f"[2outube] Solicitação enviada. Aguardando até "
-            f"{TRANSCRIPT_WAIT_SECONDS}s pela geração..."
-        )
-
-        return poll_for_transcript(
-            page,
-            "2outube",
-            TRANSCRIPT_WAIT_SECONDS,
-        )
-
-    except Exception as exc:
-        print(f"[2outube] Falha: {exc}")
-        return None
-
-
-def try_2outube_direct(page, video_id):
-    """Fallback para transcrição já cacheada/pronta no 2outube."""
-    urls = (
-        f"https://2outube.com/watch?v={video_id}",
-        f"https://2outube.com/live/{video_id}",
-    )
-
-    for url in urls:
-        try:
-            print(f"[2outube-direct] Tentando: {url}")
-            page.goto(url, wait_until="domcontentloaded", timeout=90000)
-
-            transcript = poll_for_transcript(page, "2outube-direct", 30)
-            if transcript:
-                return transcript
-        except Exception as exc:
-            print(f"[2outube-direct] Falha: {exc}")
-
-    return None
-
-
-# =============================================================================
-# PROVEDOR 2 — TUBETRANSCRIPT
-# =============================================================================
-
-def try_tubetranscript(page, youtube_url):
-    print("")
-    print("[TubeTranscript] Abrindo formulário...")
-
-    try:
-        page.goto(
-            "https://tubetranscript.com/pt/",
-            wait_until="domcontentloaded",
-            timeout=90000,
-        )
-        page.wait_for_timeout(3000)
-
-        input_box = find_visible_input(page)
-        if input_box is None:
-            print("[TubeTranscript] Campo de URL não encontrado.")
-            return None
-
-        input_box.fill(youtube_url)
-        page.wait_for_timeout(500)
-
-        if not click_transcript_button(page):
-            print("[TubeTranscript] Botão para gerar transcrição não encontrado.")
-            return None
-
-        print(
-            f"[TubeTranscript] Solicitação enviada. Aguardando até "
-            f"{TRANSCRIPT_WAIT_SECONDS}s pela geração..."
-        )
-
-        return poll_for_transcript(
-            page,
-            "TubeTranscript",
-            TRANSCRIPT_WAIT_SECONDS,
-        )
-
-    except Exception as exc:
-        print(f"[TubeTranscript] Falha: {exc}")
-        return None
-
-
-# =============================================================================
-# PROVEDOR 3 — YOUTUBE-TRANSCRIPT.AI (FALLBACK HTTP)
-# =============================================================================
-
-def try_youtube_transcript_ai(video_id):
-    print("")
-    print("[youtube-transcript.ai] Tentando fallback HTTP...")
-
-    url = f"https://youtube-transcript.ai/transcript/{video_id}.txt"
-    request = Request(
-        url,
-        headers={
-            "User-Agent": (
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                "AppleWebKit/537.36 (KHTML, like Gecko) "
-                "Chrome/140.0.0.0 Safari/537.36"
-            ),
-            "Accept": "text/plain,text/html,application/xhtml+xml",
-        },
-    )
-
-    try:
-        with urlopen(request, timeout=90) as response:
-            content_type = (response.headers.get("Content-Type") or "").lower()
-            raw = response.read()
-
-        if content_type and not any(
-            item in content_type for item in ("text", "json", "html")
-        ):
-            print(
-                "[youtube-transcript.ai] Content-Type inesperado: "
-                f"{content_type}"
-            )
-            return None
-
-        transcript = raw.decode("utf-8", errors="replace")
-        transcript = prepare_transcript(transcript)
-
-        if transcript:
-            print(
-                "[youtube-transcript.ai] Transcrição válida "
-                f"({len(transcript)} caracteres)."
-            )
-            return transcript
-
-    except HTTPError as exc:
-        print(f"[youtube-transcript.ai] HTTP {exc.code}")
-    except URLError as exc:
-        print(f"[youtube-transcript.ai] Erro de rede: {exc}")
-    except Exception as exc:
-        print(f"[youtube-transcript.ai] Falha: {exc}")
-
-    return None
-
-
-# =============================================================================
-# ORQUESTRAÇÃO DOS PROVEDORES — FINITA, SEM LOOP INFINITO
-# =============================================================================
-
-
-from time import monotonic
-from urllib.parse import urlsplit
-from types import SimpleNamespace
-from playwright.sync_api import TimeoutError as PlaywrightTimeout
-
 PROVEDORES = [
+    ("youtube-transcript.io", "https://www.youtube-transcript.io/", r"Paste your Youtube video link here", r"^Extract transcript$"),
     ("tubetranscript.com", "https://tubetranscript.com/", None, None),
     ("2outube.com", "https://2outube.com/", None, None),
     ("youtubetotranscript.com", "https://youtubetotranscript.com/", r"Paste YouTube URL here", r"^Get Free Transcript$"),
-    ("youtube-transcript.io", "https://www.youtube-transcript.io/", r"Paste your Youtube video link here", r"^Extract transcript$"),
     ("youtube-transcript.ai", "https://youtube-transcript.ai/", r"Paste YouTube URL or video ID", r"^Get Transcript$"),
     ("yytranscript.ai", "https://yytranscript.ai/", r"(paste|enter).*(url|link|video)", r"^(get|generate|extract|fetch) (the )?transcript$"),
 ]
@@ -949,10 +641,23 @@ def baixar_alternativo(pagina, video, provedor, timeout, TimeoutError):
     return exportar(pagina, monotonic() + timeout, TimeoutError)
 
 
+FONTES_DIRETAS = (("youtube-transcript-api", yt.via_api), ("yt-dlp", yt.via_yt_dlp))
 
 
-def try_all_providers(page, video_id, youtube_url):
-    video = SimpleNamespace(id=video_id, url_do_formulario=f"https://www.youtube.com/watch?v={video_id}")
+def try_all_providers(page, info):
+    video_id = info["id"]
+    for nome, obter in FONTES_DIRETAS:
+        print(f"Tentando legendas em português com {nome}.", flush=True)
+        try:
+            texto = obter(info)
+            if texto and validate_transcript(texto):
+                return texto, nome
+            print(f"{nome}: sem legenda em português ou conteúdo insuficiente.")
+        except Exception as exc:
+            print(f"{nome}: {type(exc).__name__}. Tentando a próxima fonte.")
+
+    print("Legendas diretas indisponíveis. Tentando exportação pelos sites.")
+    video = SimpleNamespace(id=video_id, url_do_formulario=yt.url_video(video_id))
     suspended = set()
     for cycle in range(1, MAX_PROVIDER_CYCLES + 1):
         for provider in PROVEDORES:
@@ -975,7 +680,7 @@ def try_all_providers(page, video_id, youtube_url):
                     raw = exportar(tab, monotonic() + TRANSCRIPT_WAIT_SECONDS, PlaywrightTimeout)
                 else:
                     raw = baixar_alternativo(tab, video, provider, TRANSCRIPT_WAIT_SECONDS, PlaywrightTimeout)
-                # Only explicit exports, never raw page HTML. Some services export without timestamps.
+                # Apenas exportações integrais. Alguns sites omitem os horários.
                 clean = normalize_whitespace(raw)
                 if count_timestamps(clean) < MIN_TIMESTAMP_COUNT:
                     clean = "TRANSCRIPT\n\n" + clean
@@ -987,9 +692,14 @@ def try_all_providers(page, video_id, youtube_url):
                 suspended.add(domain)
                 print(f"{domain}: suspenso nesta execução: {exc}")
             except Exception as exc:
-                print(f"{domain}: falha: {str(exc).splitlines()[0][:250]}")
+                if "ERR_NAME_NOT_RESOLVED" in str(exc):
+                    suspended.add(domain)
+                mensagem = str(exc).partition("\n")[0][:250]
+                print(f"{domain}: falha: {mensagem}")
             finally:
                 tab.close()
+        if len(suspended) == len(PROVEDORES):
+            break
         if cycle < MAX_PROVIDER_CYCLES:
             time.sleep(WAIT_BETWEEN_CYCLES)
     return None, None
@@ -999,20 +709,21 @@ def try_all_providers(page, video_id, youtube_url):
 # PERSISTÊNCIA ATÔMICA
 # =============================================================================
 
-def save_transcript(video_id, youtube_url, transcript, source):
-    transcript = prepare_transcript(transcript)
-    if not transcript:
+def save_transcript(info, transcript, source, fetched_at=None):
+    video_id = info["id"]
+    youtube_url = yt.url_video(video_id)
+    if not validate_transcript(transcript):
         raise RuntimeError("Transcrição falhou na validação final.")
 
-    fetched_at = datetime.now(ZoneInfo("America/Sao_Paulo")).isoformat(
-        timespec="seconds"
-    )
+    fetched_at = fetched_at or datetime.now(yt.FUSO).isoformat(timespec="seconds")
+    dia = yt.data_publicacao(info)
 
     output = (
         f"VIDEO_ID: {video_id}\n"
         f"URL: {youtube_url}\n"
         f"FETCHED_AT: {fetched_at}\n"
         f"SOURCE: {source}\n"
+        f"PUBLISHED_DATE: {dia or 'unknown'}\n"
         f"TRANSCRIPT_LENGTH: {len(transcript)}\n\n"
         f"{transcript}\n"
     )
@@ -1050,6 +761,45 @@ def save_transcript(video_id, youtube_url, transcript, source):
 # MAIN
 # =============================================================================
 
+def processar(page, info):
+    video_id = info["id"]
+    campos, anterior = arquivo_atual()
+    mesmo = campos.get("VIDEO_ID") == video_id and validate_transcript(anterior)
+    dia = yt.data_publicacao(info)
+    try:
+        salvo = date.fromisoformat(campos.get("PUBLISHED_DATE", ""))
+    except ValueError:
+        salvo = None
+
+    if dia and salvo and dia < salvo and not mesmo:
+        raise RuntimeError(f"A publicação de {dia} é mais antiga que a salva ({salvo}).")
+    if mesmo and not FORCE_RETRANSCRIBE:
+        print("Mesmo vídeo com transcrição válida. Reaproveitando o arquivo.")
+        return "já disponível, sem nova coleta"
+
+    transcript, source = try_all_providers(page, info)
+    if not transcript:
+        raise RuntimeError(
+            f"Nenhuma legenda ou exportação válida para {CHANNEL_NAME} ({video_id}). "
+            f"Arquivo anterior preservado: {OUTPUT_FILE}."
+        )
+
+    if mesmo:
+        if campos.get("SOURCE") in dict(FONTES_DIRETAS) and source not in dict(FONTES_DIRETAS):
+            return "legenda direta anterior mantida"
+        if anterior == transcript:
+            if dia and not salvo:
+                save_transcript(info, anterior, campos.get("SOURCE", source), campos.get("FETCHED_AT"))
+                return "texto idêntico, data de publicação acrescentada"
+            print("Transcrição idêntica. Mantendo o horário da coleta original.")
+            return "texto idêntico, sem alterações"
+        if salvo and not dia:
+            info = {**info, "upload_date": salvo.isoformat()}
+
+    save_transcript(info, transcript, source)
+    return f"transcrição salva por {source}"
+
+
 def main():
     if CONTENT_KIND not in {"live", "video"}:
         raise ValueError("CONTENT_KIND deve ser 'live' ou 'video'.")
@@ -1083,47 +833,15 @@ def main():
         page = context.new_page()
 
         try:
-            video_id, youtube_url = find_latest_content(page)
-
-            print("")
-            print(f"VIDEO_ID encontrado: {video_id}")
-            print(f"URL: {youtube_url}")
-
-            saved_id = get_saved_video_id()
-            if (
-                saved_id == video_id
-                and existing_file_is_valid_for(video_id)
-                and not FORCE_RETRANSCRIBE
-            ):
-                print("")
-                print("O conteúdo mais recente já possui transcrição válida.")
-                print("Nenhuma nova chamada aos provedores será feita.")
-                return
-
-            if FORCE_RETRANSCRIBE:
-                print("")
-                print("FORCE_RETRANSCRIBE=1: retranscrição obrigatória.")
-
-            transcript, source = try_all_providers(
-                page,
-                video_id,
-                youtube_url,
-            )
-
-            if not transcript:
-                raise RuntimeError(
-                    "Nenhum provedor conseguiu gerar uma transcrição válida "
-                    f"para {CHANNEL_NAME} após {MAX_PROVIDER_CYCLES} ciclo(s). "
-                    f"O arquivo anterior '{OUTPUT_FILE}' foi preservado."
-                )
-
-            save_transcript(
-                video_id,
-                youtube_url,
-                transcript,
-                source,
-            )
-
+            info = None
+            try:
+                info = find_latest_content(page)
+                resultado = processar(page, info)
+            except Exception:
+                resumo(info, "**falha** · sem atualização")
+                raise
+            print(f"{CHANNEL_NAME}: {resultado}")
+            resumo(info, resultado)
         finally:
             browser.close()
 

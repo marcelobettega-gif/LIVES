@@ -26,29 +26,41 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - name: Instalar Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+          cache: pip
+
+      - name: Preparar Node para o yt-dlp
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
 
       - name: Instalar dependências
         run: |
-          pip install playwright
+          python -m pip install -r requirements.txt
           python -m playwright install --with-deps chromium
 
-      - name: Validar sintaxe dos scripts
-        run: python -m py_compile transcrever_live_fabio.py formatar_transcricoes.py
+      - name: Validar scripts e testar seleção e legendas sem rede
+        run: |
+          python -m py_compile transcrever_live_fabio.py legendas_youtube.py formatar_transcricoes.py
+          python -m unittest -bv test_transcricoes
 
       - name: Rodar transcrições
+        id: transcricoes
         shell: bash
         run: |
           set -uo pipefail
 
-          # Seis fontes, com exportação TXT/cópia e validação de conteúdo.
+          # Legendas do YouTube em português. Os seis sites só entram em caso de falha.
+          export PYTHONUNBUFFERED=1
+          echo "## Transcrições por data de publicação" >> "$GITHUB_STEP_SUMMARY"
           # Até 150 segundos por exportação; bloqueios são descartados antes.
           export TRANSCRIPT_WAIT_SECONDS=150
-          export POLL_INTERVAL_SECONDS=5
           export MAX_PROVIDER_CYCLES=2
           export WAIT_BETWEEN_CYCLES=20
 
@@ -141,13 +153,14 @@ jobs:
           fi
 
       - name: Formatar transcrições para leitura por linhas
-        if: always()
+        id: formatacao
+        if: ${{ !cancelled() && (steps.transcricoes.outcome == 'success' || steps.transcricoes.outcome == 'failure') }}
         shell: bash
         run: |
           python formatar_transcricoes.py
 
       - name: Commit das transcrições obtidas
-        if: always()
+        if: ${{ !cancelled() && steps.formatacao.outcome == 'success' }}
         shell: bash
         run: |
           set -euo pipefail
@@ -163,5 +176,12 @@ jobs:
             echo "Nenhuma transcrição nova para commit."
           else
             git commit -m "Atualiza transcrições dos canais monitorados"
-            git push
+            # Outro commit pode ter chegado enquanto as fontes eram consultadas.
+            git fetch origin "refs/heads/$GITHUB_REF_NAME"
+            if ! git rebase FETCH_HEAD; then
+              git rebase --abort
+              echo "::error::Conflito com a versão remota. Nenhum arquivo remoto foi sobrescrito."
+              exit 1
+            fi
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
           fi
