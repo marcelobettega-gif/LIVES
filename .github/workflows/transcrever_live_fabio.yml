@@ -45,14 +45,19 @@ jobs:
           python -m pip install -r requirements.txt
           python -m playwright install --with-deps chromium
 
-      - name: Validar scripts e testar seleção e legendas sem rede
+      - name: Testar seleção, legendas e Whisper local sem rede
         run: |
-          python -m py_compile transcrever_live_fabio.py legendas_youtube.py formatar_transcricoes.py
-          python -m unittest -bv test_transcricoes
+          python -m py_compile transcrever_live_fabio.py legendas_youtube.py whisper_local.py formatar_transcricoes.py
+          python -m unittest -bv test_transcricoes test_whisper_local
 
       - name: Rodar transcrições
         id: transcricoes
         shell: bash
+        env:
+          # Último recurso após as legendas e os seis sites. CPU do runner, sem API paga.
+          WHISPER_LOCAL: "1"
+          HF_HUB_DISABLE_TELEMETRY: "1"
+          HF_HUB_DISABLE_IMPLICIT_TOKEN: "1"
         run: |
           set -uo pipefail
 

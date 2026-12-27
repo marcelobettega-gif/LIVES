@@ -95,7 +95,8 @@ class Arquivos(unittest.TestCase):
         pasta = tempfile.TemporaryDirectory()
         self.addCleanup(pasta.cleanup)
         self.arquivo = Path(pasta.name) / "atual.txt"
-        config = patch.multiple(app, OUTPUT_FILE=self.arquivo, FORCE_RETRANSCRIBE=True)
+        config = patch.multiple(app, OUTPUT_FILE=self.arquivo, FORCE_RETRANSCRIBE=True,
+                                WHISPER_LOCAL=False)
         config.start()
         self.addCleanup(config.stop)
         app.save_transcript(INFO, TEXTO, "yt-dlp", "2024-12-24T00:00:00-03:00")

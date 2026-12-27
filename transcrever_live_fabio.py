@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 from playwright.sync_api import TimeoutError as PlaywrightTimeout, sync_playwright
 
 import legendas_youtube as yt
+import whisper_local
 
 
 # =============================================================================
@@ -39,10 +40,10 @@ FORCE_RETRANSCRIBE = os.getenv("FORCE_RETRANSCRIBE", "0").strip().lower() in {
 # Prazo para cada exportação manual nos sites de reserva.
 TRANSCRIPT_WAIT_SECONDS = int(os.getenv("TRANSCRIPT_WAIT_SECONDS", "150"))
 
-# Evita o comportamento antigo de loop infinito. Se todos os provedores falharem,
-# fazemos no máximo 2 ciclos completos e devolvemos erro para esse canal.
+# Os ciclos se aplicam apenas aos sites. O Whisper local entra uma única vez.
 MAX_PROVIDER_CYCLES = int(os.getenv("MAX_PROVIDER_CYCLES", "2"))
 WAIT_BETWEEN_CYCLES = int(os.getenv("WAIT_BETWEEN_CYCLES", "20"))
+WHISPER_LOCAL = os.getenv("WHISPER_LOCAL") == "1"
 
 # Validação mínima da transcrição.
 MIN_TRANSCRIPT_LENGTH = 2000
@@ -778,9 +779,15 @@ def processar(page, info):
         return "já disponível, sem nova coleta"
 
     transcript, source = try_all_providers(page, info)
-    if not transcript:
+    if not transcript and WHISPER_LOCAL:
+        if mesmo:
+            return "transcrição válida já salva para este vídeo, sem repetir o processamento"
+        print("Legendas e sites esgotados. Tentando Whisper local uma vez.", flush=True)
+        transcript = whisper_local.transcrever(info)
+        source = whisper_local.FONTE
+    if not validate_transcript(transcript):
         raise RuntimeError(
-            f"Nenhuma legenda ou exportação válida para {CHANNEL_NAME} ({video_id}). "
+            f"Nenhuma transcrição válida para {CHANNEL_NAME} ({video_id}). "
             f"Arquivo anterior preservado: {OUTPUT_FILE}."
         )
 

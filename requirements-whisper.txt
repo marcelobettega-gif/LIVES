@@ -1,0 +1,2 @@
+# Dependências opcionais do reconhecimento local em CPU.
+faster-whisper==1.2.1
