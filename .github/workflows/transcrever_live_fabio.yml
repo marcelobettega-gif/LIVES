@@ -52,12 +52,6 @@ jobs:
           export MAX_PROVIDER_CYCLES=2
           export WAIT_BETWEEN_CYCLES=20
 
-          # BTG: no modo completo, só aceitar live ENCERRADA de 1 a 2 dias atrás.
-          # Isso evita capturar os cards "Programado para..." que ficam no topo
-          # da aba /streams do canal.
-          export BTG_MIN_AGE_DAYS=1
-          export BTG_MAX_AGE_DAYS=2
-
           FAILURES=0
 
           run_channel() {
@@ -108,13 +102,14 @@ jobs:
               "1" \
               "latest"
 
+            # BTG: usar a última live encerrada, sem limite de dias.
             run_channel \
               "BTG Trader" \
               "https://www.youtube.com/@BTGTrader/streams" \
               "live" \
               "ultima_live_btg.txt" \
               "1" \
-              "btg_recent_completed"
+              "btg_latest_completed"
 
             run_channel \
               "Clube dos Dividendos" \

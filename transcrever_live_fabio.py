@@ -24,12 +24,8 @@ OUTPUT_FILE = Path(os.getenv("OUTPUT_FILE", "ultima_live.txt").strip())
 
 # Estratégia de descoberta do conteúdo no canal.
 # - latest: primeiro conteúdo válido e não agendado.
-# - btg_recent_completed: para o BTG, procura especificamente uma live já
-#   ENCERRADA e publicada/transmitida há 1 ou 2 dias. Isso evita selecionar
-#   as lives futuras que aparecem no topo da aba /streams como "Programado".
+# - btg_latest_completed: última live encerrada do BTG, sem limite de dias.
 DISCOVERY_MODE = os.getenv("DISCOVERY_MODE", "latest").strip().lower()
-BTG_MIN_AGE_DAYS = int(os.getenv("BTG_MIN_AGE_DAYS", "1"))
-BTG_MAX_AGE_DAYS = int(os.getenv("BTG_MAX_AGE_DAYS", "2"))
 
 FORCE_RETRANSCRIBE = os.getenv("FORCE_RETRANSCRIBE", "0").strip().lower() in {
     "1",
@@ -381,57 +377,33 @@ def is_future_card(card_text: str) -> bool:
     return any(normalize_for_match(marker) in normalized for marker in FUTURE_MARKERS)
 
 
-def extract_relative_age_days(card_text: str):
-    """Extrai idade relativa do card quando o YouTube mostra 'há N dias'.
-
-    Aceita exemplos como:
-      - Transmitido há 1 dia
-      - Transmitido há 2 dias
-      - há 1 dia
-      - 1 day ago / 2 days ago
-      - streamed 1 day ago
-      - ontem / yesterday
-    """
-    text = normalize_for_match(card_text)
-
-    if re.search(r"\bontem\b|\byesterday\b", text):
-        return 1
-
-    patterns = (
-        r"(?:transmitido|transmitida|publicado|publicada)?\s*ha\s+(\d+)\s+dias?\b",
-        r"(?:streamed|published)?\s*(\d+)\s+days?\s+ago\b",
-    )
-
-    for pattern in patterns:
-        match = re.search(pattern, text)
-        if match:
-            try:
-                return int(match.group(1))
-            except Exception:
-                return None
-
-    return None
-
-
 def looks_like_completed_live(card_text: str) -> bool:
-    """Indícios de que o card representa transmissão já encerrada."""
+    """Reconhece uma reprise na aba /streams, mesmo sem data em dias."""
     text = normalize_for_match(card_text)
 
-    completed_markers = (
-        "transmitido ha",
-        "transmitida ha",
-        "streamed",
-        "foi transmitido",
-        "foi transmitida",
-        "ha 1 dia",
-        "ha 2 dias",
-        "1 day ago",
-        "2 days ago",
-        "ontem",
-        "yesterday",
+    # "AO VIVO" faz parte do título até nas reprises do BTG.
+    in_progress = (
+        "assistindo", "watching now", "started streaming", "streaming now",
+        "transmitindo", "transmissao iniciada", "iniciou a transmissao",
+        "comecou a transmitir", "comecou a ser transmitid", "comecou ha",
+        "ao vivo agora", "live now", "em andamento",
     )
+    if any(marker in text for marker in in_progress):
+        return False
 
-    return any(marker in text for marker in completed_markers)
+    if re.search(r"transmitid[oa] (?:ao vivo )?(?:ha|em|ontem|hoje)\b|foi transmitid[oa]|streamed\b", text):
+        return True
+    if "ao vivo ha " in text:
+        return False
+
+    # Alguns cards trazem apenas a data relativa, sem "Transmitido".
+    completed = (
+        r"(?:live|transmissao) encerrada|stream ended",
+        r"\b(?:ontem|yesterday)\b",
+        r"\bha \d+ (?:segundos?|minutos?|horas?|dias?|semanas?|mes(?:es)?|anos?|seg|min|h|sem)\b",
+        r"\b\d+ (?:second|minute|hour|day|week|month|year)s? ago\b",
+    )
+    return any(re.search(pattern, text) for pattern in completed)
 
 
 def discover_candidates(page, max_links=140):
@@ -471,71 +443,23 @@ def discover_candidates(page, max_links=140):
     return candidates
 
 
-def find_btg_recent_completed_live(page, candidates):
-    """Seleciona uma live ENCERRADA do BTG com 1–2 dias de idade.
-
-    Esta seleção é deliberadamente estrita. Se o YouTube não fornecer nenhum
-    candidato dentro da janela de 1–2 dias, o script falha em vez de escolher
-    acidentalmente uma live futura/agendada.
-    """
-    print(
-        "Modo BTG: procurando live ENCERRADA entre "
-        f"{BTG_MIN_AGE_DAYS} e {BTG_MAX_AGE_DAYS} dia(s) atrás..."
-    )
-
-    eligible = []
-
-    for idx, item in enumerate(candidates, start=1):
+def find_btg_latest_completed_live(candidates):
+    """Usa a ordem da aba /streams, da mais recente para a mais antiga."""
+    for item in candidates:
         video_id = item["video_id"]
         card_text = item["card_text"]
-        normalized = normalize_for_match(card_text)
-
         if is_future_card(card_text):
-            print(f"BTG candidato {idx}: {video_id} -> IGNORADO (programado/futuro)")
+            print(f"BTG: ignorando live agendada ({video_id}).")
+            continue
+        if not looks_like_completed_live(card_text):
+            print(f"BTG: encerramento não confirmado ({video_id}).")
             continue
 
-        age_days = extract_relative_age_days(card_text)
-        completed_hint = looks_like_completed_live(card_text)
-
-        # Para auditoria no log, mostra apenas um resumo curto do card.
         preview = re.sub(r"\s+", " ", card_text).strip()[:180]
-        print(
-            f"BTG candidato {idx}: {video_id} | idade={age_days} | "
-            f"encerrada={completed_hint} | {preview}"
-        )
+        print(f"BTG: última live encerrada selecionada: {video_id} | {preview}")
+        return video_id, item["url"]
 
-        if age_days is None:
-            continue
-
-        if not (BTG_MIN_AGE_DAYS <= age_days <= BTG_MAX_AGE_DAYS):
-            continue
-
-        # A aba /streams já restringe o universo a transmissões. Ainda assim,
-        # exigimos algum indício textual de que a transmissão foi concluída.
-        if not completed_hint:
-            continue
-
-        eligible.append((age_days, idx, item))
-
-    if not eligible:
-        raise RuntimeError(
-            "BTG Trader: nenhuma live ENCERRADA encontrada na janela estrita "
-            f"de {BTG_MIN_AGE_DAYS}–{BTG_MAX_AGE_DAYS} dias. "
-            "As lives programadas foram deliberadamente ignoradas para evitar "
-            "selecionar um vídeo futuro sem transcrição."
-        )
-
-    # Preferência: a mais recente dentro da janela. Em empate, mantém a ordem
-    # em que o YouTube apresentou os cards.
-    eligible.sort(key=lambda x: (x[0], x[1]))
-    age_days, _, chosen = eligible[0]
-
-    print("BTG live encerrada selecionada:")
-    print(f"VIDEO_ID: {chosen['video_id']}")
-    print(f"IDADE: {age_days} dia(s)")
-    print(f"URL: {chosen['url']}")
-
-    return chosen["video_id"], chosen["url"]
+    raise RuntimeError("BTG Trader: nenhuma live encerrada encontrada na aba /streams.")
 
 
 def find_latest_content(page):
@@ -554,8 +478,8 @@ def find_latest_content(page):
     if not candidates:
         raise RuntimeError(f"Nenhum conteúdo candidato encontrado em {CHANNEL_URL}.")
 
-    if DISCOVERY_MODE == "btg_recent_completed":
-        return find_btg_recent_completed_live(page, candidates)
+    if DISCOVERY_MODE in {"btg_latest_completed", "btg_recent_completed"}:
+        return find_btg_latest_completed_live(candidates)
 
     # Fluxo padrão para Fábio/Clube: pega o primeiro candidato que não esteja
     # claramente marcado como futuro/agendado.
